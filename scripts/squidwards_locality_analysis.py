@@ -12,17 +12,16 @@ from pathlib import Path
 import random
 
 SEED, N = 60257, 1800
-BANDS = ("0–2 miles", "Over 2 to 5 miles", "Over 5 to 10 miles", "Over 10 miles", "Unknown")
+BANDS = ("Up to 10 minutes", "Over 10 to 15 minutes", "Over 15 to 30 minutes", "Over 30 minutes", "Unknown")
 FREQUENCY = ("Weekly or more", "Monthly", "Less than monthly")
 REPEAT = ("Very unlikely", "Unlikely", "Neither likely nor unlikely", "Likely", "Very likely")
 MENU = ("Classic beers", "Rotating small-batch beers", "Nonalcoholic drinks", "Snacks and food")
 BARRIERS = ("Travel time", "Prices", "Opening hours", "Noise or crowds", "No main barrier")
 EVENTS = ("Live music", "Tastings or release nights", "Trivia", "None")
-FIELDS = ("distance_band", "brewery_visit_frequency", "repeat_visit_intent",
+FIELDS = ("travel_time_band", "brewery_visit_frequency", "repeat_visit_intent",
           "menu_preference", "main_barrier", "event_preference")
 
-TRAVEL_BASE = (0.24, 0.28, 0.22, 0.26)
-UNKNOWN_PROBABILITY = (0.09, 0.10, 0.13, 0.15)
+BAND_QUOTAS = (900, 540, 225, 90, 45)
 FREQUENCY_WEIGHTS = ((0.52, 0.29, 0.19), (0.43, 0.35, 0.22),
                      (0.29, 0.42, 0.29), (0.19, 0.31, 0.50))
 HIGH_REPEAT = ((0.80, 0.65, 0.53), (0.74, 0.61, 0.47),
@@ -35,12 +34,17 @@ Z = 1.959963984540054
 
 
 def simulate(n: int = N, seed: int = SEED) -> list[dict]:
-    """Store only a fictional distance band, never coordinates, addresses or IPs."""
+    """Store only a fictional travel-time band, never coordinates, addresses or IPs."""
     rng = random.Random(seed)
     rows = []
-    for _ in range(n):
-        b = rng.choices(range(4), TRAVEL_BASE)[0]
-        reported = BANDS[-1] if rng.random() < UNKNOWN_PROBABILITY[b] else BANDS[b]
+    # Hold the teaching sample at exactly 80% within 15 minutes at N=1,800.
+    counts = [round(n * sum(BAND_QUOTAS[:i+1]) / N) - round(n * sum(BAND_QUOTAS[:i]) / N)
+              for i in range(len(BAND_QUOTAS))]
+    bands = [i for i, count in enumerate(counts) for _ in range(count)]
+    rng.shuffle(bands)
+    for observed in bands:
+        reported = BANDS[observed]
+        b = observed if observed < 4 else rng.randrange(4)
         f = rng.choices(range(3), FREQUENCY_WEIGHTS[b])[0]
         # High intent is defined as Likely or Very likely; additional draws preserve all scale levels.
         high = rng.random() < HIGH_REPEAT[b][f]
@@ -70,16 +74,16 @@ def ratio(k: int, n: int) -> dict:
 def local_label(band: str, threshold: int) -> str:
     if band == "Unknown":
         return "Unknown"
-    return "Local" if BANDS.index(band) < {5: 2, 10: 3}[threshold] else "Nonlocal"
+    return "Local" if BANDS.index(band) < {10: 1, 15: 2}[threshold] else "Nonlocal"
 
 
 def summarize(rows: list[dict], threshold: int) -> dict:
     valid = (BANDS, FREQUENCY, REPEAT, MENU, BARRIERS, EVENTS)
-    if not rows or threshold not in (5, 10):
-        raise ValueError("Expected nonempty rows and a locality threshold of 5 or 10 miles.")
+    if not rows or threshold not in (10, 15):
+        raise ValueError("Expected nonempty rows and a locality threshold of 10 or 15 minutes.")
     if any(row.get(k) not in allowed for row in rows for k, allowed in zip(FIELDS, valid)):
         raise ValueError("Data contain an unrecognized synthetic response value.")
-    groups = {g: [r for r in rows if local_label(r["distance_band"], threshold) == g]
+    groups = {g: [r for r in rows if local_label(r["travel_time_band"], threshold) == g]
               for g in ("Local", "Nonlocal", "Unknown")}
     n, local, nonlocal_, unknown = len(rows), *(len(g) for g in groups.values())
     geography = {
@@ -88,7 +92,7 @@ def summarize(rows: list[dict], threshold: int) -> dict:
         "local_among_known": ratio(local, local + nonlocal_),
         "observed_local_among_all": ratio(local, n),
         "all_rows_local_bounds": [local / n, (local + unknown) / n],
-        "distance_bands": dict((b, sum(r["distance_band"] == b for r in rows)) for b in BANDS),
+        "travel_time_bands": dict((b, sum(r["travel_time_band"] == b for r in rows)) for b in BANDS),
     }
     segments = []
     for name, group in groups.items():
@@ -113,7 +117,7 @@ def summarize(rows: list[dict], threshold: int) -> dict:
             preferences[field][name] = [
                 {"label": label, **ratio(counts[label], len(group))}
                 for label in sorted(options, key=lambda option: -counts[option])]
-    return {"threshold_miles": threshold, "location": geography, "segments": segments,
+    return {"threshold_minutes": threshold, "location": geography, "segments": segments,
             "preferences": preferences}
 
 
@@ -142,8 +146,8 @@ def svg_chart(a: dict) -> str:
         out.append(f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{color}" stroke-width="{width}"/>')
 
     txt(45, 55, "Who is close enough to come back?", 32, bold=True)
-    txt(45, 85, "Fictional brewery near Northeastern’s Boston campus · synthetic responses", 15, muted)
-    txt(45, 128, f"Distance coverage ({g['total']:,} simulated responses)", 19, bold=True)
+    txt(45, 85, "Huntington Avenue next to Northeastern · synthetic responses", 15, muted)
+    txt(45, 128, f"Travel-time coverage ({g['total']:,} simulated responses)", 19, bold=True)
 
     x = 45
     for key, color in (("local", blue), ("nonlocal", rust), ("unknown", grey)):
@@ -152,11 +156,11 @@ def svg_chart(a: dict) -> str:
         txt(f"{x + width/2:.2f}", 173, f"{key.capitalize()} {g[key]/g['total']:.1%}",
             10 if key == "unknown" else 13, "#ffffff", True, "middle")
         x += width
-    txt(45, 213, f"Among those who reported a distance, {g['local_among_known']['share']:.1%} reported a typical trip of up to 5 miles.", 13, muted)
+    txt(45, 213, f"Among those who reported a travel time, {g['local_among_known']['share']:.1%} reported a typical trip of up to 15 minutes.", 13, muted)
     txt(45, 235, f"Across all responses the local share is bounded by {g['all_rows_local_bounds'][0]:.1%} to {g['all_rows_local_bounds'][1]:.1%}, depending on unknowns.", 13, muted)
     ln(45, 260, 865, 260, line)
 
-    txt(45, 295, "High intent to return, by distance and visit frequency", 19, bold=True)
+    txt(45, 295, "High intent to return, by travel time and visit frequency", 19, bold=True)
     txt(45, 319, "High intent = likely or very likely; regular = visits breweries weekly or more.", 13, muted)
     start, end = 323, 789
     for p in (0, 0.25, 0.50, 0.75, 1.0):
@@ -207,7 +211,7 @@ def main() -> None:
     args.out_dir.mkdir(parents=True, exist_ok=True)
     rows = simulate()
     result = {"provenance": "fully synthetic; no real addresses, IPs, brewery or participants",
-              "seed": SEED, "primary": summarize(rows, 5), "sensitivity": summarize(rows, 10)}
+              "seed": SEED, "primary": summarize(rows, 15), "sensitivity": summarize(rows, 10)}
     with (args.out_dir / "squidwards-locality-synthetic.csv").open("w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, FIELDS, lineterminator="\n")
         writer.writeheader()

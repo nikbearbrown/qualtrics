@@ -80,7 +80,13 @@ def main():
         shutil.copy2(assets / filename, chart_dir / filename)
     results_md = results_md.replace("## How the survey was taken",
         comparison_markdown(compared) + "\n## How the survey was taken", 1)
-    results_md += ("\n### Approximate network origin\n\n"
+    shutil.copy2(assets.parent / "figures" / "squidwards-huntington-travel-time.svg",
+                 chart_dir / "squidwards-huntington-travel-time.svg")
+    results_md += ("\n### Local customer catchment: Huntington Avenue\n\n"
+        "![Simulated travel-time bands](charts/squidwards-huntington-travel-time.svg)\n\n"
+        "In a separate fictional teaching dataset, 1,440/1,800 (80%) are within 15 minutes "
+        "of the Huntington Avenue site next to Northeastern. This is not estimated from IP.\n"
+        "\n### Optional metadata: approximate network origin\n\n"
         "![New England detail](charts/fictional-network-origin-new-england.svg)\n\n"
         "[Zoom out to the full contiguous U.S. map](charts/fictional-network-origin.svg). "
         "Zero known-state records in this fictional example were outside New England.\n")

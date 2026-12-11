@@ -9,15 +9,15 @@
 | Priority | What to do | Why this is worth testing | What to measure |
 | --- | --- | --- | --- |
 | 1 · Low commitment | Rotate one drink or alcohol-free option while keeping the core menu. | 51/88 preferred a mix. You can try it without a permanent menu expansion. | Compare transactions, repeat visits, waste, and contribution margin with comparable shifts. |
-| 2 · Targeted, capped pilot | Run one small live show on an otherwise slow night and promote it to nearby weekly visitors. | **266/392 (67.9%)** of nearby weekly visitors chose live music first, versus **340/1,408 (24.1%)** of everyone else in the Boston exercise. The overall 33.7% hides the audience most likely to return. | Compare incremental visits and margin with similar no-music nights; subtract artist, overtime and promotion costs. |
+| 2 · Targeted, capped pilot | Run one small live show on an otherwise slow night and promote it to nearby weekly visitors. | **478/715 (66.9%)** of nearby weekly visitors chose live music first, versus **227/1,085 (20.9%)** of everyone else in the Boston exercise. The overall 39.2% hides the audience most likely to return. | Compare incremental visits and margin with similar no-music nights; subtract artist, overtime and promotion costs. |
 | 3 · Small pilot | Try a limited snack offering with low spoilage before changing the kitchen. | 37/88 (42.0%) rated snacks very or extremely important in the separate seven-question example. | Track snack attachment, usable margin and waste. Stop if the waste or prep time outweighs the gain. |
 | Defer | Don’t build a recommendation app yet. | 33/88 (37.5%) were very or extremely interested, with no evidence they would use it. | Test a menu card or simple recommendations page first. |
 
-**Who to test it with:** In a separate simulated Boston file, 392 of 1,800 records were from nearby people who visit a brewery weekly. Of that group, 295 (75.3%) reported high repeat-visit intent. Target the one-night show at that segment, then track return visits as well as show-night turnout. Keep the menu rotation as a low-cost test for the wider audience. The segment is a teaching example, not an estimate of local demand.
+**Who to test it with:** In a separate simulated Boston file, 715 of 1,800 records were from nearby people who visit a brewery weekly. Of that group, 538 (75.2%) reported high repeat-visit intent. Target the one-night show at that segment, then track return visits as well as show-night turnout. Keep the menu rotation as a low-cost test for the wider audience. The segment is a teaching example, not an estimate of local demand.
 
 **Break-even example, not a survey result:** If an event costs $240 and you earn $8 in contribution margin per additional visit, it needs 30 additional visits just to cover that cost. Use actual cash and staff costs in a real pilot. Cost-effectiveness is a decision to test, not something this fictional survey can measure.
 
-Squidward’s is an invented small craft brewery near Northeastern’s Boston campus; there is no real business or street address. This repository uses fictional inputs, not any real brewery’s results. The software works with an authorized survey export and its verified codebook.
+Squidward’s is an invented small craft brewery on Huntington Avenue next to Northeastern’s Boston campus; there is no real business at an assigned street number. This repository uses fictional inputs, not any real brewery’s results. The software works with an authorized survey export and its verified codebook.
 
 ![Painted wooden squid figurine beside a miniature blue New England taproom](../assets/squidwards-brand/taproom-hero.webp)
 
@@ -62,6 +62,8 @@ Finished normal/offline records; counts are records, not necessarily unique atte
 Source SHA-256: `d48661b65a3bcc1fde538988f968ea2187e695656c4bbf02ebf283785e81cf2b`
 
 ## What people answered
+
+**Executive summary:** Keep the familiar menu and rotate one option before expanding it. That is the clearest preference in this fictional survey. Interest in snacks and an AI assistant is mixed; test a small change before committing to a kitchen expansion or an app.
 Percentages use each item's valid denominator. Multi-select percentages can exceed 100% in total.
 
 ### visits: How often do you visit a craft brewery?
@@ -135,6 +137,8 @@ Comments counted, not copied or interpreted by the script.
 
 ## Exploratory comparisons
 
+**Executive summary:** The weekly group is a sensible audience for the first menu or snack test, but the differences are small here. Keep the core offering for everyone and track what people actually order.
+
 These two comparisons use finished records with valid answers to both questions. The percentages are within visit-frequency groups, not shares of the entire sample. No weighting, significance tests, or causal claims are used.
 
 ### Preference for a mix of new and familiar options
@@ -161,11 +165,15 @@ Weekly-or-more records show higher preference for a mixed menu than the other tw
 
 ## Advanced demonstration: factor analysis on different data
 
+**Executive summary:** The synthetic answers separate into staff welcome, room comfort, and menu choice. That suggests three different fixes to test in a real taproom: clearer staff help, quieter seating, or an easier-to-read menu. The analysis cannot tell which would bring more customers back.
+
 The seven original items serve different business questions and are not a scale. To demonstrate factor analysis properly, the practice survey now includes [12 agreement items](../assets/squidwards-factor-module.json) about welcome, comfort, and choice. The [separate illustrated factor-analysis lesson](squidwards-factor-analysis.md) uses 600 simulated records on those items, not submissions. It retains three factors using ordinal parallel analysis, inspects rotated loadings, and checks the patterns in a held-out sample. The recovery shows the method on a case with known simulation structure; it does not identify what brings customers in.
 
 Run the [local factor-analysis command](../README.md#optional-advanced-example-factor-analysis), or [open the optional Colab notebook](https://colab.research.google.com/github/nikbearbrown/qualtrics/blob/main/assets/squidwards-factor-analysis.ipynb).
 
 ## How the survey was taken
+
+**Executive summary:** Most normal responses finished, and unfinished sessions tended to end early. Check the opening screen and accessibility before shortening the whole survey. Elapsed time alone doesn’t tell you why someone stopped.
 
 ### Coverage and quality
 - Eligible finished response records: 88.
@@ -196,36 +204,53 @@ Normal/offline response records, including unfinished records. Finished can incl
 Rows or categories with inadequate disclosure-safe evidence are omitted. IP geography does not establish device type or residence.
 
 
-### Approximate network origin
+### Local customer catchment: Huntington Avenue
 
-![New England network-origin detail: Massachusetts 42, Connecticut 21, and Rhode Island 15](../assets/fictional-network-origin-new-england.svg)
+![At the fictional Huntington Avenue brewery next to Northeastern, 80% of the simulation is within 15 minutes.](../figures/squidwards-huntington-travel-time.svg)
 
-**Zoom out:** [View the full contiguous U.S. map](../assets/fictional-network-origin.svg). The fictional file has **0 known-state records outside New England**. Gray means no count was released, not necessarily zero; records without a location cannot be plotted.
+The brewery is fictional and sits on **Huntington Avenue next to Northeastern’s Boston campus**. In the separate 1,800-response locality fixture, **900 (50%)** are within 10 minutes and **540 (30%)** are another five minutes away, for **1,440 (80%) within 15 minutes**. The figure is a site schematic, not measured walking or transit contours. For a real survey, ask about the usual one-way trip and travel mode; an IP can’t tell you either.
 
-The map shows broad network regions, not homes, devices, or proof of a respondent’s physical location. Gray means unavailable or withheld, not necessarily zero. [Accessible region table and source](../assets/fictional-network-origin-table.md).
+[Open the separate New England network-origin map](../assets/fictional-network-origin-new-england.svg) or [zoom out to the contiguous U.S.](../assets/fictional-network-origin.svg). Those maps demonstrate survey metadata using a different fixture; they are not the brewery’s customer catchment.
 
 ## Conditional analysis: who is interested in the assistant?
+
+**Executive summary:** Don’t target the app by age from the overall percentages. Frequent visitors are the better first audience to test in this simulation. Once the age groups have the same mix of visit frequencies, the apparent age pattern reverses.
 
 The original sample cannot answer by age because it did not collect age. In the [separate subgroup exercise](squidwards-conditional-analysis.md), the youngest adult band appears more interested in the raw totals (35.9% extremely interested vs. 22.6% for the oldest band). After comparing the groups at the same visit-frequency mix, the ordering reverses (25.4% vs. 32.9%). This is a deliberately simulated example of a composition effect, not evidence about real people. Study the outcome directly with a cross-tab or ordinal regression; PCA and factor analysis organize predictors or related items, not the answer to “who.”
 
 ## Boston locality: what do nearby visitors want?
 
-The [Boston locality exercise](squidwards-locality-analysis.md) treats an estimated distance of five miles or less as local and keeps unknown distances separate. In the invented dataset, **838 of 1,587 records with a known distance were local (52.8%)**. Local weekly brewery visitors were a sizable group: **392 records**, with **295 of 392 (75.3%)** reporting high repeat-visit intent. **Live music is the useful split:** 67.9% of nearby weekly visitors picked it first, versus 24.1% of everyone else. That contrast is more actionable than 33.7% overall. The lesson also compares menu and access preferences and checks a ten-mile cutoff. This is separate from the New England state map and from the original 100-record survey example. Network origin alone does not identify residence or travel distance.
+**Executive summary:** Nearby weekly visitors are the first audience I’d test for live music. Most of them picked it first, even though it was not the majority choice overall. Measure whether they actually show up and return, rather than using stated preference as a forecast.
+
+The [Boston locality exercise](squidwards-locality-analysis.md) defines nearby as a typical one-way trip of **15 minutes or less**. In this fictional dataset, **715 people** are both nearby and visit breweries weekly or more. **538/715 (75.2%)** say they are likely or very likely to return. **Live music is the useful split:** **66.9%** of those nearby weekly visitors picked it first, versus **20.9%** of everyone else and **39.2%** overall. Test whether that preference translates into visits; it’s not a forecast. The lesson also reruns the segmentation using a stricter **10-minute** cutoff.
 
 ## Written feedback: what the counts don't tell us
+
+**Executive summary:** Try one rotating menu item while keeping the favorites. The invented comments reveal both a desire for novelty and a reason not to replace familiar options. A word count alone would miss that tension.
 
 A [separate set of invented comments](squidwards-comment-analysis.md) shows how a language model can tell apart a request, a complaint, and praise. In that exercise, six of 38 nonblank comments requested or raised a concern about menu rotation and seven praised the menu. Listening only for the word “menu” would miss the distinction. Test a small rotation **alongside** familiar options. The lesson shows exact evidence from the invented comments, how to count overlapping themes, and how to check the coding locally. These are not additional responses to the seven-question example.
 
 ## Test it in the taproom: live music versus a usual night
 
+**Executive summary:** In the simulated trial, music drew more of the intended crowd but did not pay for itself. Try a less expensive show if you retest; don’t book a recurring series on this evidence.
+
 The [paired-night pilot](squidwards-live-music-pilot.md) randomly assigns music within each pair of comparable nights and tests the count of nearby weekly visitors against a no-effect null. In the invented results, music brings **4.75 more nearby regulars per night** (one-sided exact p = **0.016**) and **14 more guests overall**. That falls short of the **30** extra guests needed to break even at the toy costs. It is an audience signal, not a reason to book a series.
-
-## What to do next
-
-Start with a rotating-menu pilot that keeps popular staples, then count actual repeat visits rather than relying on stated intent. Try a single live-music event and compare attendance with a comparable night. Improve audio and captions before the next survey, but do not assume this caused unfinished responses. For a real study, record the recruitment denominator, keep each instrument version, and review small-cell disclosure before sharing.
 
 ## Design reference
 
 The original painted wooden figurine supplied by Nik Bear Brown inspired the mascot, painted-wood palette, and generated taproom illustration above.
 
 <img src="../assets/squidwards-brand/figurine-reference.png" alt="Original painted wooden squid figurine with a blue head, green shirt, and pink feet" width="360">
+
+## Conclusion: executive summary across all analyses
+
+**Rotate one menu item first. Test live music only at a lower cost. Hold off on building an app.** The descriptive answers and written comments both support adding variety without dropping familiar choices. The trip-time exercise shows why the overall result can hide a useful audience: nearby weekly visitors put live music first much more often than everyone else, but the simulated show did not pay for itself. The age exercise shows why you’d target frequent visitors before targeting by age. The factor analysis offers three separate explanations for how guests experience the taproom, not a ranking of what drives sales. And the survey metadata flags where to check for friction, not why people left. **All results are simulated. The recommendations are examples of what to test, not claims about a real brewery.**
+
+### Ranked recommendations
+
+1. **Rotate one drink and keep the familiar favorites.** For two comparable sets of shifts, try one seasonal or alcohol-free option without expanding the full menu. Track orders, margin, waste and return visits. If people simply switch away from a more profitable favorite, don’t expand. **Evidence:** [What people answered](#what-people-answered), [written feedback](#written-feedback-what-the-counts-dont-tell-us).
+2. **Test one less expensive show for nearby weekly visitors.** Use one short acoustic set to check logistics. For an attendance estimate, randomly assign music across several matched pairs of nights at the same prices. Count nearby weekly brewery visitors, actual returning taproom guests, total guests and incremental margin separately. At $8 contribution per extra guest, the simulated 14 extra guests support only $112 in added cost, not the original $240. Don’t book a series based on those numbers. **Evidence:** [Boston locality](#boston-locality-what-do-nearby-visitors-want), [paired-night pilot](#test-it-in-the-taproom-live-music-versus-a-usual-night).
+3. **Try snacks without investing in a kitchen.** Start with two low-spoilage options on selected comparable shifts. Track how often guests add them, what gets wasted, and margin after prep time. **Evidence:** [What people answered](#what-people-answered), [visit-frequency comparison](#snacks-rated-very-or-extremely-important).
+4. **Test one taproom improvement at a time.** Try clearer menu descriptions first if guests struggle to choose; test a designated quiet table later if they struggle to talk. Compare time to find a suitable option or ease of conversation, then check whether behavior changes. The loadings don’t tell you which intervention to choose. **Evidence:** [factor-analysis lesson](squidwards-factor-analysis.md#executive-summary-what-might-be-happening-in-the-taproom).
+5. **Use a menu card before building a recommendation app.** Give weekly visitors a simple recommendations card or page. Track actual use and repeat use before deciding to build. Don’t assume the youngest respondents are the best audience. **Evidence:** [conditional analysis](#conditional-analysis-who-is-interested-in-the-assistant).
+6. **Fix obvious survey friction, then check again.** Test the first screen, links and captions on a phone; compare early exits before and after under similar conditions. Next time, ask about usual one-way travel time and mode rather than guessing from the network map. **Evidence:** [How the survey was taken](#how-the-survey-was-taken), [Huntington Avenue catchment](#local-customer-catchment-huntington-avenue).

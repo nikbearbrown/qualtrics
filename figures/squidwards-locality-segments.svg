@@ -4,18 +4,18 @@
 <rect width="910" height="778" fill="#ffffff"/>
 <g font-family="DejaVu Sans, Arial, sans-serif" fill="#132b34">
 <text x="45" y="55" font-size="32" font-weight="700" fill="#132b34" text-anchor="start">Who is close enough to come back?</text>
-<text x="45" y="85" font-size="15" font-weight="400" fill="#32525b" text-anchor="start">Fictional brewery near Northeastern’s Boston campus · synthetic responses</text>
-<text x="45" y="128" font-size="19" font-weight="700" fill="#132b34" text-anchor="start">Distance coverage (1,800 simulated responses)</text>
-<rect x="45.000" y="148" width="381.756" height="40" fill="#006076"/>
-<text x="235.88" y="173" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Local 46.6%</text>
-<rect x="426.756" y="148" width="341.211" height="40" fill="#913c12"/>
-<text x="597.36" y="173" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Nonlocal 41.6%</text>
-<rect x="767.967" y="148" width="97.033" height="40" fill="#5f7076"/>
-<text x="816.48" y="173" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">Unknown 11.8%</text>
-<text x="45" y="213" font-size="13" font-weight="400" fill="#32525b" text-anchor="start">Among those who reported a distance, 52.8% reported a typical trip of up to 5 miles.</text>
-<text x="45" y="235" font-size="13" font-weight="400" fill="#32525b" text-anchor="start">Across all responses the local share is bounded by 46.6% to 58.4%, depending on unknowns.</text>
+<text x="45" y="85" font-size="15" font-weight="400" fill="#32525b" text-anchor="start">Huntington Avenue next to Northeastern · synthetic responses</text>
+<text x="45" y="128" font-size="19" font-weight="700" fill="#132b34" text-anchor="start">Travel-time coverage (1,800 simulated responses)</text>
+<rect x="45.000" y="148" width="656.000" height="40" fill="#006076"/>
+<text x="373.00" y="173" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Local 80.0%</text>
+<rect x="701.000" y="148" width="143.500" height="40" fill="#913c12"/>
+<text x="772.75" y="173" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Nonlocal 17.5%</text>
+<rect x="844.500" y="148" width="20.500" height="40" fill="#5f7076"/>
+<text x="854.75" y="173" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">Unknown 2.5%</text>
+<text x="45" y="213" font-size="13" font-weight="400" fill="#32525b" text-anchor="start">Among those who reported a travel time, 82.1% reported a typical trip of up to 15 minutes.</text>
+<text x="45" y="235" font-size="13" font-weight="400" fill="#32525b" text-anchor="start">Across all responses the local share is bounded by 80.0% to 82.5%, depending on unknowns.</text>
 <line x1="45" y1="260" x2="865" y2="260" stroke="#c7d5da" stroke-width="1"/>
-<text x="45" y="295" font-size="19" font-weight="700" fill="#132b34" text-anchor="start">High intent to return, by distance and visit frequency</text>
+<text x="45" y="295" font-size="19" font-weight="700" fill="#132b34" text-anchor="start">High intent to return, by travel time and visit frequency</text>
 <text x="45" y="319" font-size="13" font-weight="400" fill="#32525b" text-anchor="start">High intent = likely or very likely; regular = visits breweries weekly or more.</text>
 <line x1="323" y1="347" x2="323" y2="535" stroke="#c7d5da" stroke-width="1"/>
 <text x="323" y="554" font-size="12" font-weight="400" fill="#32525b" text-anchor="middle">0%</text>
@@ -28,60 +28,60 @@
 <line x1="789.0" y1="347" x2="789.0" y2="535" stroke="#c7d5da" stroke-width="1"/>
 <text x="789.0" y="554" font-size="12" font-weight="400" fill="#32525b" text-anchor="middle">100%</text>
 <text x="45" y="371" font-size="14" font-weight="700" fill="#006076" text-anchor="start">Local · weekly+</text>
-<text x="290" y="371" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=392</text>
-<line x1="652.7037776860177" y1="367" x2="692.3895427430457" y2="367" stroke="#006076" stroke-width="2.2"/>
-<line x1="652.7037776860177" y1="363" x2="652.7037776860177" y2="371" stroke="#006076" stroke-width="2"/>
-<line x1="692.3895427430457" y1="363" x2="692.3895427430457" y2="371" stroke="#006076" stroke-width="2"/>
-<circle cx="673.69" cy="367" r="5" fill="#006076"/>
-<text x="858" y="371" font-size="14" font-weight="700" fill="#006076" text-anchor="end">75.3%</text>
+<text x="290" y="371" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=715</text>
+<line x1="658.2960266836726" y1="367" x2="687.7277596961303" y2="367" stroke="#006076" stroke-width="2.2"/>
+<line x1="658.2960266836726" y1="363" x2="658.2960266836726" y2="371" stroke="#006076" stroke-width="2"/>
+<line x1="687.7277596961303" y1="363" x2="687.7277596961303" y2="371" stroke="#006076" stroke-width="2"/>
+<circle cx="673.64" cy="367" r="5" fill="#006076"/>
+<text x="858" y="371" font-size="14" font-weight="700" fill="#006076" text-anchor="end">75.2%</text>
 <text x="45" y="401" font-size="14" font-weight="700" fill="#006076" text-anchor="start">Local · less often</text>
-<text x="290" y="401" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=446</text>
-<line x1="576.251528423325" y1="397" x2="618.6221135431879" y2="397" stroke="#006076" stroke-width="2.2"/>
-<line x1="576.251528423325" y1="393" x2="576.251528423325" y2="401" stroke="#006076" stroke-width="2"/>
-<line x1="618.6221135431879" y1="393" x2="618.6221135431879" y2="401" stroke="#006076" stroke-width="2"/>
-<rect x="593.79" y="393" width="8" height="8" fill="#fff" stroke="#006076" stroke-width="2"/>
-<text x="858" y="401" font-size="14" font-weight="700" fill="#006076" text-anchor="end">59.0%</text>
+<text x="290" y="401" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=725</text>
+<line x1="583.1844373231809" y1="397" x2="616.4093723145143" y2="397" stroke="#006076" stroke-width="2.2"/>
+<line x1="583.1844373231809" y1="393" x2="583.1844373231809" y2="401" stroke="#006076" stroke-width="2"/>
+<line x1="616.4093723145143" y1="393" x2="616.4093723145143" y2="401" stroke="#006076" stroke-width="2"/>
+<rect x="596.03" y="393" width="8" height="8" fill="#fff" stroke="#006076" stroke-width="2"/>
+<text x="858" y="401" font-size="14" font-weight="700" fill="#006076" text-anchor="end">59.4%</text>
 <text x="45" y="431" font-size="14" font-weight="700" fill="#913c12" text-anchor="start">Nonlocal · weekly+</text>
-<text x="290" y="431" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=149</text>
-<line x1="542.1109077467079" y1="427" x2="615.6227567572427" y2="427" stroke="#913c12" stroke-width="2.2"/>
-<line x1="542.1109077467079" y1="423" x2="542.1109077467079" y2="431" stroke="#913c12" stroke-width="2"/>
-<line x1="615.6227567572427" y1="423" x2="615.6227567572427" y2="431" stroke="#913c12" stroke-width="2"/>
-<circle cx="579.46" cy="427" r="5" fill="#913c12"/>
-<text x="858" y="431" font-size="14" font-weight="700" fill="#913c12" text-anchor="end">55.0%</text>
+<text x="290" y="431" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=79</text>
+<line x1="543.0417225734807" y1="427" x2="642.0859128670324" y2="427" stroke="#913c12" stroke-width="2.2"/>
+<line x1="543.0417225734807" y1="423" x2="543.0417225734807" y2="431" stroke="#913c12" stroke-width="2"/>
+<line x1="642.0859128670324" y1="423" x2="642.0859128670324" y2="431" stroke="#913c12" stroke-width="2"/>
+<circle cx="594.34" cy="427" r="5" fill="#913c12"/>
+<text x="858" y="431" font-size="14" font-weight="700" fill="#913c12" text-anchor="end">58.2%</text>
 <text x="45" y="461" font-size="14" font-weight="700" fill="#913c12" text-anchor="start">Nonlocal · less often</text>
-<text x="290" y="461" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=600</text>
-<line x1="475.59180527072687" y1="457" x2="511.38862395081696" y2="457" stroke="#913c12" stroke-width="2.2"/>
-<line x1="475.59180527072687" y1="453" x2="475.59180527072687" y2="461" stroke="#913c12" stroke-width="2"/>
-<line x1="511.38862395081696" y1="453" x2="511.38862395081696" y2="461" stroke="#913c12" stroke-width="2"/>
-<rect x="489.09" y="453" width="8" height="8" fill="#fff" stroke="#913c12" stroke-width="2"/>
-<text x="858" y="461" font-size="14" font-weight="700" fill="#913c12" text-anchor="end">36.5%</text>
+<text x="290" y="461" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=236</text>
+<line x1="499.515859989516" y1="457" x2="558.0815356227467" y2="457" stroke="#913c12" stroke-width="2.2"/>
+<line x1="499.515859989516" y1="453" x2="499.515859989516" y2="461" stroke="#913c12" stroke-width="2"/>
+<line x1="558.0815356227467" y1="453" x2="558.0815356227467" y2="461" stroke="#913c12" stroke-width="2"/>
+<rect x="524.36" y="453" width="8" height="8" fill="#fff" stroke="#913c12" stroke-width="2"/>
+<text x="858" y="461" font-size="14" font-weight="700" fill="#913c12" text-anchor="end">44.1%</text>
 <text x="45" y="491" font-size="14" font-weight="700" fill="#5f7076" text-anchor="start">Unknown · weekly+</text>
-<text x="290" y="491" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=71</text>
-<line x1="591.0245014194113" y1="487" x2="689.0908747138101" y2="487" stroke="#5f7076" stroke-width="2.2"/>
-<line x1="591.0245014194113" y1="483" x2="591.0245014194113" y2="491" stroke="#5f7076" stroke-width="2"/>
-<line x1="689.0908747138101" y1="483" x2="689.0908747138101" y2="491" stroke="#5f7076" stroke-width="2"/>
-<circle cx="644.61" cy="487" r="5" fill="#5f7076"/>
-<text x="858" y="491" font-size="14" font-weight="700" fill="#5f7076" text-anchor="end">69.0%</text>
+<text x="290" y="491" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=15</text>
+<line x1="578.4358089873108" y1="487" x2="756.1584200430659" y2="487" stroke="#5f7076" stroke-width="2.2"/>
+<line x1="578.4358089873108" y1="483" x2="578.4358089873108" y2="491" stroke="#5f7076" stroke-width="2"/>
+<line x1="756.1584200430659" y1="483" x2="756.1584200430659" y2="491" stroke="#5f7076" stroke-width="2"/>
+<circle cx="695.80" cy="487" r="5" fill="#5f7076"/>
+<text x="858" y="491" font-size="14" font-weight="700" fill="#5f7076" text-anchor="end">80.0%</text>
 <text x="45" y="521" font-size="14" font-weight="700" fill="#5f7076" text-anchor="start">Unknown · less often</text>
-<text x="290" y="521" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=142</text>
-<line x1="508.6321817760148" y1="517" x2="584.196314986092" y2="517" stroke="#5f7076" stroke-width="2.2"/>
-<line x1="508.6321817760148" y1="513" x2="508.6321817760148" y2="521" stroke="#5f7076" stroke-width="2"/>
-<line x1="584.196314986092" y1="513" x2="584.196314986092" y2="521" stroke="#5f7076" stroke-width="2"/>
-<rect x="542.15" y="513" width="8" height="8" fill="#fff" stroke="#5f7076" stroke-width="2"/>
-<text x="858" y="521" font-size="14" font-weight="700" fill="#5f7076" text-anchor="end">47.9%</text>
+<text x="290" y="521" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">n=30</text>
+<line x1="477.49822548488737" y1="517" x2="634.5017745151126" y2="517" stroke="#5f7076" stroke-width="2.2"/>
+<line x1="477.49822548488737" y1="513" x2="477.49822548488737" y2="521" stroke="#5f7076" stroke-width="2"/>
+<line x1="634.5017745151126" y1="513" x2="634.5017745151126" y2="521" stroke="#5f7076" stroke-width="2"/>
+<rect x="552.00" y="513" width="8" height="8" fill="#fff" stroke="#5f7076" stroke-width="2"/>
+<text x="858" y="521" font-size="14" font-weight="700" fill="#5f7076" text-anchor="end">50.0%</text>
 <text x="45" y="581" font-size="12" font-weight="400" fill="#32525b" text-anchor="start">Whiskers: 95% Wilson intervals. Reported intent is not observed behavior.</text>
 <line x1="45" y1="605" x2="865" y2="605" stroke="#c7d5da" stroke-width="1"/>
 <text x="45" y="642" font-size="19" font-weight="700" fill="#132b34" text-anchor="start">Live music is a much bigger draw for local regulars</text>
 <text x="45" y="666" font-size="13" font-weight="400" fill="#32525b" text-anchor="start">Share naming live music their top event choice</text>
 <text x="45" y="706" font-size="14" font-weight="700" fill="#006076" text-anchor="start">Local weekly+</text>
-<text x="290" y="706" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">266/392</text>
+<text x="290" y="706" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">478/715</text>
 <rect x="323" y="694" width="466" height="15" fill="#e5ecee"/>
-<rect x="323" y="694" width="316.21" height="15" fill="#006076"/>
-<text x="858" y="706" font-size="14" font-weight="700" fill="#006076" text-anchor="end">67.9%</text>
+<rect x="323" y="694" width="311.54" height="15" fill="#006076"/>
+<text x="858" y="706" font-size="14" font-weight="700" fill="#006076" text-anchor="end">66.9%</text>
 <text x="45" y="743" font-size="14" font-weight="700" fill="#5f7076" text-anchor="start">Everyone else</text>
-<text x="290" y="743" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">340/1,408</text>
+<text x="290" y="743" font-size="13" font-weight="400" fill="#32525b" text-anchor="end">227/1,085</text>
 <rect x="323" y="731" width="466" height="15" fill="#e5ecee"/>
-<rect x="323" y="731" width="112.53" height="15" fill="#5f7076"/>
-<text x="858" y="743" font-size="14" font-weight="700" fill="#5f7076" text-anchor="end">24.1%</text>
+<rect x="323" y="731" width="97.49" height="15" fill="#5f7076"/>
+<text x="858" y="743" font-size="14" font-weight="700" fill="#5f7076" text-anchor="end">20.9%</text>
 </g>
 </svg>

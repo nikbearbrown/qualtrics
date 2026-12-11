@@ -62,7 +62,7 @@ python3 scripts/analyze_export.py assets/squidwards-fictional-export.csv assets/
 python3 scripts/run_brewery_example.py --out-dir build/brewery-walkthrough
 ```
 
-The analyzer creates aggregate JSON and Markdown with linked SVG charts. Keep the report and its current chart files together. The skill adds interpretation and limitations. The two main result sections are **What people answered** and **How the survey was taken**. The full worked example adds two defined subgroup comparisons and a fictional network-origin map. It explains why these unrelated items do not support factor analysis. For real surveys, a geographic chart requires approved data, and exported location is approximate network origin, not residence.
+The analyzer creates aggregate JSON and Markdown with linked SVG charts. Keep the report and its current chart files together. The skill adds interpretation and limitations. The two main result sections are **What people answered** and **How the survey was taken**. The full worked example adds subgroup comparisons and a fictional Huntington Avenue catchment diagram: 80% are within 15 minutes by design. A separate regional network-origin map demonstrates survey metadata, not travel time. Each analysis leads with the takeaway and suggested next test, then gives charts, counts and methods. It explains why these unrelated items do not support factor analysis. For real surveys, a geographic chart requires approved data, and exported location is approximate network origin, not residence.
 
 ## Practice with Squidward’s Brewery
 
@@ -114,7 +114,7 @@ python scripts/squidwards_conditional_analysis.py --out-dir build/squidwards-con
 
 ## Optional locality analysis: nearby regulars
 
-The Boston [locality lesson](references/squidwards-locality-analysis.md) uses estimated-distance bands and visit frequency in a separate synthetic file. It shows how to count known locals, retain unknowns, compare nearby regulars against other segments, and test a second distance cutoff. No real addresses, age, or location are collected by the live practice form.
+The Boston [locality lesson](references/squidwards-locality-analysis.md) uses synthetic travel times to Huntington Avenue and visit frequency. It sets 80% of the teaching sample within 15 minutes, retains unknowns, and checks a stricter 10-minute cutoff. No real addresses, age, or location are collected by the live practice form.
 
 [Paired live-music field test](references/squidwards-live-music-pilot.md): check actual attendance and break-even against the survey recommendation.
 
