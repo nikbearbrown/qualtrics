@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-labelledby="title"><title id="title">Squidward’s Brewery mascot badge</title>
+<rect x="6" y="6" width="188" height="188" rx="48" fill="#172d4d"/>
+<path d="M24 129c18 1 29-4 38-11 10 8 20 11 31 10 13 0 25-4 35-10 14 8 30 12 49 10v19H24Z" fill="#77a055"/>
+<path d="M32 94c-5-23 24-49 55-55 37-8 71 7 78 34 4 16-5 31-19 37-12 6-24 6-37 7l-1 26c-1 10-7 15-15 15-9-1-13-8-12-18l2-23c-18-1-46-3-51-23Z" fill="#75b3dc"/>
+<path d="M61 105c-9-6-7-17-1-22 6-5 15-4 21 2 4 5 3 17-3 22-4 4-12 3-17-2Zm49 0c-8-6-7-17-1-22 6-5 15-4 21 2 4 5 4 17-2 22-5 4-13 3-18-2Z" fill="#f8ecda"/>
+<path d="M56 93c0-8 6-14 14-14 9 0 13 6 14 13zm49 0c0-8 6-14 14-14 9 0 13 6 14 13z" fill="#2e4f88"/>
+<path d="M70 94v6m50-6v6" stroke="#a92e33" stroke-width="5" stroke-linecap="round"/>
+<g fill="#2e4f88"><ellipse cx="75" cy="56" rx="4" ry="3"/><ellipse cx="95" cy="51" rx="4" ry="3"/><ellipse cx="116" cy="53" rx="4" ry="3"/><ellipse cx="137" cy="61" rx="4" ry="3"/></g>
+<path d="M43 158q13 1 23-5m65 1q11 5 23 4" fill="none" stroke="#f0abb9" stroke-width="5" stroke-linecap="round"/>
+<path d="M48 177H152" fill="none" stroke="#f8ecda" stroke-width="1.6" opacity=".55" stroke-linecap="round"/>
+</svg>

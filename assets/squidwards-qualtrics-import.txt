@@ -1,0 +1,83 @@
+[[AdvancedFormat]]
+[[Block:Brewery feedback]]
+[[Question:DB]]
+Squidward’s Brewery: fictional craft brewery survey
+This is a fictional Qualtrics demo. Do not collect actual responses. You can skip any item. Do not enter identifying information.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:visits]]
+How often do you visit a craft brewery?
+[[AdvancedChoices]]
+[[Choice:1]]
+Yearly or less
+[[Choice:2]]
+Monthly
+[[Choice:3]]
+Weekly or more
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:experience]]
+What mix would make you most likely to return?
+[[AdvancedChoices]]
+[[Choice:1]]
+Mostly familiar
+[[Choice:2]]
+A mix of new and familiar
+[[Choice:3]]
+Mostly new
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:music]]
+Which best describes your interest in live music?
+[[AdvancedChoices]]
+[[Choice:1]]
+Not interested
+[[Choice:2]]
+Interested, have not attended
+[[Choice:3]]
+Have attended
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:snacks]]
+How important are snacks to your taproom visit?
+[[AdvancedChoices]]
+[[Choice:1]]
+Not at all
+[[Choice:2]]
+Slightly
+[[Choice:3]]
+Moderately
+[[Choice:4]]
+Very
+[[Choice:5]]
+Extremely
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ai_interest]]
+How interested are you in an assistant for local brewery recommendations?
+[[AdvancedChoices]]
+[[Choice:1]]
+Not at all
+[[Choice:2]]
+Slightly
+[[Choice:3]]
+Moderately
+[[Choice:4]]
+Very
+[[Choice:5]]
+Extremely
+
+[[Question:MC:MultipleAnswer:Vertical]]
+[[ID:barriers]]
+What made it harder to finish the experience?
+[[AdvancedChoices]]
+[[Choice:1]]
+Audio or captions
+[[Choice:2]]
+Access issue
+[[Choice:3]]
+None
+
+[[Question:TE:Essay]]
+[[ID:comment]]
+What could we improve?

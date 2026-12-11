@@ -1,0 +1,269 @@
+{
+  "title": "SEIS AI Lab Workshop Evaluation",
+  "intro": "Your feedback will help improve future workshops. Participation is voluntary. You may skip any question. Do not include names, emails, or other identifying information.",
+  "blocks": [
+    {
+      "title": "Workshop feedback",
+      "items": [
+        {
+          "id": "workshop",
+          "type": "dropdown",
+          "level": "nominal",
+          "prompt": "Which workshop are you giving feedback on?",
+          "analysis": "Select workshop for the per-event scorecard; unknown event stays separate.",
+          "choices": [
+            {
+              "label": "December 15, 2026 | EaseKid Dictionary and the Northeastern HPC cluster",
+              "code": 1
+            },
+            {
+              "label": "Another SEIS AI Lab workshop",
+              "code": 2
+            },
+            {
+              "label": "Not sure",
+              "code": 3,
+              "status": "not_sure"
+            }
+          ]
+        },
+        {
+          "id": "understanding",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "How well do you understand the main topic after attending this workshop?",
+          "analysis": "Describe post-workshop self-reported understanding, not gain.",
+          "choices": [
+            {
+              "label": "Not at all well",
+              "code": 1
+            },
+            {
+              "label": "Slightly well",
+              "code": 2
+            },
+            {
+              "label": "Moderately well",
+              "code": 3
+            },
+            {
+              "label": "Very well",
+              "code": 4
+            },
+            {
+              "label": "Extremely well",
+              "code": 5
+            },
+            {
+              "label": "Not sure",
+              "code": 6,
+              "status": "not_sure"
+            }
+          ]
+        },
+        {
+          "id": "use_30_days",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "How likely are you to use something from this workshop in the next 30 days?",
+          "analysis": "Identify the 30-day intention distribution among applicable respondents.",
+          "choices": [
+            {
+              "label": "Very unlikely",
+              "code": 1
+            },
+            {
+              "label": "Somewhat unlikely",
+              "code": 2
+            },
+            {
+              "label": "Neither likely nor unlikely",
+              "code": 3
+            },
+            {
+              "label": "Somewhat likely",
+              "code": 4
+            },
+            {
+              "label": "Very likely",
+              "code": 5
+            },
+            {
+              "label": "Not sure",
+              "code": 6,
+              "status": "not_sure"
+            },
+            {
+              "label": "Not applicable",
+              "code": 7,
+              "status": "not_applicable"
+            }
+          ]
+        },
+        {
+          "id": "delivery",
+          "type": "single",
+          "level": "nominal",
+          "prompt": "How well did the workshop cover the topic described in the event announcement?",
+          "analysis": "Decide whether event descriptions match what was delivered.",
+          "choices": [
+            {
+              "label": "Not at all well",
+              "code": 1
+            },
+            {
+              "label": "Slightly well",
+              "code": 2
+            },
+            {
+              "label": "Moderately well",
+              "code": 3
+            },
+            {
+              "label": "Very well",
+              "code": 4
+            },
+            {
+              "label": "Extremely well",
+              "code": 5
+            },
+            {
+              "label": "I did not see the announcement",
+              "code": 6,
+              "status": "not_applicable"
+            }
+          ]
+        },
+        {
+          "id": "pace",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "How did the pace of the workshop feel?",
+          "analysis": "Plan pacing changes from the slow/right/fast distribution.",
+          "choices": [
+            {
+              "label": "Too slow",
+              "code": 1
+            },
+            {
+              "label": "About right",
+              "code": 2
+            },
+            {
+              "label": "Too fast",
+              "code": 3
+            },
+            {
+              "label": "Not sure",
+              "code": 4,
+              "status": "not_sure"
+            }
+          ]
+        },
+        {
+          "id": "materials",
+          "type": "single",
+          "level": "nominal",
+          "prompt": "Were you able to find the materials the presenter pointed to?",
+          "analysis": "Check how often people who looked could find the resources.",
+          "choices": [
+            {
+              "label": "Yes, all of them",
+              "code": 1
+            },
+            {
+              "label": "Yes, some of them",
+              "code": 2
+            },
+            {
+              "label": "No",
+              "code": 3
+            },
+            {
+              "label": "I did not look for them",
+              "code": 4,
+              "status": "not_applicable"
+            },
+            {
+              "label": "No materials were mentioned",
+              "code": 5,
+              "status": "not_applicable"
+            },
+            {
+              "label": "Not sure",
+              "code": 6,
+              "status": "not_sure"
+            }
+          ]
+        },
+        {
+          "id": "barriers",
+          "type": "multi",
+          "level": "nominal",
+          "prompt": "What, if anything, made it hard to follow or participate? Select all that apply.",
+          "analysis": "Prioritize delivery fixes; denominator is respondents answering this item.",
+          "choices": [
+            {
+              "label": "Audio, captions, or readability",
+              "code": 1
+            },
+            {
+              "label": "Connection or platform problems",
+              "code": 2
+            },
+            {
+              "label": "Setup, permissions, or tool access",
+              "code": 3
+            },
+            {
+              "label": "Unfamiliar terms or missing background",
+              "code": 4
+            },
+            {
+              "label": "Not enough time to try the activity",
+              "code": 5
+            },
+            {
+              "label": "Other barrier",
+              "code": 6
+            },
+            {
+              "label": "None",
+              "code": 7,
+              "exclusive": true
+            }
+          ]
+        },
+        {
+          "id": "future_formats",
+          "type": "multi",
+          "level": "nominal",
+          "prompt": "Which formats would you consider attending in the future? Select all that apply.",
+          "analysis": "Plan format mix; report endorsement among respondents answering this item.",
+          "choices": [
+            {
+              "label": "Hands-on technical workshops",
+              "code": 1
+            },
+            {
+              "label": "AI research or project presentations",
+              "code": 2
+            },
+            {
+              "label": "Neither",
+              "code": 3,
+              "exclusive": true
+            }
+          ]
+        },
+        {
+          "id": "comment",
+          "type": "text",
+          "level": "text",
+          "prompt": "What is one thing we could change to improve this workshop? (Optional. Please do not include names, contact details, or other identifying information.)",
+          "analysis": "Count comments and privately code actionable themes; no raw comments in the report."
+        }
+      ]
+    }
+  ]
+}

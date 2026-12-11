@@ -1,0 +1,21 @@
+{
+  "slug": "qualtrics",
+  "origin": "original",
+  "summary": "Original survey audit, import and aggregate reporting workflow with a fully fictional example.",
+  "derivedFrom": [],
+  "references": [
+    {
+      "label": "Qualtrics import and export documentation",
+      "url": "https://www.qualtrics.com/support/survey-platform/survey-module/survey-tools/import-and-export-surveys/"
+    },
+    {
+      "label": "Qualtrics field definitions",
+      "url": "https://www.qualtrics.com/support/survey-platform/data-and-analysis-module/data/download-data/understanding-your-dataset/"
+    },
+    {
+      "label": "Northeastern Qualtrics policy",
+      "url": "https://qualtrics.northeastern.edu/qualtrics-policy/"
+    }
+  ],
+  "refactored": "2026-12-11"
+}

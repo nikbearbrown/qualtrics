@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="251" viewBox="0 0 840 251" role="img" aria-labelledby="title desc">
+<title id="title">Share selecting an option</title><desc id="desc">Valid answers: n = 88 · percent of valid item responses Exact values are listed in the accompanying report.</desc>
+<rect width="100%" height="100%" rx="12" fill="#f7f9fc"/>
+<g font-family="system-ui,sans-serif" fill="#182c42" font-size="15">
+<text x="26" y="34" font-size="22" font-weight="700">Share selecting an option</text>
+<text x="26" y="61" fill="#40536b">Valid answers: n = 88 · percent of valid item responses</text>
+<line x1="320.0" x2="320.0" y1="80" y2="206" stroke="#d0dae5"/>
+<text x="320.0" y="230" text-anchor="middle" fill="#40536b">0%</text>
+<line x1="414.0" x2="414.0" y1="80" y2="206" stroke="#d0dae5"/>
+<text x="414.0" y="230" text-anchor="middle" fill="#40536b">25%</text>
+<line x1="508.0" x2="508.0" y1="80" y2="206" stroke="#d0dae5"/>
+<text x="508.0" y="230" text-anchor="middle" fill="#40536b">50%</text>
+<line x1="602.0" x2="602.0" y1="80" y2="206" stroke="#d0dae5"/>
+<text x="602.0" y="230" text-anchor="middle" fill="#40536b">75%</text>
+<line x1="696.0" x2="696.0" y1="80" y2="206" stroke="#d0dae5"/>
+<text x="696.0" y="230" text-anchor="middle" fill="#40536b">100%</text>
+<text x="26" y="108">Audio or captions</text>
+<line x1="320" x2="375.65" y1="103" y2="103" stroke="#87babc" stroke-width="3"/>
+<circle cx="375.65" cy="103" r="6" fill="#005e62"/>
+<text x="388.65" y="108" font-weight="700">14.8%</text>
+<text x="26" y="147">Access issue</text>
+<line x1="320" x2="354.22" y1="142" y2="142" stroke="#87babc" stroke-width="3"/>
+<circle cx="354.22" cy="142" r="6" fill="#005e62"/>
+<text x="367.22" y="147" font-weight="700">9.1%</text>
+<text x="26" y="186">None</text>
+<line x1="320" x2="614.78" y1="181" y2="181" stroke="#87babc" stroke-width="3"/>
+<circle cx="614.78" cy="181" r="6" fill="#005e62"/>
+<text x="627.78" y="186" font-weight="700">78.4%</text>
+</g></svg>

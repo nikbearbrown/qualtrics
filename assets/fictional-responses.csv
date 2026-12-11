@@ -1,0 +1,27 @@
+ResponseId,Status,Finished,Duration (in seconds),understanding,barriers_1,barriers_2,barriers_3,comment
+ResponseId,Status,Finished,Duration (in seconds),understanding,barriers_1,barriers_2,barriers_3,comment
+"{""ImportId"":""ResponseId""}","{""ImportId"":""Status""}","{""ImportId"":""Finished""}","{""ImportId"":""Duration (in seconds)""}","{""ImportId"":""understanding""}","{""ImportId"":""barriers_1""}","{""ImportId"":""barriers_2""}","{""ImportId"":""barriers_3""}","{""ImportId"":""comment""}"
+FICT_0,0,1,40,1,1,0,0,Fictional comment.
+FICT_1,0,1,40,1,1,0,0,Fictional comment.
+FICT_2,0,1,40,1,1,0,0,Fictional comment.
+FICT_3,0,1,80,2,1,1,0,Fictional comment.
+FICT_4,0,1,80,2,1,1,0,Fictional comment.
+FICT_5,0,1,80,2,1,1,0,Fictional comment.
+FICT_6,0,1,130,3,0,1,0,
+FICT_7,0,1,130,3,0,1,0,
+FICT_8,0,1,130,3,0,1,0,
+FICT_9,0,1,350,9,0,0,1,
+FICT_10,0,1,350,9,0,0,1,
+FICT_11,0,1,350,9,0,0,1,
+FICT_12,0,1,90000,99,0,0,1,
+FICT_13,0,1,90000,99,0,0,1,
+FICT_14,0,1,90000,99,0,0,1,
+DEMO_TEST_0,2,1,1,1,0,0,1,test
+DEMO_PARTIAL_0,0,0,1,-7,,,,
+DEMO_SYNTHETIC_0,256,1,1,1,0,0,1,test
+DEMO_TEST_1,2,1,1,1,0,0,1,test
+DEMO_PARTIAL_1,0,0,1,-7,,,,
+DEMO_SYNTHETIC_1,256,1,1,1,0,0,1,test
+DEMO_TEST_2,2,1,1,1,0,0,1,test
+DEMO_PARTIAL_2,0,0,1,-7,,,,
+DEMO_SYNTHETIC_2,256,1,1,1,0,0,1,test

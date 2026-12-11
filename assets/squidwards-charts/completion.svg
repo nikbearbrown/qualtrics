@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="203" viewBox="0 0 840 203" role="img" aria-labelledby="title desc">
+<title id="title">How many records were marked Finished?</title><desc id="desc">Normal or offline response records · n = 96 Exact values are listed in the accompanying report.</desc>
+<rect width="100%" height="100%" rx="12" fill="#f7f9fc"/>
+<g font-family="system-ui,sans-serif" fill="#182c42" font-size="15">
+<text x="26" y="34" font-size="22" font-weight="700">How many records were marked Finished?</text>
+<text x="26" y="61" fill="#40536b">Normal or offline response records · n = 96</text>
+<rect x="26.00" y="85" width="722.33" height="30" fill="#005e62"/>
+<rect x="748.33" y="85" width="65.67" height="30" fill="#a34e0e"/>
+<rect x="26" y="132" width="14" height="14" rx="2" fill="#005e62"/>
+<text x="51" y="145">Finished: 88 (91.7%)</text>
+<rect x="26" y="158" width="14" height="14" rx="2" fill="#a34e0e"/>
+<text x="51" y="171">Unfinished: 8 (8.3%)</text>
+</g></svg>

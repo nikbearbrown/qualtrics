@@ -1,0 +1,161 @@
+{
+  "title": "Squidward’s Brewery: fictional craft brewery survey",
+  "intro": "This is a fictional Qualtrics demo. Do not collect actual responses. You can skip any item. Do not enter identifying information.",
+  "blocks": [
+    {
+      "title": "Brewery feedback",
+      "items": [
+        {
+          "id": "visits",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "How often do you visit a craft brewery?",
+          "analysis": "Summarize respondent feedback for the fictional brewery case.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Yearly or less"
+            },
+            {
+              "code": 2,
+              "label": "Monthly"
+            },
+            {
+              "code": 3,
+              "label": "Weekly or more"
+            }
+          ]
+        },
+        {
+          "id": "experience",
+          "type": "single",
+          "level": "nominal",
+          "prompt": "What mix would make you most likely to return?",
+          "analysis": "Summarize respondent feedback for the fictional brewery case.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Mostly familiar"
+            },
+            {
+              "code": 2,
+              "label": "A mix of new and familiar"
+            },
+            {
+              "code": 3,
+              "label": "Mostly new"
+            }
+          ]
+        },
+        {
+          "id": "music",
+          "type": "single",
+          "level": "nominal",
+          "prompt": "Which best describes your interest in live music?",
+          "analysis": "Summarize respondent feedback for the fictional brewery case.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Not interested"
+            },
+            {
+              "code": 2,
+              "label": "Interested, have not attended"
+            },
+            {
+              "code": 3,
+              "label": "Have attended"
+            }
+          ]
+        },
+        {
+          "id": "snacks",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "How important are snacks to your taproom visit?",
+          "analysis": "Summarize respondent feedback for the fictional brewery case.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Not at all"
+            },
+            {
+              "code": 2,
+              "label": "Slightly"
+            },
+            {
+              "code": 3,
+              "label": "Moderately"
+            },
+            {
+              "code": 4,
+              "label": "Very"
+            },
+            {
+              "code": 5,
+              "label": "Extremely"
+            }
+          ]
+        },
+        {
+          "id": "ai_interest",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "How interested are you in an assistant for local brewery recommendations?",
+          "analysis": "Summarize respondent feedback for the fictional brewery case.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Not at all"
+            },
+            {
+              "code": 2,
+              "label": "Slightly"
+            },
+            {
+              "code": 3,
+              "label": "Moderately"
+            },
+            {
+              "code": 4,
+              "label": "Very"
+            },
+            {
+              "code": 5,
+              "label": "Extremely"
+            }
+          ]
+        },
+        {
+          "id": "barriers",
+          "type": "multi",
+          "level": "nominal",
+          "prompt": "What made it harder to finish the experience?",
+          "analysis": "Summarize respondent feedback for the fictional brewery case.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Audio or captions"
+            },
+            {
+              "code": 2,
+              "label": "Access issue"
+            },
+            {
+              "code": 3,
+              "label": "None",
+              "exclusive": true
+            }
+          ]
+        },
+        {
+          "id": "comment",
+          "type": "text",
+          "level": "text",
+          "prompt": "What could we improve?",
+          "analysis": "Summarize respondent feedback for the fictional brewery case."
+        }
+      ]
+    }
+  ]
+}

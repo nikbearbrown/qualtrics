@@ -1,0 +1,103 @@
+ResponseId,Status,Finished,Duration (in seconds),Progress,DistributionChannel,UserLanguage,NetworkRegionDemo,visits,experience,music,snacks,ai_interest,barriers_1,barriers_2,barriers_3,comment
+ResponseId,Status,Finished,Duration (in seconds),Progress,DistributionChannel,UserLanguage,NetworkRegionDemo,visits,experience,music,snacks,ai_interest,barriers_1,barriers_2,barriers_3,comment
+"{""ImportId"": ""ResponseId""}","{""ImportId"": ""Status""}","{""ImportId"": ""Finished""}","{""ImportId"": ""Duration (in seconds)""}","{""ImportId"": ""Progress""}","{""ImportId"": ""DistributionChannel""}","{""ImportId"": ""UserLanguage""}","{""ImportId"": ""NetworkRegionDemo""}","{""ImportId"": ""visits""}","{""ImportId"": ""experience""}","{""ImportId"": ""music""}","{""ImportId"": ""snacks""}","{""ImportId"": ""ai_interest""}","{""ImportId"": ""barriers_1""}","{""ImportId"": ""barriers_2""}","{""ImportId"": ""barriers_3""}","{""ImportId"": ""comment""}"
+SYNTH_001,0,1,136,100,anonymous,EN,MA,1,1,1,4,4,1,1,0,Fictional comment.
+SYNTH_002,0,1,478,100,anonymous,EN,MA,2,3,2,2,5,0,0,1,
+SYNTH_003,0,1,511,100,anonymous,EN,MA,2,2,1,4,1,0,0,1,
+SYNTH_004,0,1,314,100,anonymous,EN,MA,2,3,2,1,1,0,0,1,
+SYNTH_005,0,1,318,100,anonymous,EN,MA,3,2,1,4,1,0,0,1,
+SYNTH_006,0,1,474,100,anonymous,EN,MA,1,2,3,1,2,0,0,1,Fictional comment.
+SYNTH_007,0,1,402,100,anonymous,EN,MA,3,1,2,3,4,0,0,1,
+SYNTH_008,0,1,317,100,anonymous,EN,MA,3,3,1,5,3,1,0,0,
+SYNTH_009,0,1,313,100,anonymous,EN,MA,1,3,2,3,4,0,0,1,
+SYNTH_010,0,1,74,100,anonymous,EN,MA,1,2,3,3,2,0,0,1,
+SYNTH_011,0,1,469,100,anonymous,EN,MA,2,1,2,2,1,0,0,1,Fictional comment.
+SYNTH_012,0,1,482,100,anonymous,EN,MA,1,2,1,2,4,0,1,0,
+SYNTH_013,0,1,326,100,anonymous,EN,MA,3,2,1,3,1,0,0,1,
+SYNTH_014,0,1,559,100,anonymous,EN,MA,3,2,3,4,4,0,0,1,
+SYNTH_015,0,1,366,100,anonymous,EN,MA,2,2,1,4,3,1,0,0,
+SYNTH_016,0,1,277,100,anonymous,EN,MA,2,2,1,5,4,0,0,1,Fictional comment.
+SYNTH_017,0,1,343,100,anonymous,EN,MA,2,2,2,5,3,0,0,1,
+SYNTH_018,0,1,332,100,anonymous,EN,MA,2,2,2,4,5,0,0,1,
+SYNTH_019,0,1,296,100,anonymous,EN,MA,2,2,1,3,1,0,0,1,
+SYNTH_020,0,1,373,100,anonymous,EN,MA,1,1,3,4,2,0,0,1,
+SYNTH_021,0,1,472,100,anonymous,EN,MA,2,2,2,3,2,0,0,1,Fictional comment.
+SYNTH_022,0,1,606,100,anonymous,EN,MA,2,2,2,2,2,1,0,0,
+SYNTH_023,0,1,81,100,anonymous,EN,MA,3,1,3,3,1,0,1,0,
+SYNTH_024,0,1,75,100,anonymous,EN,MA,1,3,2,4,3,0,0,1,
+SYNTH_025,0,1,215,100,anonymous,EN,MA,2,2,2,4,1,0,0,1,
+SYNTH_026,0,1,371,100,anonymous,EN,MA,3,1,1,5,5,0,0,1,Fictional comment.
+SYNTH_027,0,1,106,100,anonymous,EN,MA,2,3,2,3,3,0,0,1,
+SYNTH_028,0,1,482,100,anonymous,EN,MA,3,1,2,1,1,0,0,1,
+SYNTH_029,0,1,423,100,anonymous,EN,MA,2,2,2,3,1,1,0,0,
+SYNTH_030,0,1,357,100,anonymous,EN,MA,2,2,2,2,4,0,0,1,
+SYNTH_031,0,1,564,100,anonymous,EN,MA,3,2,1,5,3,0,0,1,Fictional comment.
+SYNTH_032,0,1,378,100,anonymous,EN,MA,2,2,1,2,3,0,0,1,
+SYNTH_033,0,1,571,100,anonymous,EN,MA,3,2,2,4,2,0,0,1,
+SYNTH_034,0,1,293,100,anonymous,EN,MA,2,1,3,4,5,0,1,0,
+SYNTH_035,0,1,213,100,anonymous,EN,MA,3,2,3,4,5,0,0,1,
+SYNTH_036,0,1,494,100,anonymous,EN,MA,1,2,1,3,1,1,0,0,Fictional comment.
+SYNTH_037,0,1,395,100,anonymous,EN,MA,2,1,3,2,4,0,0,1,
+SYNTH_038,0,1,532,100,anonymous,EN,MA,3,2,3,3,5,0,0,1,
+SYNTH_039,0,1,554,100,anonymous,EN,MA,2,2,2,5,1,0,0,1,
+SYNTH_040,0,1,408,100,anonymous,EN,MA,1,2,1,4,1,0,0,1,
+SYNTH_041,0,1,426,100,anonymous,EN,MA,2,3,1,3,1,0,0,1,Fictional comment.
+SYNTH_042,0,1,342,100,anonymous,EN,MA,3,2,2,2,3,0,0,1,
+SYNTH_043,0,1,431,100,anonymous,EN,CT,2,3,2,4,5,1,0,0,
+SYNTH_044,0,1,262,100,anonymous,EN,CT,3,1,2,1,1,0,0,1,
+SYNTH_045,0,1,479,100,anonymous,EN,CT,2,1,3,4,3,0,1,0,
+SYNTH_046,0,1,239,100,anonymous,EN,CT,2,1,1,5,3,0,0,1,Fictional comment.
+SYNTH_047,0,1,358,100,anonymous,EN,CT,3,2,2,4,3,0,0,1,
+SYNTH_048,0,1,239,100,anonymous,EN,CT,3,2,3,4,1,0,0,1,
+SYNTH_049,0,1,464,100,anonymous,EN,CT,1,2,1,1,5,0,0,1,
+SYNTH_050,0,1,339,100,anonymous,EN,CT,3,2,1,4,2,1,0,0,
+SYNTH_051,0,1,584,100,anonymous,EN,CT,3,2,2,2,3,0,0,1,Fictional comment.
+SYNTH_052,0,1,475,100,anonymous,EN,CT,2,2,2,2,5,0,0,1,
+SYNTH_053,0,1,361,100,anonymous,EN,CT,1,2,3,4,3,0,0,1,
+SYNTH_054,0,1,154,100,anonymous,EN,CT,2,3,2,3,4,0,0,1,
+SYNTH_055,0,1,195,100,anonymous,EN,CT,2,1,2,3,3,0,0,1,
+SYNTH_056,0,1,307,100,anonymous,EN,CT,3,2,1,4,4,0,1,0,Fictional comment.
+SYNTH_057,0,1,576,100,anonymous,EN,CT,1,3,1,4,5,1,0,0,
+SYNTH_058,0,1,573,100,anonymous,EN,CT,3,3,2,2,1,0,0,1,
+SYNTH_059,0,1,95,100,anonymous,EN,CT,3,2,2,5,3,0,0,1,
+SYNTH_060,0,1,431,100,anonymous,EN,CT,3,1,2,2,5,0,0,1,
+SYNTH_061,0,1,194,100,anonymous,EN,CT,3,2,2,2,4,0,0,1,Fictional comment.
+SYNTH_062,0,1,144,100,anonymous,EN,CT,2,2,3,2,4,0,0,1,
+SYNTH_063,0,1,71,100,anonymous,EN,CT,2,2,2,3,2,0,0,1,
+SYNTH_064,0,1,107,100,anonymous,EN,RI,1,2,2,2,5,1,0,0,
+SYNTH_065,0,1,343,100,anonymous,EN,RI,2,2,2,4,3,0,0,1,
+SYNTH_066,0,1,470,100,anonymous,EN,RI,1,1,3,2,1,0,0,1,Fictional comment.
+SYNTH_067,0,1,104,100,anonymous,EN,RI,3,2,3,4,2,0,1,0,
+SYNTH_068,0,1,254,100,anonymous,EN,RI,1,1,2,2,2,0,0,1,
+SYNTH_069,0,1,178,100,anonymous,EN,RI,3,2,3,2,3,0,0,1,
+SYNTH_070,0,1,146,100,anonymous,EN,RI,2,1,2,3,4,0,0,1,
+SYNTH_071,0,1,227,100,anonymous,EN,RI,3,3,3,2,5,1,0,0,Fictional comment.
+SYNTH_072,0,1,89,100,anonymous,EN,RI,2,2,3,4,5,0,0,1,
+SYNTH_073,0,1,526,100,anonymous,EN,RI,2,2,2,4,4,0,0,1,
+SYNTH_074,0,1,414,100,anonymous,EN,RI,2,3,1,4,1,0,0,1,
+SYNTH_075,0,1,457,100,anonymous,EN,RI,2,3,2,3,1,0,0,1,
+SYNTH_076,0,1,490,100,anonymous,EN,RI,2,2,3,1,2,0,0,1,Fictional comment.
+SYNTH_077,0,1,108,100,anonymous,EN,RI,2,2,2,5,5,0,0,1,
+SYNTH_078,0,1,419,100,anonymous,EN,RI,1,3,2,5,5,1,1,0,
+SYNTH_079,0,1,235,100,anonymous,EN,NH,3,2,3,1,5,0,0,1,
+SYNTH_080,0,1,420,100,anonymous,EN,NH,1,3,1,1,1,0,0,1,
+SYNTH_081,0,1,507,100,anonymous,EN,NH,2,3,2,3,3,0,0,1,Fictional comment.
+SYNTH_082,0,1,175,100,anonymous,EN,,3,1,3,1,3,0,0,1,
+SYNTH_083,0,1,120,100,anonymous,EN,,1,2,2,3,2,0,0,1,
+SYNTH_084,0,1,198,100,anonymous,EN,,1,2,3,1,2,0,0,1,
+SYNTH_085,0,1,250,100,anonymous,EN,,1,2,3,2,1,1,0,0,
+SYNTH_086,0,1,355,100,anonymous,EN,,2,1,3,4,5,0,0,1,Fictional comment.
+SYNTH_087,0,1,571,100,anonymous,EN,,2,3,1,2,1,0,0,1,
+SYNTH_088,0,1,213,100,anonymous,EN,,2,2,1,1,5,0,0,1,
+SYNTH_089,0,0,27,41,anonymous,EN,,,,,,,,,,
+SYNTH_090,0,0,31,36,anonymous,EN,,,,,,,,,,
+SYNTH_091,0,0,33,48,anonymous,EN,,,,,,,,,,
+SYNTH_092,0,0,73,12,anonymous,EN,,,,,,,,,,
+SYNTH_093,0,0,36,31,anonymous,EN,,,,,,,,,,
+SYNTH_094,0,0,26,14,anonymous,EN,,,,,,,,,,
+SYNTH_095,0,0,20,19,anonymous,EN,,,,,,,,,,
+SYNTH_096,0,0,92,27,anonymous,EN,,,,,,,,,,
+SYNTH_097,2,0,51,33,anonymous,EN,,,,,,,,,,
+SYNTH_098,2,0,71,26,anonymous,EN,,,,,,,,,,
+SYNTH_099,2,0,70,36,anonymous,EN,,,,,,,,,,
+SYNTH_100,2,0,47,5,anonymous,EN,,,,,,,,,,

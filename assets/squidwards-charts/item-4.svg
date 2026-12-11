@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="329" viewBox="0 0 840 329" role="img" aria-labelledby="title desc">
+<title id="title">Distribution of answers</title><desc id="desc">Valid answers: n = 88 · percent of valid item responses Exact values are listed in the accompanying report.</desc>
+<rect width="100%" height="100%" rx="12" fill="#f7f9fc"/>
+<g font-family="system-ui,sans-serif" fill="#182c42" font-size="15">
+<text x="26" y="34" font-size="22" font-weight="700">Distribution of answers</text>
+<text x="26" y="61" fill="#40536b">Valid answers: n = 88 · percent of valid item responses</text>
+<line x1="320.0" x2="320.0" y1="80" y2="284" stroke="#d0dae5"/>
+<text x="320.0" y="308" text-anchor="middle" fill="#40536b">0%</text>
+<line x1="414.0" x2="414.0" y1="80" y2="284" stroke="#d0dae5"/>
+<text x="414.0" y="308" text-anchor="middle" fill="#40536b">25%</text>
+<line x1="508.0" x2="508.0" y1="80" y2="284" stroke="#d0dae5"/>
+<text x="508.0" y="308" text-anchor="middle" fill="#40536b">50%</text>
+<line x1="602.0" x2="602.0" y1="80" y2="284" stroke="#d0dae5"/>
+<text x="602.0" y="308" text-anchor="middle" fill="#40536b">75%</text>
+<line x1="696.0" x2="696.0" y1="80" y2="284" stroke="#d0dae5"/>
+<text x="696.0" y="308" text-anchor="middle" fill="#40536b">100%</text>
+<text x="26" y="108">Not at all</text>
+<line x1="320" x2="367.00" y1="103" y2="103" stroke="#87babc" stroke-width="3"/>
+<circle cx="367.00" cy="103" r="6" fill="#005e62"/>
+<text x="380.00" y="108" font-weight="700">12.5%</text>
+<text x="26" y="147">Slightly</text>
+<line x1="320" x2="409.86" y1="142" y2="142" stroke="#87babc" stroke-width="3"/>
+<circle cx="409.86" cy="142" r="6" fill="#005e62"/>
+<text x="422.86" y="147" font-weight="700">23.9%</text>
+<text x="26" y="186">Moderately</text>
+<line x1="320" x2="401.22" y1="181" y2="181" stroke="#87babc" stroke-width="3"/>
+<circle cx="401.22" cy="181" r="6" fill="#005e62"/>
+<text x="414.22" y="186" font-weight="700">21.6%</text>
+<text x="26" y="225">Very</text>
+<line x1="320" x2="435.43" y1="220" y2="220" stroke="#87babc" stroke-width="3"/>
+<circle cx="435.43" cy="220" r="6" fill="#005e62"/>
+<text x="448.43" y="225" font-weight="700">30.7%</text>
+<text x="26" y="264">Extremely</text>
+<line x1="320" x2="362.86" y1="259" y2="259" stroke="#87babc" stroke-width="3"/>
+<circle cx="362.86" cy="259" r="6" fill="#005e62"/>
+<text x="375.86" y="264" font-weight="700">11.4%</text>
+</g></svg>

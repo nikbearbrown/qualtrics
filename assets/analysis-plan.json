@@ -1,0 +1,58 @@
+{
+  "title": "Fictional workshop feedback report",
+  "survey_version": "DEMO-1",
+  "minimum_cell": 3,
+  "attendees": 20,
+  "comparable_attendee_frame": true,
+  "one_response_per_attendee_verified": true,
+  "missing_codes": {
+    "-7": "seen_skipped",
+    "-8": "not_shown"
+  },
+  "items": [
+    {
+      "id": "understanding",
+      "prompt": "How well do you understand the main topic?",
+      "type": "single",
+      "column": "understanding",
+      "options": {
+        "1": {
+          "label": "A little"
+        },
+        "2": {
+          "label": "Somewhat"
+        },
+        "3": {
+          "label": "Very well"
+        },
+        "9": {
+          "label": "Not sure",
+          "status": "not_sure"
+        },
+        "99": {
+          "label": "Not applicable",
+          "status": "not_applicable"
+        }
+      }
+    },
+    {
+      "id": "barriers",
+      "prompt": "What made it hard to follow?",
+      "type": "multi",
+      "options": {
+        "Connection difficulty": "barriers_1",
+        "Access difficulty": "barriers_2",
+        "None": "barriers_3"
+      },
+      "exclusive": [
+        "None"
+      ]
+    },
+    {
+      "id": "comment",
+      "prompt": "What would improve it?",
+      "type": "text",
+      "column": "comment"
+    }
+  ]
+}

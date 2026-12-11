@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qualtrics"
+  short_description: "Audit surveys and create Qualtrics import files"
+  default_prompt: "Use $qualtrics to audit this questionnaire and build an unpublished Qualtrics import file."

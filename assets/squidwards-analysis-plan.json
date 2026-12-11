@@ -1,0 +1,123 @@
+{
+  "title": "Squidward’s Brewery: fictional craft brewery survey",
+  "survey_version": "FICTIONAL-1",
+  "minimum_cell": 5,
+  "items": [
+    {
+      "id": "visits",
+      "prompt": "How often do you visit a craft brewery?",
+      "type": "single",
+      "column": "visits",
+      "options": {
+        "1": {
+          "label": "Yearly or less"
+        },
+        "2": {
+          "label": "Monthly"
+        },
+        "3": {
+          "label": "Weekly or more"
+        }
+      }
+    },
+    {
+      "id": "experience",
+      "prompt": "What mix would make you most likely to return?",
+      "type": "single",
+      "column": "experience",
+      "options": {
+        "1": {
+          "label": "Mostly familiar"
+        },
+        "2": {
+          "label": "A mix of new and familiar"
+        },
+        "3": {
+          "label": "Mostly new"
+        }
+      }
+    },
+    {
+      "id": "music",
+      "prompt": "Which best describes your interest in live music?",
+      "type": "single",
+      "column": "music",
+      "options": {
+        "1": {
+          "label": "Not interested"
+        },
+        "2": {
+          "label": "Interested, have not attended"
+        },
+        "3": {
+          "label": "Have attended"
+        }
+      }
+    },
+    {
+      "id": "snacks",
+      "prompt": "How important are snacks to your taproom visit?",
+      "type": "single",
+      "column": "snacks",
+      "options": {
+        "1": {
+          "label": "Not at all"
+        },
+        "2": {
+          "label": "Slightly"
+        },
+        "3": {
+          "label": "Moderately"
+        },
+        "4": {
+          "label": "Very"
+        },
+        "5": {
+          "label": "Extremely"
+        }
+      }
+    },
+    {
+      "id": "ai_interest",
+      "prompt": "How interested are you in an assistant for local brewery recommendations?",
+      "type": "single",
+      "column": "ai_interest",
+      "options": {
+        "1": {
+          "label": "Not at all"
+        },
+        "2": {
+          "label": "Slightly"
+        },
+        "3": {
+          "label": "Moderately"
+        },
+        "4": {
+          "label": "Very"
+        },
+        "5": {
+          "label": "Extremely"
+        }
+      }
+    },
+    {
+      "id": "barriers",
+      "prompt": "What made it harder to finish the experience?",
+      "type": "multi",
+      "options": {
+        "Audio or captions": "barriers_1",
+        "Access issue": "barriers_2",
+        "None": "barriers_3"
+      },
+      "exclusive": [
+        "None"
+      ]
+    },
+    {
+      "id": "comment",
+      "prompt": "What could we improve?",
+      "type": "text",
+      "column": "comment"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="262" viewBox="0 0 840 262" role="img" aria-labelledby="title desc">
+<title id="title">How long was the survey open?</title><desc id="desc">Recorded elapsed time · dot: median · line: 25th to 75th percentile Exact values are listed in the accompanying report.</desc>
+<rect width="100%" height="100%" rx="12" fill="#f7f9fc"/>
+<g font-family="system-ui,sans-serif" fill="#182c42" font-size="15">
+<text x="26" y="34" font-size="22" font-weight="700">How long was the survey open?</text>
+<text x="26" y="61" fill="#40536b">Recorded elapsed time · dot: median · line: 25th to 75th percentile</text>
+<line x1="220.0" x2="220.0" y1="78" y2="220" stroke="#d0dae5"/>
+<text x="220.0" y="244" text-anchor="middle">0 s</text>
+<line x1="355.5" x2="355.5" y1="78" y2="220" stroke="#d0dae5"/>
+<text x="355.5" y="244" text-anchor="middle">200 s</text>
+<line x1="491.0" x2="491.0" y1="78" y2="220" stroke="#d0dae5"/>
+<text x="491.0" y="244" text-anchor="middle">400 s</text>
+<line x1="626.5" x2="626.5" y1="78" y2="220" stroke="#d0dae5"/>
+<text x="626.5" y="244" text-anchor="middle">600 s</text>
+<line x1="762.0" x2="762.0" y1="78" y2="220" stroke="#d0dae5"/>
+<text x="762.0" y="244" text-anchor="middle">800 s</text>
+<text x="26" y="110">Finished · n = 88</text>
+<line x1="365.32" x2="538.76" y1="105" y2="105" stroke="#548c99" stroke-width="5"/>
+<circle cx="456.45" cy="105" r="6" fill="#005e62"/>
+<text x="220" y="129" fill="#40536b">214.5 / 349 / 470.5 s</text>
+<text x="26" y="176">Unfinished · n = 8</text>
+<line x1="238.12" x2="250.66" y1="171" y2="171" stroke="#548c99" stroke-width="5"/>
+<circle cx="241.68" cy="171" r="6" fill="#005e62"/>
+<text x="220" y="195" fill="#40536b">26.75 / 32 / 45.25 s</text>
+</g></svg>
