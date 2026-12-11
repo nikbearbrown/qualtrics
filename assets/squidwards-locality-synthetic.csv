@@ -1,0 +1,1801 @@
+distance_band,brewery_visit_frequency,repeat_visit_intent,menu_preference,main_barrier,event_preference
+Over 5 to 10 miles,Weekly or more,Unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Very unlikely,Nonalcoholic drinks,Noise or crowds,Live music
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Tastings or release nights
+Unknown,Less than monthly,Neither likely nor unlikely,Classic beers,No main barrier,Live music
+Unknown,Monthly,Very likely,Snacks and food,Travel time,Trivia
+0–2 miles,Less than monthly,Likely,Nonalcoholic drinks,Noise or crowds,Live music
+0–2 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Noise or crowds,Trivia
+0–2 miles,Weekly or more,Very likely,Classic beers,Prices,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,Prices,Trivia
+Unknown,Monthly,Likely,Classic beers,Prices,Live music
+Over 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Travel time,None
+0–2 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,No main barrier,None
+Over 5 to 10 miles,Weekly or more,Unlikely,Snacks and food,Noise or crowds,None
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,No main barrier,Live music
+0–2 miles,Monthly,Unlikely,Snacks and food,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Noise or crowds,Live music
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Travel time,Trivia
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,None
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Live music
+Over 2 to 5 miles,Less than monthly,Unlikely,Snacks and food,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Less than monthly,Very likely,Nonalcoholic drinks,Prices,Live music
+0–2 miles,Monthly,Likely,Snacks and food,Noise or crowds,None
+0–2 miles,Less than monthly,Likely,Nonalcoholic drinks,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Unknown,Less than monthly,Very likely,Classic beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Likely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Unlikely,Rotating small-batch beers,Prices,None
+0–2 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,Trivia
+Unknown,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,None
+0–2 miles,Less than monthly,Very likely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Trivia
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Prices,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Very unlikely,Snacks and food,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Snacks and food,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 10 miles,Weekly or more,Unlikely,Snacks and food,Prices,None
+0–2 miles,Weekly or more,Likely,Snacks and food,Opening hours,None
+Over 10 miles,Less than monthly,Very likely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,Noise or crowds,Trivia
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+Unknown,Weekly or more,Very unlikely,Snacks and food,No main barrier,None
+Over 5 to 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Opening hours,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Live music
+Over 2 to 5 miles,Monthly,Very unlikely,Snacks and food,Prices,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Unlikely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Less than monthly,Very unlikely,Snacks and food,Noise or crowds,Trivia
+0–2 miles,Weekly or more,Very likely,Classic beers,No main barrier,Live music
+Over 10 miles,Monthly,Likely,Nonalcoholic drinks,No main barrier,None
+Unknown,Monthly,Very likely,Classic beers,Travel time,Tastings or release nights
+Unknown,Weekly or more,Likely,Nonalcoholic drinks,Opening hours,Live music
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Opening hours,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Unknown,Less than monthly,Unlikely,Nonalcoholic drinks,Prices,None
+Over 5 to 10 miles,Weekly or more,Very likely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Monthly,Likely,Classic beers,Opening hours,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Prices,Live music
+Over 10 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Classic beers,No main barrier,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Prices,None
+0–2 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very likely,Nonalcoholic drinks,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Very unlikely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Nonalcoholic drinks,Prices,Live music
+Over 5 to 10 miles,Less than monthly,Very likely,Snacks and food,Opening hours,Live music
+Over 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Live music
+0–2 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Travel time,None
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,None
+Over 10 miles,Weekly or more,Very likely,Nonalcoholic drinks,Travel time,Live music
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Travel time,None
+Over 10 miles,Monthly,Unlikely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,Noise or crowds,Live music
+0–2 miles,Weekly or more,Very likely,Snacks and food,No main barrier,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Snacks and food,Prices,None
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Travel time,Tastings or release nights
+Over 10 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Very unlikely,Classic beers,Travel time,Tastings or release nights
+Unknown,Less than monthly,Very unlikely,Rotating small-batch beers,Noise or crowds,None
+0–2 miles,Less than monthly,Very likely,Nonalcoholic drinks,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Over 10 miles,Weekly or more,Unlikely,Snacks and food,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Very unlikely,Snacks and food,Noise or crowds,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very likely,Classic beers,Opening hours,Live music
+0–2 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,None
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Monthly,Very likely,Snacks and food,Prices,None
+0–2 miles,Weekly or more,Likely,Snacks and food,No main barrier,Live music
+Unknown,Monthly,Very likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Nonalcoholic drinks,Prices,Trivia
+Unknown,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+Over 5 to 10 miles,Less than monthly,Very unlikely,Snacks and food,Opening hours,Trivia
+Over 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,None
+Over 5 to 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Likely,Classic beers,Travel time,None
+Over 10 miles,Monthly,Likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Trivia
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,Trivia
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Weekly or more,Very likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Unlikely,Snacks and food,Prices,Live music
+0–2 miles,Monthly,Very likely,Nonalcoholic drinks,Prices,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Snacks and food,Noise or crowds,None
+0–2 miles,Less than monthly,Unlikely,Classic beers,Noise or crowds,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+Unknown,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,None
+Over 2 to 5 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,Trivia
+Over 10 miles,Weekly or more,Very likely,Nonalcoholic drinks,Travel time,None
+0–2 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+Unknown,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Live music
+Over 5 to 10 miles,Monthly,Very unlikely,Rotating small-batch beers,No main barrier,Live music
+0–2 miles,Less than monthly,Very likely,Snacks and food,No main barrier,Tastings or release nights
+Unknown,Monthly,Neither likely nor unlikely,Snacks and food,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Live music
+Over 10 miles,Weekly or more,Unlikely,Nonalcoholic drinks,Travel time,Live music
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 5 to 10 miles,Weekly or more,Very likely,Nonalcoholic drinks,Travel time,Live music
+0–2 miles,Monthly,Neither likely nor unlikely,Classic beers,Prices,Trivia
+Over 2 to 5 miles,Monthly,Unlikely,Rotating small-batch beers,Opening hours,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,None
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,Travel time,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Noise or crowds,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Prices,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 10 miles,Less than monthly,Likely,Classic beers,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,No main barrier,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Live music
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Prices,None
+Unknown,Monthly,Very unlikely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Live music
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Prices,Trivia
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,Noise or crowds,Tastings or release nights
+0–2 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Tastings or release nights
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,Prices,Trivia
+Over 5 to 10 miles,Less than monthly,Very likely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Snacks and food,No main barrier,Trivia
+Unknown,Less than monthly,Very likely,Rotating small-batch beers,Travel time,None
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Opening hours,Live music
+0–2 miles,Weekly or more,Unlikely,Nonalcoholic drinks,Opening hours,Live music
+Unknown,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Unlikely,Snacks and food,Noise or crowds,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+Unknown,Weekly or more,Very unlikely,Classic beers,Travel time,Live music
+Unknown,Weekly or more,Unlikely,Snacks and food,Travel time,None
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Live music
+Over 10 miles,Weekly or more,Very unlikely,Nonalcoholic drinks,Travel time,None
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Prices,Trivia
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,Opening hours,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Trivia
+Unknown,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,None
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Monthly,Unlikely,Nonalcoholic drinks,Opening hours,None
+Over 10 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Over 5 to 10 miles,Monthly,Very unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 2 to 5 miles,Less than monthly,Likely,Classic beers,No main barrier,None
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,No main barrier,Live music
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Monthly,Very unlikely,Nonalcoholic drinks,Prices,Trivia
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Prices,Trivia
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Trivia
+Unknown,Weekly or more,Very likely,Classic beers,Travel time,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Very likely,Classic beers,Travel time,None
+Over 5 to 10 miles,Monthly,Likely,Nonalcoholic drinks,Noise or crowds,None
+Unknown,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Weekly or more,Likely,Snacks and food,Prices,Trivia
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+0–2 miles,Less than monthly,Likely,Classic beers,No main barrier,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,Trivia
+Over 10 miles,Monthly,Very likely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Snacks and food,Opening hours,None
+Over 2 to 5 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 10 miles,Monthly,Unlikely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Unlikely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+Over 5 to 10 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Prices,None
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,No main barrier,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Trivia
+Over 10 miles,Less than monthly,Likely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Less than monthly,Very likely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Trivia
+Over 2 to 5 miles,Monthly,Likely,Classic beers,Prices,Tastings or release nights
+Over 10 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Unknown,Monthly,Likely,Snacks and food,Prices,None
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Travel time,None
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Opening hours,None
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Prices,Live music
+Unknown,Weekly or more,Likely,Classic beers,Noise or crowds,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Noise or crowds,Trivia
+0–2 miles,Monthly,Likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Trivia
+Over 2 to 5 miles,Weekly or more,Very unlikely,Nonalcoholic drinks,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Prices,None
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Opening hours,None
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Noise or crowds,Live music
+0–2 miles,Weekly or more,Likely,Classic beers,No main barrier,Live music
+0–2 miles,Weekly or more,Likely,Snacks and food,Noise or crowds,Live music
+Unknown,Monthly,Very likely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Prices,None
+Unknown,Less than monthly,Unlikely,Nonalcoholic drinks,Prices,None
+Over 2 to 5 miles,Less than monthly,Unlikely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Unknown,Monthly,Unlikely,Snacks and food,Travel time,Trivia
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Travel time,None
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 10 miles,Monthly,Unlikely,Rotating small-batch beers,No main barrier,None
+0–2 miles,Monthly,Very likely,Classic beers,Opening hours,None
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Noise or crowds,Trivia
+Over 2 to 5 miles,Weekly or more,Unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Prices,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Opening hours,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Unknown,Monthly,Very likely,Rotating small-batch beers,No main barrier,Live music
+Unknown,Monthly,Very likely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Classic beers,Prices,None
+Over 2 to 5 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Live music
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Trivia
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+0–2 miles,Monthly,Very unlikely,Nonalcoholic drinks,Opening hours,Live music
+Over 5 to 10 miles,Less than monthly,Very likely,Nonalcoholic drinks,Travel time,None
+Over 5 to 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+0–2 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,None
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Prices,Trivia
+Over 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 2 to 5 miles,Monthly,Unlikely,Classic beers,Noise or crowds,Tastings or release nights
+Over 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Travel time,Trivia
+Unknown,Monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Unlikely,Classic beers,Travel time,Tastings or release nights
+Unknown,Less than monthly,Very likely,Classic beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,No main barrier,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Travel time,Live music
+Over 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,No main barrier,Live music
+Unknown,Less than monthly,Likely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Monthly,Very unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very likely,Snacks and food,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Very unlikely,Classic beers,Prices,None
+0–2 miles,Weekly or more,Very likely,Snacks and food,Prices,Tastings or release nights
+0–2 miles,Monthly,Likely,Classic beers,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Live music
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Weekly or more,Unlikely,Nonalcoholic drinks,No main barrier,None
+Over 2 to 5 miles,Monthly,Very unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Very likely,Nonalcoholic drinks,Noise or crowds,None
+Unknown,Weekly or more,Likely,Nonalcoholic drinks,Travel time,Live music
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,Live music
+0–2 miles,Less than monthly,Likely,Classic beers,Prices,Trivia
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Trivia
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Prices,None
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Prices,None
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Live music
+Unknown,Weekly or more,Unlikely,Nonalcoholic drinks,Noise or crowds,Trivia
+Over 5 to 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,None
+0–2 miles,Monthly,Very likely,Snacks and food,Prices,Trivia
+Over 10 miles,Monthly,Unlikely,Nonalcoholic drinks,Prices,Trivia
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Live music
+Over 10 miles,Monthly,Likely,Snacks and food,Opening hours,None
+Over 10 miles,Monthly,Very likely,Nonalcoholic drinks,Prices,None
+0–2 miles,Weekly or more,Likely,Classic beers,Noise or crowds,Live music
+Unknown,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,None
+Over 10 miles,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Live music
+Unknown,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Very likely,Classic beers,Travel time,Live music
+Unknown,Weekly or more,Likely,Snacks and food,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Prices,Tastings or release nights
+Unknown,Monthly,Unlikely,Snacks and food,Prices,Tastings or release nights
+Over 5 to 10 miles,Monthly,Likely,Rotating small-batch beers,Prices,Trivia
+0–2 miles,Less than monthly,Likely,Nonalcoholic drinks,Prices,Live music
+0–2 miles,Monthly,Likely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Prices,None
+Unknown,Less than monthly,Unlikely,Snacks and food,Travel time,None
+Unknown,Monthly,Very likely,Snacks and food,Travel time,Live music
+0–2 miles,Monthly,Very likely,Snacks and food,Noise or crowds,Trivia
+Unknown,Weekly or more,Likely,Classic beers,No main barrier,Live music
+Unknown,Weekly or more,Likely,Classic beers,Prices,Live music
+Over 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Nonalcoholic drinks,No main barrier,Live music
+0–2 miles,Monthly,Likely,Classic beers,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Noise or crowds,None
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,Travel time,Tastings or release nights
+Over 10 miles,Weekly or more,Unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Very unlikely,Snacks and food,Prices,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Prices,Trivia
+Over 10 miles,Monthly,Unlikely,Classic beers,Travel time,Live music
+Over 5 to 10 miles,Monthly,Very unlikely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Noise or crowds,Trivia
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Over 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,No main barrier,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Prices,Tastings or release nights
+Over 10 miles,Monthly,Very unlikely,Snacks and food,Travel time,None
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Live music
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Prices,Tastings or release nights
+Unknown,Monthly,Unlikely,Classic beers,Noise or crowds,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Likely,Classic beers,Travel time,None
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,None
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,Live music
+Unknown,Monthly,Unlikely,Snacks and food,Opening hours,None
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Noise or crowds,None
+Over 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Trivia
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Prices,Trivia
+0–2 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,No main barrier,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very unlikely,Rotating small-batch beers,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Opening hours,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Less than monthly,Very likely,Snacks and food,Prices,Live music
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Noise or crowds,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,None
+Over 5 to 10 miles,Weekly or more,Unlikely,Classic beers,Prices,None
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Noise or crowds,None
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Travel time,Live music
+Over 10 miles,Monthly,Very likely,Snacks and food,Prices,Live music
+0–2 miles,Monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Live music
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Travel time,Trivia
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Opening hours,None
+Over 5 to 10 miles,Less than monthly,Very likely,Rotating small-batch beers,No main barrier,Live music
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Travel time,None
+0–2 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Travel time,None
+0–2 miles,Weekly or more,Unlikely,Nonalcoholic drinks,No main barrier,Live music
+Over 10 miles,Weekly or more,Very unlikely,Classic beers,Noise or crowds,Tastings or release nights
+0–2 miles,Monthly,Very likely,Snacks and food,No main barrier,Live music
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,No main barrier,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Live music
+Over 10 miles,Monthly,Very unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Trivia
+Over 10 miles,Monthly,Unlikely,Classic beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Travel time,Live music
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,Prices,Tastings or release nights
+0–2 miles,Monthly,Likely,Snacks and food,Travel time,Trivia
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,No main barrier,Trivia
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Prices,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Likely,Classic beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Likely,Rotating small-batch beers,Travel time,None
+0–2 miles,Monthly,Very unlikely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,None
+Over 5 to 10 miles,Monthly,Very likely,Classic beers,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,None
+0–2 miles,Weekly or more,Unlikely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Nonalcoholic drinks,No main barrier,None
+Over 10 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Monthly,Likely,Rotating small-batch beers,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+Unknown,Weekly or more,Unlikely,Rotating small-batch beers,No main barrier,Live music
+Unknown,Less than monthly,Very unlikely,Classic beers,Travel time,None
+Over 10 miles,Monthly,Very likely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Opening hours,Trivia
+Over 10 miles,Monthly,Likely,Nonalcoholic drinks,Travel time,None
+0–2 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Weekly or more,Unlikely,Classic beers,Opening hours,None
+Unknown,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Monthly,Unlikely,Rotating small-batch beers,No main barrier,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,Live music
+0–2 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Tastings or release nights
+Unknown,Monthly,Likely,Nonalcoholic drinks,Noise or crowds,None
+Over 5 to 10 miles,Monthly,Very likely,Nonalcoholic drinks,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Prices,Live music
+Over 5 to 10 miles,Monthly,Likely,Rotating small-batch beers,Prices,None
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+Unknown,Monthly,Very likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,No main barrier,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Likely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Snacks and food,Prices,Trivia
+Unknown,Weekly or more,Likely,Snacks and food,No main barrier,Live music
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,None
+0–2 miles,Weekly or more,Very likely,Classic beers,Prices,Live music
+Unknown,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,None
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Prices,Live music
+Over 5 to 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+0–2 miles,Monthly,Unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Likely,Nonalcoholic drinks,Travel time,Live music
+0–2 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,No main barrier,Live music
+Over 10 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Very unlikely,Snacks and food,Opening hours,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,Live music
+Over 10 miles,Less than monthly,Very likely,Nonalcoholic drinks,Travel time,None
+0–2 miles,Less than monthly,Very likely,Snacks and food,Prices,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Trivia
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,None
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+Over 5 to 10 miles,Monthly,Unlikely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,No main barrier,None
+Unknown,Monthly,Unlikely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Less than monthly,Very likely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Unlikely,Rotating small-batch beers,Opening hours,Live music
+0–2 miles,Monthly,Unlikely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+0–2 miles,Less than monthly,Unlikely,Classic beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Live music
+Unknown,Monthly,Very unlikely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,None
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Opening hours,None
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Noise or crowds,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Snacks and food,Prices,Trivia
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,Trivia
+0–2 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Prices,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+0–2 miles,Less than monthly,Very unlikely,Classic beers,No main barrier,Live music
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Trivia
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Monthly,Very likely,Classic beers,Prices,Trivia
+Over 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Prices,Live music
+Unknown,Monthly,Very likely,Classic beers,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,None
+0–2 miles,Monthly,Unlikely,Nonalcoholic drinks,Prices,None
+Over 5 to 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Weekly or more,Unlikely,Classic beers,Prices,None
+Over 5 to 10 miles,Weekly or more,Likely,Classic beers,Travel time,Trivia
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,None
+Over 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+0–2 miles,Monthly,Very unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Noise or crowds,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,Live music
+Unknown,Less than monthly,Very unlikely,Snacks and food,Travel time,None
+Over 10 miles,Monthly,Likely,Snacks and food,Travel time,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Likely,Nonalcoholic drinks,Travel time,None
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Trivia
+Over 2 to 5 miles,Less than monthly,Very likely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Unknown,Weekly or more,Likely,Rotating small-batch beers,Opening hours,None
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Prices,Live music
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,No main barrier,None
+Over 5 to 10 miles,Monthly,Likely,Rotating small-batch beers,Prices,Tastings or release nights
+Unknown,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Live music
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,Live music
+Over 10 miles,Monthly,Likely,Snacks and food,Travel time,Live music
+Unknown,Monthly,Likely,Classic beers,Noise or crowds,None
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Monthly,Likely,Nonalcoholic drinks,Noise or crowds,Trivia
+0–2 miles,Weekly or more,Likely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Unknown,Weekly or more,Likely,Snacks and food,Opening hours,Tastings or release nights
+Unknown,Weekly or more,Likely,Nonalcoholic drinks,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Very unlikely,Rotating small-batch beers,Opening hours,Trivia
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Opening hours,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+0–2 miles,Less than monthly,Very likely,Classic beers,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very unlikely,Nonalcoholic drinks,Opening hours,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Opening hours,None
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,None
+Over 2 to 5 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Travel time,Trivia
+Over 5 to 10 miles,Weekly or more,Very likely,Nonalcoholic drinks,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Opening hours,Live music
+Over 5 to 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Travel time,Trivia
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Prices,None
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,None
+0–2 miles,Weekly or more,Likely,Snacks and food,No main barrier,Live music
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,None
+0–2 miles,Less than monthly,Very likely,Rotating small-batch beers,Noise or crowds,None
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Live music
+Over 10 miles,Less than monthly,Unlikely,Classic beers,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Trivia
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Prices,Trivia
+Over 2 to 5 miles,Monthly,Unlikely,Nonalcoholic drinks,Prices,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Opening hours,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Snacks and food,No main barrier,Live music
+Unknown,Monthly,Very unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Live music
+Over 10 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Monthly,Very likely,Snacks and food,Opening hours,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Weekly or more,Likely,Snacks and food,Noise or crowds,None
+Over 10 miles,Monthly,Unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Snacks and food,Prices,Live music
+Unknown,Weekly or more,Very unlikely,Snacks and food,Prices,Live music
+Over 10 miles,Weekly or more,Very unlikely,Classic beers,Travel time,None
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Unknown,Monthly,Neither likely nor unlikely,Snacks and food,No main barrier,Trivia
+Over 2 to 5 miles,Monthly,Likely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Prices,Trivia
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Weekly or more,Likely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,Live music
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,None
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,None
+Over 5 to 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Prices,None
+Over 2 to 5 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Noise or crowds,Trivia
+Over 5 to 10 miles,Monthly,Likely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Opening hours,Live music
+Unknown,Monthly,Very likely,Classic beers,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Likely,Classic beers,Prices,None
+Unknown,Weekly or more,Very unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,None
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Classic beers,Opening hours,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,None
+Unknown,Less than monthly,Very likely,Rotating small-batch beers,No main barrier,None
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Less than monthly,Unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Unlikely,Classic beers,Opening hours,Live music
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Prices,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,Prices,None
+0–2 miles,Less than monthly,Likely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Unlikely,Snacks and food,Prices,Trivia
+0–2 miles,Less than monthly,Very likely,Rotating small-batch beers,Noise or crowds,Trivia
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+0–2 miles,Monthly,Neither likely nor unlikely,Classic beers,Opening hours,Live music
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Live music
+Over 5 to 10 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Monthly,Unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Unknown,Monthly,Neither likely nor unlikely,Rotating small-batch beers,No main barrier,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,No main barrier,Trivia
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,Tastings or release nights
+0–2 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Prices,Live music
+Over 10 miles,Monthly,Unlikely,Snacks and food,No main barrier,Trivia
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Snacks and food,No main barrier,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Opening hours,None
+0–2 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+0–2 miles,Less than monthly,Very likely,Snacks and food,No main barrier,Trivia
+Over 10 miles,Monthly,Very likely,Snacks and food,Travel time,None
+Over 10 miles,Monthly,Very unlikely,Classic beers,Prices,Live music
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Monthly,Unlikely,Nonalcoholic drinks,Opening hours,None
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Monthly,Likely,Classic beers,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Likely,Classic beers,Travel time,Trivia
+0–2 miles,Weekly or more,Likely,Snacks and food,No main barrier,Live music
+Unknown,Weekly or more,Likely,Classic beers,No main barrier,Live music
+Over 5 to 10 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,None
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Noise or crowds,None
+Over 10 miles,Monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 10 miles,Weekly or more,Very likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,No main barrier,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,None
+Unknown,Monthly,Likely,Snacks and food,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Opening hours,Live music
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Monthly,Very likely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Opening hours,Trivia
+Over 10 miles,Monthly,Unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very likely,Classic beers,Travel time,Trivia
+Over 5 to 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Opening hours,Live music
+Over 10 miles,Monthly,Unlikely,Classic beers,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,Live music
+Over 10 miles,Less than monthly,Likely,Classic beers,Travel time,None
+Over 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,None
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Prices,Trivia
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Prices,Live music
+Over 10 miles,Monthly,Likely,Classic beers,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,No main barrier,Live music
+Over 2 to 5 miles,Less than monthly,Likely,Snacks and food,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,Live music
+Over 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Trivia
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Prices,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Prices,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,None
+Unknown,Less than monthly,Very likely,Classic beers,No main barrier,None
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Unlikely,Nonalcoholic drinks,Prices,Live music
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,Tastings or release nights
+Unknown,Less than monthly,Very likely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Nonalcoholic drinks,Prices,Trivia
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Noise or crowds,Live music
+Over 2 to 5 miles,Weekly or more,Unlikely,Nonalcoholic drinks,Opening hours,Trivia
+0–2 miles,Weekly or more,Likely,Snacks and food,Noise or crowds,Live music
+0–2 miles,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+0–2 miles,Weekly or more,Likely,Classic beers,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Prices,Live music
+Unknown,Less than monthly,Likely,Rotating small-batch beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Trivia
+Unknown,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 10 miles,Less than monthly,Likely,Snacks and food,Opening hours,Live music
+Over 5 to 10 miles,Weekly or more,Unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very unlikely,Classic beers,Travel time,Trivia
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Classic beers,No main barrier,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Monthly,Likely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Snacks and food,Noise or crowds,Trivia
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Travel time,None
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Trivia
+Unknown,Weekly or more,Likely,Snacks and food,Opening hours,None
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,Prices,Trivia
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Prices,Trivia
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Prices,Trivia
+Unknown,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+Over 10 miles,Monthly,Very unlikely,Snacks and food,No main barrier,None
+0–2 miles,Monthly,Very unlikely,Classic beers,No main barrier,None
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Trivia
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,None
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Unlikely,Snacks and food,Prices,Tastings or release nights
+0–2 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Live music
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Unknown,Weekly or more,Likely,Classic beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Classic beers,Prices,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very unlikely,Classic beers,Travel time,None
+0–2 miles,Monthly,Very likely,Classic beers,Prices,Tastings or release nights
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Trivia
+0–2 miles,Less than monthly,Likely,Classic beers,Noise or crowds,None
+Over 2 to 5 miles,Weekly or more,Unlikely,Rotating small-batch beers,Prices,Live music
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Prices,None
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Prices,Trivia
+Over 10 miles,Monthly,Very likely,Classic beers,Noise or crowds,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Trivia
+Over 10 miles,Less than monthly,Likely,Classic beers,Prices,Live music
+0–2 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Prices,Tastings or release nights
+0–2 miles,Less than monthly,Very likely,Nonalcoholic drinks,Prices,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,Live music
+Unknown,Less than monthly,Very likely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,Trivia
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+0–2 miles,Monthly,Likely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Unlikely,Nonalcoholic drinks,Prices,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Prices,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,Live music
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Unknown,Monthly,Likely,Rotating small-batch beers,No main barrier,Trivia
+0–2 miles,Monthly,Likely,Snacks and food,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Monthly,Unlikely,Classic beers,Prices,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Unknown,Less than monthly,Very unlikely,Snacks and food,No main barrier,Live music
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,No main barrier,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,Noise or crowds,Live music
+Over 5 to 10 miles,Less than monthly,Unlikely,Snacks and food,Opening hours,None
+Over 2 to 5 miles,Weekly or more,Unlikely,Rotating small-batch beers,Opening hours,Trivia
+Over 5 to 10 miles,Less than monthly,Likely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Snacks and food,Prices,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Classic beers,Noise or crowds,Trivia
+0–2 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,No main barrier,Live music
+Over 10 miles,Monthly,Very likely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Prices,None
+Over 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Classic beers,No main barrier,None
+0–2 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Over 2 to 5 miles,Less than monthly,Likely,Classic beers,Prices,None
+Over 2 to 5 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Noise or crowds,None
+Over 10 miles,Monthly,Very unlikely,Snacks and food,Travel time,Live music
+Over 10 miles,Monthly,Unlikely,Snacks and food,Opening hours,Live music
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Opening hours,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Unlikely,Snacks and food,Opening hours,Live music
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,Opening hours,Live music
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Prices,Live music
+Over 10 miles,Weekly or more,Likely,Snacks and food,Opening hours,Trivia
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Monthly,Unlikely,Snacks and food,Prices,None
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Live music
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Opening hours,Live music
+Over 10 miles,Less than monthly,Likely,Classic beers,Travel time,Tastings or release nights
+Unknown,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Less than monthly,Unlikely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+Unknown,Monthly,Very likely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Snacks and food,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Monthly,Unlikely,Rotating small-batch beers,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,Opening hours,Live music
+Over 10 miles,Monthly,Very unlikely,Classic beers,No main barrier,Live music
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Prices,None
+Unknown,Monthly,Very likely,Snacks and food,Noise or crowds,Live music
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Live music
+Unknown,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Snacks and food,Opening hours,None
+Over 2 to 5 miles,Less than monthly,Very likely,Classic beers,Prices,Trivia
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Classic beers,No main barrier,None
+Unknown,Less than monthly,Likely,Nonalcoholic drinks,Opening hours,Trivia
+0–2 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,No main barrier,Tastings or release nights
+Unknown,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+Unknown,Weekly or more,Very likely,Rotating small-batch beers,Prices,None
+Unknown,Monthly,Unlikely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Less than monthly,Very likely,Nonalcoholic drinks,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Classic beers,Prices,Trivia
+Unknown,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Nonalcoholic drinks,Prices,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Opening hours,Trivia
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Travel time,None
+Unknown,Weekly or more,Unlikely,Classic beers,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,None
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Opening hours,None
+Unknown,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+0–2 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,None
+Over 2 to 5 miles,Less than monthly,Very likely,Snacks and food,Prices,Trivia
+Over 10 miles,Less than monthly,Unlikely,Classic beers,Noise or crowds,None
+Over 2 to 5 miles,Monthly,Very likely,Nonalcoholic drinks,Prices,None
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Travel time,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,Travel time,None
+0–2 miles,Weekly or more,Unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Likely,Classic beers,Prices,Tastings or release nights
+Unknown,Monthly,Likely,Snacks and food,Travel time,None
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Monthly,Very likely,Nonalcoholic drinks,Travel time,Live music
+Unknown,Monthly,Likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Over 2 to 5 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Prices,Trivia
+Unknown,Weekly or more,Unlikely,Classic beers,Travel time,None
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,Live music
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,No main barrier,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Trivia
+Unknown,Less than monthly,Very likely,Classic beers,Prices,Live music
+Over 2 to 5 miles,Monthly,Very likely,Classic beers,No main barrier,Tastings or release nights
+0–2 miles,Weekly or more,Unlikely,Nonalcoholic drinks,No main barrier,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,No main barrier,Tastings or release nights
+Unknown,Weekly or more,Very likely,Snacks and food,Opening hours,None
+0–2 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Very likely,Classic beers,Travel time,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Monthly,Very likely,Rotating small-batch beers,Prices,None
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Prices,Live music
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Noise or crowds,Live music
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Prices,Trivia
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,Trivia
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Nonalcoholic drinks,Noise or crowds,None
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Monthly,Unlikely,Snacks and food,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,Live music
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,Opening hours,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Live music
+0–2 miles,Monthly,Very likely,Snacks and food,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,No main barrier,Live music
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Noise or crowds,Live music
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+0–2 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Prices,Tastings or release nights
+Unknown,Monthly,Very likely,Rotating small-batch beers,No main barrier,None
+Unknown,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Noise or crowds,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Trivia
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Prices,None
+Unknown,Monthly,Likely,Rotating small-batch beers,No main barrier,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,Live music
+Unknown,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Live music
+Over 5 to 10 miles,Monthly,Likely,Rotating small-batch beers,No main barrier,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,None
+Unknown,Less than monthly,Likely,Classic beers,Prices,Trivia
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Opening hours,Live music
+Unknown,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,Live music
+0–2 miles,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+Over 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Very unlikely,Classic beers,No main barrier,Tastings or release nights
+Unknown,Monthly,Likely,Nonalcoholic drinks,Opening hours,None
+0–2 miles,Monthly,Very likely,Classic beers,Noise or crowds,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Likely,Classic beers,Opening hours,None
+0–2 miles,Weekly or more,Likely,Snacks and food,No main barrier,Live music
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Travel time,None
+Over 10 miles,Monthly,Unlikely,Classic beers,Prices,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very likely,Classic beers,Opening hours,None
+0–2 miles,Weekly or more,Very likely,Classic beers,Noise or crowds,Trivia
+Over 5 to 10 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Snacks and food,Travel time,None
+Unknown,Weekly or more,Likely,Classic beers,No main barrier,Live music
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Prices,Tastings or release nights
+Unknown,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Very unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Weekly or more,Very likely,Classic beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Snacks and food,Travel time,Live music
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Prices,Live music
+Over 2 to 5 miles,Monthly,Very likely,Classic beers,Travel time,Trivia
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,Noise or crowds,Trivia
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Likely,Rotating small-batch beers,Travel time,None
+Unknown,Less than monthly,Unlikely,Snacks and food,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+Over 10 miles,Monthly,Likely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Unknown,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Unlikely,Classic beers,Noise or crowds,None
+Over 5 to 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Opening hours,Live music
+Over 5 to 10 miles,Monthly,Very likely,Classic beers,Noise or crowds,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Live music
+0–2 miles,Weekly or more,Unlikely,Nonalcoholic drinks,Opening hours,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Monthly,Likely,Snacks and food,Noise or crowds,None
+Over 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Live music
+Unknown,Monthly,Unlikely,Nonalcoholic drinks,Prices,Trivia
+0–2 miles,Less than monthly,Very likely,Rotating small-batch beers,Prices,Trivia
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Trivia
+Unknown,Weekly or more,Likely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Likely,Classic beers,Prices,Live music
+0–2 miles,Weekly or more,Likely,Snacks and food,Prices,Live music
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Trivia
+Over 10 miles,Less than monthly,Likely,Snacks and food,No main barrier,None
+Over 2 to 5 miles,Monthly,Likely,Classic beers,No main barrier,Tastings or release nights
+Over 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Prices,None
+Over 5 to 10 miles,Monthly,Likely,Nonalcoholic drinks,Prices,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Noise or crowds,Trivia
+Over 5 to 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,Live music
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,None
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 2 to 5 miles,Monthly,Very unlikely,Snacks and food,Prices,Live music
+0–2 miles,Monthly,Likely,Classic beers,Noise or crowds,Tastings or release nights
+Over 10 miles,Monthly,Unlikely,Nonalcoholic drinks,Opening hours,None
+Unknown,Less than monthly,Very likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Snacks and food,Travel time,Live music
+Over 10 miles,Less than monthly,Likely,Classic beers,Prices,None
+Over 2 to 5 miles,Less than monthly,Likely,Classic beers,Prices,Tastings or release nights
+Over 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Tastings or release nights
+Unknown,Weekly or more,Likely,Snacks and food,Travel time,None
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Trivia
+Unknown,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Unknown,Monthly,Likely,Classic beers,Travel time,None
+Unknown,Monthly,Likely,Nonalcoholic drinks,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Live music
+Over 2 to 5 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Monthly,Very unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Unknown,Monthly,Likely,Snacks and food,Noise or crowds,Trivia
+0–2 miles,Less than monthly,Likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Unknown,Monthly,Likely,Rotating small-batch beers,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Noise or crowds,None
+0–2 miles,Weekly or more,Very likely,Snacks and food,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,No main barrier,Live music
+Over 10 miles,Weekly or more,Unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Monthly,Likely,Classic beers,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Snacks and food,Noise or crowds,Trivia
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Live music
+Over 10 miles,Less than monthly,Likely,Snacks and food,Noise or crowds,Live music
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,None
+Over 5 to 10 miles,Less than monthly,Very likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Prices,Live music
+Unknown,Less than monthly,Very likely,Rotating small-batch beers,Prices,Live music
+Over 10 miles,Monthly,Unlikely,Snacks and food,Prices,Live music
+Unknown,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Live music
+0–2 miles,Monthly,Very unlikely,Rotating small-batch beers,Opening hours,None
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Live music
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,None
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Opening hours,Live music
+Over 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 10 miles,Monthly,Very likely,Nonalcoholic drinks,Travel time,None
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Prices,None
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Unlikely,Nonalcoholic drinks,Opening hours,Live music
+0–2 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,Trivia
+Over 10 miles,Monthly,Likely,Classic beers,Travel time,Tastings or release nights
+Unknown,Weekly or more,Likely,Snacks and food,Prices,Live music
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Monthly,Very unlikely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Noise or crowds,Trivia
+0–2 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Unknown,Less than monthly,Likely,Classic beers,No main barrier,Trivia
+Over 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Prices,Live music
+0–2 miles,Monthly,Likely,Classic beers,Travel time,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Over 10 miles,Less than monthly,Likely,Classic beers,Travel time,Trivia
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Prices,Trivia
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,Live music
+Over 5 to 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 10 miles,Monthly,Likely,Snacks and food,Prices,None
+Unknown,Monthly,Very likely,Classic beers,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,None
+0–2 miles,Monthly,Likely,Classic beers,Noise or crowds,Trivia
+Unknown,Weekly or more,Likely,Snacks and food,Opening hours,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Unlikely,Snacks and food,Noise or crowds,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Snacks and food,Prices,None
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Live music
+Over 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,None
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Weekly or more,Likely,Snacks and food,No main barrier,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Classic beers,Travel time,None
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Trivia
+Over 10 miles,Weekly or more,Very likely,Snacks and food,Travel time,None
+Over 10 miles,Less than monthly,Unlikely,Classic beers,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Prices,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Very unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 2 to 5 miles,Monthly,Likely,Classic beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,Live music
+Over 10 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,Live music
+Over 2 to 5 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Opening hours,Live music
+0–2 miles,Less than monthly,Very unlikely,Snacks and food,No main barrier,Trivia
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Travel time,Live music
+Unknown,Weekly or more,Unlikely,Rotating small-batch beers,No main barrier,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 5 to 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Live music
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Travel time,Tastings or release nights
+0–2 miles,Monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Trivia
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,No main barrier,Live music
+Unknown,Less than monthly,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,None
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Live music
+Over 10 miles,Monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Less than monthly,Very likely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Live music
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,Live music
+Unknown,Less than monthly,Very unlikely,Classic beers,Travel time,Live music
+Unknown,Less than monthly,Unlikely,Classic beers,No main barrier,None
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,Prices,None
+Over 2 to 5 miles,Less than monthly,Likely,Nonalcoholic drinks,Prices,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Monthly,Likely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+0–2 miles,Monthly,Very likely,Classic beers,Noise or crowds,Tastings or release nights
+0–2 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,None
+Over 5 to 10 miles,Monthly,Very unlikely,Classic beers,Travel time,Live music
+Over 10 miles,Monthly,Unlikely,Snacks and food,Prices,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Prices,Trivia
+Unknown,Less than monthly,Unlikely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Monthly,Likely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Monthly,Unlikely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,No main barrier,None
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 2 to 5 miles,Weekly or more,Unlikely,Classic beers,Noise or crowds,Live music
+Over 2 to 5 miles,Less than monthly,Very unlikely,Classic beers,Noise or crowds,Tastings or release nights
+Unknown,Weekly or more,Unlikely,Classic beers,Opening hours,Live music
+0–2 miles,Less than monthly,Very likely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very likely,Snacks and food,Prices,Trivia
+Unknown,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Less than monthly,Likely,Classic beers,No main barrier,None
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Unknown,Weekly or more,Unlikely,Rotating small-batch beers,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 2 to 5 miles,Weekly or more,Very unlikely,Nonalcoholic drinks,Prices,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Monthly,Very likely,Classic beers,Opening hours,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+0–2 miles,Monthly,Likely,Classic beers,Prices,None
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Live music
+0–2 miles,Weekly or more,Very unlikely,Classic beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Prices,Trivia
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Noise or crowds,None
+Over 5 to 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Travel time,None
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Very likely,Nonalcoholic drinks,No main barrier,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,Live music
+0–2 miles,Weekly or more,Likely,Snacks and food,Noise or crowds,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Travel time,Live music
+Unknown,Monthly,Likely,Rotating small-batch beers,Noise or crowds,Trivia
+0–2 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,None
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Noise or crowds,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Prices,None
+Over 10 miles,Monthly,Unlikely,Snacks and food,Noise or crowds,None
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Prices,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,Noise or crowds,Live music
+Over 5 to 10 miles,Monthly,Likely,Nonalcoholic drinks,Travel time,None
+Over 5 to 10 miles,Less than monthly,Likely,Classic beers,Noise or crowds,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,None
+0–2 miles,Weekly or more,Very unlikely,Snacks and food,Travel time,Trivia
+0–2 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Opening hours,None
+Over 2 to 5 miles,Weekly or more,Very unlikely,Classic beers,Travel time,Live music
+Over 10 miles,Monthly,Likely,Rotating small-batch beers,No main barrier,None
+Unknown,Weekly or more,Likely,Snacks and food,Travel time,Live music
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Live music
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,None
+Over 5 to 10 miles,Less than monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,No main barrier,None
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Monthly,Unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Opening hours,Live music
+Over 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Likely,Classic beers,Travel time,Live music
+Over 2 to 5 miles,Less than monthly,Unlikely,Snacks and food,Prices,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Less than monthly,Likely,Nonalcoholic drinks,Travel time,None
+Over 2 to 5 miles,Less than monthly,Very likely,Snacks and food,Travel time,None
+0–2 miles,Weekly or more,Very unlikely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Noise or crowds,Live music
+Over 10 miles,Monthly,Likely,Snacks and food,Opening hours,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Opening hours,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Trivia
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Noise or crowds,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Live music
+0–2 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Live music
+Unknown,Monthly,Unlikely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 10 miles,Monthly,Very unlikely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Less than monthly,Likely,Snacks and food,Travel time,None
+Over 10 miles,Weekly or more,Very unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Unknown,Monthly,Unlikely,Classic beers,Prices,Trivia
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Weekly or more,Unlikely,Snacks and food,Opening hours,None
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Very likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Monthly,Very likely,Classic beers,Prices,Trivia
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,No main barrier,Trivia
+0–2 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,Live music
+0–2 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,None
+Over 10 miles,Weekly or more,Unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Weekly or more,Very likely,Snacks and food,Prices,Tastings or release nights
+Unknown,Monthly,Very likely,Rotating small-batch beers,Travel time,Live music
+Over 5 to 10 miles,Weekly or more,Unlikely,Snacks and food,Travel time,Trivia
+Unknown,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Live music
+Over 5 to 10 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,Trivia
+Over 10 miles,Less than monthly,Likely,Classic beers,Noise or crowds,Trivia
+0–2 miles,Monthly,Likely,Snacks and food,Prices,Live music
+Over 10 miles,Monthly,Unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Live music
+Unknown,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Trivia
+Unknown,Less than monthly,Very likely,Rotating small-batch beers,No main barrier,Live music
+Over 10 miles,Monthly,Very likely,Classic beers,Opening hours,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+0–2 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Noise or crowds,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Prices,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,None
+0–2 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Opening hours,Live music
+Over 10 miles,Weekly or more,Very unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Monthly,Likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,None
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Travel time,None
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,None
+0–2 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Very unlikely,Nonalcoholic drinks,Prices,None
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Opening hours,Live music
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,Trivia
+Unknown,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,None
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,No main barrier,Live music
+Over 5 to 10 miles,Monthly,Unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 10 miles,Monthly,Very unlikely,Classic beers,Noise or crowds,None
+0–2 miles,Weekly or more,Unlikely,Classic beers,Opening hours,Live music
+Unknown,Monthly,Unlikely,Classic beers,Prices,None
+0–2 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+Over 10 miles,Monthly,Unlikely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Noise or crowds,Live music
+0–2 miles,Monthly,Very unlikely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very unlikely,Classic beers,Opening hours,None
+Over 5 to 10 miles,Less than monthly,Very unlikely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 5 to 10 miles,Monthly,Likely,Rotating small-batch beers,Travel time,Trivia
+Unknown,Weekly or more,Very likely,Nonalcoholic drinks,No main barrier,Live music
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Live music
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Prices,None
+Over 10 miles,Less than monthly,Unlikely,Classic beers,Opening hours,Live music
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,None
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Unknown,Less than monthly,Likely,Nonalcoholic drinks,Travel time,None
+Over 2 to 5 miles,Less than monthly,Very likely,Nonalcoholic drinks,Prices,Trivia
+Over 10 miles,Weekly or more,Likely,Snacks and food,Noise or crowds,Live music
+Unknown,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,None
+0–2 miles,Weekly or more,Very likely,Classic beers,Travel time,Live music
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,None
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Unlikely,Snacks and food,Travel time,None
+0–2 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,None
+Unknown,Less than monthly,Likely,Rotating small-batch beers,Prices,Tastings or release nights
+0–2 miles,Less than monthly,Likely,Classic beers,No main barrier,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Monthly,Unlikely,Classic beers,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,No main barrier,Live music
+Over 5 to 10 miles,Weekly or more,Very unlikely,Classic beers,Prices,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,Trivia
+Over 5 to 10 miles,Monthly,Very unlikely,Nonalcoholic drinks,Travel time,None
+0–2 miles,Weekly or more,Likely,Classic beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Unknown,Monthly,Unlikely,Classic beers,Travel time,Trivia
+Unknown,Weekly or more,Likely,Classic beers,Opening hours,Live music
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Unknown,Less than monthly,Very unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Monthly,Likely,Classic beers,Travel time,Live music
+Unknown,Monthly,Likely,Snacks and food,Noise or crowds,Tastings or release nights
+0–2 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,Live music
+Unknown,Weekly or more,Likely,Nonalcoholic drinks,Travel time,None
+Over 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Prices,None
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,No main barrier,None
+Unknown,Less than monthly,Likely,Snacks and food,Travel time,Trivia
+Over 10 miles,Monthly,Likely,Rotating small-batch beers,Prices,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Trivia
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Travel time,None
+0–2 miles,Monthly,Neither likely nor unlikely,Classic beers,Opening hours,Trivia
+Over 2 to 5 miles,Less than monthly,Very likely,Classic beers,No main barrier,Trivia
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,No main barrier,Trivia
+Unknown,Less than monthly,Unlikely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Noise or crowds,Tastings or release nights
+Unknown,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Over 10 miles,Monthly,Likely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,Opening hours,Trivia
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,Travel time,Live music
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,No main barrier,Live music
+Over 10 miles,Monthly,Unlikely,Snacks and food,Travel time,None
+Unknown,Monthly,Likely,Snacks and food,Prices,Live music
+Unknown,Weekly or more,Very likely,Snacks and food,Prices,Live music
+Unknown,Less than monthly,Unlikely,Snacks and food,No main barrier,None
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Unlikely,Rotating small-batch beers,Prices,None
+0–2 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 2 to 5 miles,Monthly,Very unlikely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Monthly,Likely,Classic beers,Noise or crowds,Tastings or release nights
+Over 10 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Trivia
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Noise or crowds,Trivia
+Over 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Travel time,Trivia
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Travel time,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,Prices,Live music
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Travel time,Trivia
+Over 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Travel time,Trivia
+0–2 miles,Weekly or more,Very likely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 10 miles,Monthly,Very unlikely,Classic beers,Travel time,None
+Unknown,Weekly or more,Very unlikely,Classic beers,Prices,Live music
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Opening hours,Tastings or release nights
+Unknown,Weekly or more,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+Over 10 miles,Monthly,Very unlikely,Classic beers,No main barrier,None
+0–2 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Prices,Live music
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Opening hours,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Noise or crowds,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Snacks and food,Noise or crowds,Live music
+0–2 miles,Weekly or more,Very likely,Snacks and food,Opening hours,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Classic beers,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Likely,Classic beers,Prices,Trivia
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Prices,None
+Over 2 to 5 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,None
+Over 2 to 5 miles,Monthly,Likely,Nonalcoholic drinks,Prices,None
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,None
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Trivia
+Over 5 to 10 miles,Monthly,Very unlikely,Rotating small-batch beers,Noise or crowds,Live music
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Noise or crowds,None
+Unknown,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Unlikely,Rotating small-batch beers,Prices,None
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Trivia
+Over 10 miles,Less than monthly,Likely,Snacks and food,No main barrier,Live music
+Over 5 to 10 miles,Less than monthly,Very likely,Classic beers,Noise or crowds,Trivia
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,None
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Unknown,Monthly,Unlikely,Nonalcoholic drinks,Prices,Trivia
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Snacks and food,No main barrier,Live music
+Over 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,None
+Over 2 to 5 miles,Less than monthly,Very likely,Classic beers,Opening hours,None
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,No main barrier,Live music
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,Noise or crowds,Live music
+Over 5 to 10 miles,Monthly,Likely,Nonalcoholic drinks,Travel time,Trivia
+Unknown,Monthly,Very likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 10 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,Opening hours,Live music
+Over 5 to 10 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,None
+Over 2 to 5 miles,Monthly,Very likely,Nonalcoholic drinks,Opening hours,Live music
+Unknown,Monthly,Very likely,Classic beers,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Likely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Monthly,Unlikely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Unknown,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Prices,None
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Noise or crowds,Live music
+Unknown,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Prices,Tastings or release nights
+0–2 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Unlikely,Snacks and food,No main barrier,Tastings or release nights
+0–2 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,Opening hours,Trivia
+Over 5 to 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Travel time,Live music
+Over 10 miles,Weekly or more,Likely,Snacks and food,Prices,None
+Over 5 to 10 miles,Less than monthly,Very likely,Nonalcoholic drinks,Travel time,Live music
+Unknown,Monthly,Likely,Snacks and food,Opening hours,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 10 miles,Monthly,Very likely,Snacks and food,Prices,Trivia
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Live music
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+Unknown,Monthly,Unlikely,Classic beers,No main barrier,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,No main barrier,Live music
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Very unlikely,Classic beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Opening hours,Live music
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Unknown,Weekly or more,Very likely,Snacks and food,Opening hours,None
+0–2 miles,Monthly,Very likely,Snacks and food,Prices,Live music
+Over 10 miles,Weekly or more,Very likely,Snacks and food,Prices,None
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Prices,None
+0–2 miles,Less than monthly,Unlikely,Classic beers,Travel time,Tastings or release nights
+Over 10 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,None
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Unknown,Monthly,Likely,Nonalcoholic drinks,Travel time,Trivia
+Over 5 to 10 miles,Less than monthly,Unlikely,Snacks and food,Prices,Trivia
+Unknown,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,None
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Prices,None
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,Opening hours,None
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,None
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Noise or crowds,Trivia
+Unknown,Less than monthly,Unlikely,Snacks and food,Opening hours,None
+Over 10 miles,Weekly or more,Very likely,Snacks and food,Opening hours,Live music
+0–2 miles,Less than monthly,Very likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Opening hours,Tastings or release nights
+Unknown,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,No main barrier,Trivia
+Unknown,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Prices,None
+Unknown,Monthly,Likely,Rotating small-batch beers,No main barrier,Trivia
+0–2 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,Trivia
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Weekly or more,Unlikely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 10 miles,Monthly,Unlikely,Snacks and food,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Opening hours,Live music
+0–2 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Noise or crowds,Live music
+Over 2 to 5 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,Trivia
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Noise or crowds,Tastings or release nights
+Over 5 to 10 miles,Monthly,Likely,Rotating small-batch beers,Opening hours,None
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Live music
+Over 10 miles,Monthly,Very unlikely,Snacks and food,Prices,None
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,No main barrier,Trivia
+Unknown,Weekly or more,Unlikely,Snacks and food,Travel time,Live music
+Over 10 miles,Less than monthly,Unlikely,Classic beers,Opening hours,None
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Prices,Live music
+Unknown,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+0–2 miles,Less than monthly,Very likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Unknown,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Likely,Snacks and food,Opening hours,None
+0–2 miles,Less than monthly,Unlikely,Rotating small-batch beers,Prices,None
+Over 2 to 5 miles,Less than monthly,Likely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Prices,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Opening hours,Trivia
+0–2 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,Prices,Live music
+Unknown,Less than monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Trivia
+Over 10 miles,Weekly or more,Unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Unknown,Weekly or more,Likely,Classic beers,No main barrier,Trivia
+Unknown,Weekly or more,Very unlikely,Rotating small-batch beers,Travel time,None
+Unknown,Weekly or more,Likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Travel time,Trivia
+Unknown,Monthly,Unlikely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,No main barrier,Trivia
+Over 10 miles,Weekly or more,Very unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Unlikely,Snacks and food,Prices,Trivia
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Unknown,Weekly or more,Very unlikely,Classic beers,Travel time,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,Opening hours,None
+Over 5 to 10 miles,Weekly or more,Very likely,Classic beers,Travel time,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Monthly,Unlikely,Classic beers,Noise or crowds,Trivia
+Over 5 to 10 miles,Weekly or more,Very likely,Snacks and food,Travel time,None
+Unknown,Monthly,Very unlikely,Nonalcoholic drinks,No main barrier,None
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Noise or crowds,None
+Over 10 miles,Weekly or more,Very unlikely,Snacks and food,Noise or crowds,None
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Snacks and food,Travel time,Live music
+Unknown,Less than monthly,Very likely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Noise or crowds,None
+Over 5 to 10 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Travel time,None
+Unknown,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,None
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Opening hours,None
+Over 10 miles,Less than monthly,Likely,Rotating small-batch beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Live music
+Unknown,Less than monthly,Likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Classic beers,Opening hours,None
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,No main barrier,None
+Over 5 to 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Monthly,Unlikely,Nonalcoholic drinks,Travel time,Trivia
+Over 2 to 5 miles,Monthly,Unlikely,Classic beers,Prices,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Very unlikely,Classic beers,Prices,Live music
+Over 10 miles,Less than monthly,Very likely,Nonalcoholic drinks,Prices,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Unlikely,Classic beers,No main barrier,Trivia
+Over 2 to 5 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,No main barrier,None
+0–2 miles,Less than monthly,Very likely,Nonalcoholic drinks,Opening hours,Live music
+Unknown,Monthly,Likely,Snacks and food,Travel time,None
+Over 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Travel time,None
+Over 10 miles,Weekly or more,Very likely,Classic beers,Travel time,Live music
+Over 10 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Tastings or release nights
+0–2 miles,Monthly,Very unlikely,Rotating small-batch beers,Prices,Trivia
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,No main barrier,None
+Over 5 to 10 miles,Weekly or more,Likely,Classic beers,No main barrier,Trivia
+Unknown,Less than monthly,Very unlikely,Snacks and food,Travel time,None
+Unknown,Monthly,Very likely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Unlikely,Classic beers,No main barrier,Tastings or release nights
+Over 10 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Travel time,None
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Weekly or more,Unlikely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+0–2 miles,Monthly,Very likely,Rotating small-batch beers,Opening hours,None
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,No main barrier,None
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,No main barrier,None
+0–2 miles,Monthly,Very likely,Snacks and food,Opening hours,Live music
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Noise or crowds,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Live music
+Unknown,Monthly,Very likely,Classic beers,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Classic beers,No main barrier,Live music
+Over 10 miles,Less than monthly,Very likely,Nonalcoholic drinks,Travel time,Trivia
+0–2 miles,Monthly,Unlikely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Weekly or more,Unlikely,Snacks and food,Noise or crowds,Live music
+Unknown,Monthly,Very likely,Snacks and food,Opening hours,None
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Prices,None
+Over 2 to 5 miles,Less than monthly,Very likely,Snacks and food,Prices,Trivia
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Trivia
+Over 2 to 5 miles,Less than monthly,Likely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Monthly,Unlikely,Classic beers,No main barrier,Trivia
+Over 5 to 10 miles,Monthly,Very unlikely,Classic beers,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Classic beers,Prices,Live music
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Prices,Live music
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,No main barrier,None
+Over 5 to 10 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Trivia
+0–2 miles,Weekly or more,Likely,Classic beers,Prices,None
+Over 10 miles,Monthly,Likely,Classic beers,Opening hours,None
+Over 5 to 10 miles,Monthly,Unlikely,Rotating small-batch beers,Travel time,Trivia
+Over 5 to 10 miles,Weekly or more,Likely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Travel time,None
+Over 2 to 5 miles,Less than monthly,Very unlikely,Snacks and food,Prices,Trivia
+Unknown,Monthly,Very likely,Classic beers,Travel time,Trivia
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Noise or crowds,Live music
+0–2 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,None
+Over 10 miles,Monthly,Likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Very likely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+Unknown,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+0–2 miles,Less than monthly,Very unlikely,Classic beers,Travel time,None
+0–2 miles,Less than monthly,Very likely,Rotating small-batch beers,Noise or crowds,None
+Over 5 to 10 miles,Monthly,Likely,Nonalcoholic drinks,No main barrier,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Snacks and food,Opening hours,Live music
+0–2 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Prices,Live music
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Travel time,Live music
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Opening hours,Tastings or release nights
+Unknown,Less than monthly,Unlikely,Snacks and food,Travel time,None
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Travel time,Live music
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Prices,Live music
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Travel time,None
+Over 5 to 10 miles,Monthly,Unlikely,Classic beers,Prices,None
+Over 2 to 5 miles,Less than monthly,Unlikely,Snacks and food,Opening hours,Live music
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Prices,Live music
+0–2 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,No main barrier,None
+Over 10 miles,Less than monthly,Very unlikely,Snacks and food,Noise or crowds,None
+0–2 miles,Monthly,Likely,Nonalcoholic drinks,Prices,Trivia
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Prices,Trivia
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 10 miles,Monthly,Likely,Snacks and food,No main barrier,None
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Classic beers,No main barrier,Tastings or release nights
+Unknown,Weekly or more,Very likely,Snacks and food,No main barrier,Live music
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,No main barrier,Live music
+Over 10 miles,Monthly,Unlikely,Rotating small-batch beers,Opening hours,Live music
+Over 5 to 10 miles,Monthly,Very unlikely,Classic beers,Travel time,None
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,None
+Unknown,Less than monthly,Very unlikely,Classic beers,Noise or crowds,Live music
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Travel time,None
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Travel time,Live music
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+0–2 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Noise or crowds,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Tastings or release nights
+Unknown,Weekly or more,Likely,Classic beers,Prices,Live music
+0–2 miles,Monthly,Very likely,Classic beers,Prices,Trivia
+Over 10 miles,Less than monthly,Likely,Classic beers,Travel time,Tastings or release nights
+Over 10 miles,Less than monthly,Very likely,Classic beers,Noise or crowds,Live music
+Unknown,Monthly,Very likely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Unlikely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Unlikely,Snacks and food,Prices,Trivia
+Over 10 miles,Less than monthly,Very likely,Nonalcoholic drinks,Noise or crowds,None
+Over 5 to 10 miles,Monthly,Unlikely,Classic beers,Travel time,None
+Over 2 to 5 miles,Weekly or more,Likely,Classic beers,Opening hours,Live music
+Over 10 miles,Monthly,Very unlikely,Snacks and food,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Less than monthly,Likely,Snacks and food,No main barrier,None
+Over 10 miles,Monthly,Unlikely,Snacks and food,No main barrier,Tastings or release nights
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Opening hours,None
+Over 2 to 5 miles,Weekly or more,Unlikely,Rotating small-batch beers,Prices,Live music
+Over 2 to 5 miles,Monthly,Very likely,Nonalcoholic drinks,Prices,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+0–2 miles,Less than monthly,Very unlikely,Classic beers,Prices,Trivia
+Over 10 miles,Less than monthly,Unlikely,Classic beers,Prices,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,Trivia
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,Tastings or release nights
+Unknown,Less than monthly,Very unlikely,Classic beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Classic beers,Opening hours,Tastings or release nights
+0–2 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,No main barrier,Trivia
+0–2 miles,Monthly,Neither likely nor unlikely,Snacks and food,Prices,Tastings or release nights
+Unknown,Monthly,Unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Monthly,Very likely,Snacks and food,Travel time,Tastings or release nights
+Unknown,Monthly,Neither likely nor unlikely,Classic beers,Opening hours,Live music
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Prices,Live music
+Over 10 miles,Monthly,Very likely,Nonalcoholic drinks,Travel time,Live music
+Over 5 to 10 miles,Less than monthly,Very likely,Snacks and food,No main barrier,Tastings or release nights
+Unknown,Less than monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+Over 2 to 5 miles,Monthly,Unlikely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very likely,Nonalcoholic drinks,Opening hours,Trivia
+Unknown,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,None
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Trivia
+Over 2 to 5 miles,Less than monthly,Likely,Nonalcoholic drinks,No main barrier,None
+Over 5 to 10 miles,Weekly or more,Likely,Classic beers,Travel time,Tastings or release nights
+Unknown,Monthly,Very unlikely,Rotating small-batch beers,Travel time,Live music
+Unknown,Monthly,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Trivia
+Over 5 to 10 miles,Monthly,Likely,Classic beers,Travel time,None
+Over 2 to 5 miles,Monthly,Very likely,Rotating small-batch beers,No main barrier,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Live music
+0–2 miles,Weekly or more,Unlikely,Classic beers,Prices,Live music
+Over 2 to 5 miles,Monthly,Likely,Classic beers,Prices,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Trivia
+Over 5 to 10 miles,Less than monthly,Unlikely,Classic beers,Travel time,None
+Unknown,Weekly or more,Likely,Rotating small-batch beers,Travel time,Live music
+0–2 miles,Monthly,Likely,Classic beers,No main barrier,Tastings or release nights
+Over 10 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very likely,Nonalcoholic drinks,Prices,Trivia
+Unknown,Weekly or more,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Very likely,Snacks and food,Prices,Live music
+Unknown,Weekly or more,Neither likely nor unlikely,Rotating small-batch beers,No main barrier,Live music
+0–2 miles,Weekly or more,Very unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 5 to 10 miles,Monthly,Very likely,Nonalcoholic drinks,Travel time,None
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Nonalcoholic drinks,Travel time,None
+Over 2 to 5 miles,Monthly,Likely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 5 to 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Travel time,Trivia
+0–2 miles,Monthly,Very unlikely,Rotating small-batch beers,Opening hours,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Opening hours,Live music
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,No main barrier,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Weekly or more,Very likely,Classic beers,Prices,Live music
+Unknown,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Tastings or release nights
+Over 5 to 10 miles,Monthly,Very likely,Classic beers,Travel time,None
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,No main barrier,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Opening hours,Live music
+Over 10 miles,Monthly,Unlikely,Snacks and food,Travel time,Trivia
+0–2 miles,Weekly or more,Very likely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Classic beers,No main barrier,None
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 10 miles,Weekly or more,Very unlikely,Rotating small-batch beers,Prices,None
+Over 5 to 10 miles,Less than monthly,Very unlikely,Snacks and food,Travel time,Live music
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Noise or crowds,Live music
+Unknown,Less than monthly,Very unlikely,Snacks and food,Prices,Tastings or release nights
+Over 2 to 5 miles,Monthly,Very unlikely,Snacks and food,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Monthly,Likely,Snacks and food,Travel time,Tastings or release nights
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Snacks and food,Travel time,None
+Over 2 to 5 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Noise or crowds,Trivia
+Over 5 to 10 miles,Monthly,Likely,Nonalcoholic drinks,Noise or crowds,Trivia
+Unknown,Less than monthly,Very unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+0–2 miles,Monthly,Likely,Snacks and food,Opening hours,Trivia
+Over 10 miles,Monthly,Likely,Classic beers,Opening hours,None
+Over 2 to 5 miles,Less than monthly,Very likely,Classic beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very likely,Snacks and food,Opening hours,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Prices,Live music
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Less than monthly,Unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Opening hours,Live music
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Prices,Trivia
+0–2 miles,Weekly or more,Very likely,Snacks and food,Opening hours,Live music
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Travel time,Live music
+Over 10 miles,Less than monthly,Unlikely,Snacks and food,No main barrier,Tastings or release nights
+Over 10 miles,Less than monthly,Unlikely,Rotating small-batch beers,No main barrier,None
+Unknown,Less than monthly,Neither likely nor unlikely,Classic beers,Opening hours,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Noise or crowds,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Rotating small-batch beers,Prices,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very unlikely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,No main barrier,Trivia
+Over 10 miles,Monthly,Likely,Nonalcoholic drinks,Opening hours,Live music
+0–2 miles,Less than monthly,Very likely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+0–2 miles,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Opening hours,None
+0–2 miles,Weekly or more,Likely,Rotating small-batch beers,Noise or crowds,Live music
+Over 5 to 10 miles,Weekly or more,Likely,Classic beers,Travel time,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very unlikely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 2 to 5 miles,Less than monthly,Very likely,Snacks and food,Noise or crowds,Trivia
+0–2 miles,Less than monthly,Unlikely,Classic beers,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,Travel time,Tastings or release nights
+Over 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,None
+Over 5 to 10 miles,Monthly,Unlikely,Rotating small-batch beers,No main barrier,Trivia
+Over 10 miles,Less than monthly,Very likely,Snacks and food,Travel time,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Noise or crowds,Tastings or release nights
+Over 2 to 5 miles,Weekly or more,Likely,Rotating small-batch beers,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Very likely,Classic beers,Noise or crowds,Live music
+0–2 miles,Weekly or more,Likely,Nonalcoholic drinks,Prices,Live music
+Over 2 to 5 miles,Less than monthly,Very likely,Rotating small-batch beers,Noise or crowds,Trivia
+Over 5 to 10 miles,Weekly or more,Very likely,Nonalcoholic drinks,Travel time,Trivia
+0–2 miles,Weekly or more,Very likely,Rotating small-batch beers,Opening hours,Tastings or release nights
+Over 5 to 10 miles,Less than monthly,Likely,Snacks and food,Opening hours,None
+Over 10 miles,Weekly or more,Very unlikely,Nonalcoholic drinks,Travel time,None
+Over 10 miles,Monthly,Unlikely,Rotating small-batch beers,Prices,Live music
+Unknown,Weekly or more,Very likely,Snacks and food,Noise or crowds,Live music
+Over 5 to 10 miles,Less than monthly,Likely,Classic beers,Travel time,Trivia
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Noise or crowds,None
+Over 2 to 5 miles,Monthly,Likely,Snacks and food,Opening hours,Trivia
+Over 2 to 5 miles,Monthly,Very likely,Snacks and food,Prices,Live music
+Over 5 to 10 miles,Monthly,Very unlikely,Nonalcoholic drinks,Travel time,Live music
+Over 10 miles,Monthly,Neither likely nor unlikely,Snacks and food,Opening hours,None
+Unknown,Monthly,Neither likely nor unlikely,Rotating small-batch beers,Prices,Live music
+Over 5 to 10 miles,Monthly,Very likely,Nonalcoholic drinks,Prices,Live music
+Over 5 to 10 miles,Monthly,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Live music
+Over 10 miles,Less than monthly,Very unlikely,Classic beers,Prices,None
+Over 5 to 10 miles,Less than monthly,Unlikely,Nonalcoholic drinks,No main barrier,Tastings or release nights
+Over 5 to 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Travel time,Live music
+Over 2 to 5 miles,Weekly or more,Very unlikely,Rotating small-batch beers,No main barrier,Live music
+Over 5 to 10 miles,Monthly,Very likely,Classic beers,Travel time,None
+Over 2 to 5 miles,Less than monthly,Neither likely nor unlikely,Snacks and food,Prices,Trivia
+0–2 miles,Monthly,Likely,Rotating small-batch beers,Travel time,Trivia
+0–2 miles,Monthly,Very unlikely,Snacks and food,Prices,Tastings or release nights
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Rotating small-batch beers,No main barrier,Trivia
+Over 10 miles,Less than monthly,Neither likely nor unlikely,Classic beers,Travel time,Trivia
+Over 2 to 5 miles,Weekly or more,Likely,Nonalcoholic drinks,Opening hours,Tastings or release nights
+Over 10 miles,Weekly or more,Neither likely nor unlikely,Snacks and food,Prices,Tastings or release nights
+Over 10 miles,Monthly,Very unlikely,Nonalcoholic drinks,Travel time,Trivia

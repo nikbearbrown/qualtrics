@@ -123,6 +123,8 @@ def report(path, plan):
         if q["type"] == "multi":
             require(len(q["options"]) >= 2, "Provide the observed, split multi-select columns")
             cols |= set(q["options"].values())
+            require(q.get("all_false", "unknown") in {"unknown", "seen_skipped", "answered_empty"},
+                    "Invalid all_false policy for multi-select item")
             if q.get("exclusive"):
                 require(set(q["exclusive"]) <= set(q["options"]), "Unmapped exclusive label")
         else:
@@ -204,6 +206,9 @@ def report(path, plan):
                     gaps[next(iter(marked_missing))] += 1
                 elif any(v.lower() not in TRUE | FALSE for v in actual) or (not picks and not all(values.values())):
                     gaps["unknown_or_ambiguous"] += 1
+                elif not picks and q.get("all_false", "unknown") != "answered_empty":
+                    policy = q.get("all_false", "unknown")
+                    gaps["seen_skipped" if policy == "seen_skipped" else "unknown_or_ambiguous"] += 1
                 elif len(picks) > 1 and set(picks).intersection(q.get("exclusive", [])):
                     gaps["conflicting_exclusive"] += 1
                 else:
@@ -426,6 +431,8 @@ def main():
     args = ap.parse_args()
     try:
         r = report(args.export, json.loads(args.plan.read_text(encoding="utf-8-sig")))
+        require(not args.out_dir.exists() or (args.out_dir.is_dir() and not any(args.out_dir.iterdir())),
+                "Choose a fresh, empty output directory to avoid packaging charts from an earlier run")
         args.out_dir.mkdir(parents=True, exist_ok=True)
         (args.out_dir / "aggregate-results.json").write_text(json.dumps(r, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
         charts = write_charts(r, args.out_dir / "charts")

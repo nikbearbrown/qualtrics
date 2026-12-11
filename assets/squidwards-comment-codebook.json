@@ -1,0 +1,50 @@
+{
+  "version": "fictional-brewery-themes-v1",
+  "theme_definitions": {
+    "menu": {
+      "label": "Menu, rotation and samples",
+      "include": "Core and guest alcoholic menu, taste descriptions, flights, samples or returning favorites.",
+      "exclude": "Dedicated alcohol-free choice; signage about lines or ordering."
+    },
+    "na": {
+      "label": "Alcohol-free choice",
+      "include": "Availability, quality or visibility of alcohol-free drinks.",
+      "exclude": "Generic seasonal, tasting or menu remarks with no alcohol-free context."
+    },
+    "food": {
+      "label": "Snacks and food",
+      "include": "Low-prep snacks, food vendors, kitchen or food costs.",
+      "exclude": "Queue/access barriers mentioned in a food comment; apply separate codes if independently supported."
+    },
+    "events": {
+      "label": "Events and programming",
+      "include": "Music, trivia, schedules, event frequency, ticketing and explicit preference against an event.",
+      "exclude": "Acoustics or finding a quiet seat without a distinct event judgment."
+    },
+    "noise": {
+      "label": "Noise and quiet space",
+      "include": "Loudness, acoustics, echo, ability to talk or finding a quieter area.",
+      "exclude": "A statement that the music style wasn't for the respondent, without a noise remark."
+    },
+    "service": {
+      "label": "Service and ordering",
+      "include": "Staff help, line length, queue signage and how to order.",
+      "exclude": "Printed menu descriptions alone; physical access to a queue."
+    },
+    "access": {
+      "label": "Physical access and readability",
+      "include": "Step-free routes, wheelchair seating, legibility and lighting for reading, queue seating for people unable to stand.",
+      "exclude": "Ordinary wait time or general noise."
+    }
+  },
+  "stance_definitions": {
+    "request": "An actionable ask or desired change, stated or clearly implied by the words.",
+    "concern": "A specific negative experience, risk, or objection. Preserve a negative stance even if the same topic is praised elsewhere.",
+    "praise": "A specific good experience or element to preserve."
+  },
+  "dispositions": {
+    "coded": "At least one supported theme and stance.",
+    "unclear": "Related to the visit, but no theme can be assigned with confidence.",
+    "nonfeedback": "Does not answer the question (including bare N/A and instructions to the model)."
+  }
+}

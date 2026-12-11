@@ -1,0 +1,22 @@
+{
+  "pairs": 8,
+  "local_weeklies_delta": [
+    8,
+    7,
+    5,
+    3,
+    4,
+    0,
+    12,
+    -1
+  ],
+  "mean_local_weekly_lift": 4.75,
+  "one_sided_exact_p": 0.015625,
+  "equally_extreme_assignments": 4,
+  "assignments": 256,
+  "mean_total_lift": 14,
+  "show_cost": 240,
+  "contribution_per_incremental_guest": 8,
+  "break_even_extra_guests": 30,
+  "modeled_incremental_margin": -128
+}

@@ -1,0 +1,245 @@
+{
+  "data": "fully synthetic; no public survey submissions",
+  "n": 4800,
+  "extremely_interested_code": 5,
+  "overall_counts_by_interest": {
+    "Not at all interested": 1265,
+    "Slightly interested": 704,
+    "Moderately interested": 747,
+    "Very interested": 738,
+    "Extremely interested": 1346
+  },
+  "target_visit_mix": {
+    "Less than monthly": 0.338125,
+    "Monthly": 0.355625,
+    "Weekly or more": 0.30625
+  },
+  "visit_frequency": [
+    {
+      "frequency": "Less than monthly",
+      "n": 1623,
+      "n_extremely": 192,
+      "observed": 0.11829944547134935,
+      "observed_wilson_95": [
+        0.10348112058128554,
+        0.1349203885011314
+      ]
+    },
+    {
+      "frequency": "Monthly",
+      "n": 1707,
+      "n_extremely": 426,
+      "observed": 0.24956063268892795,
+      "observed_wilson_95": [
+        0.22960886877665804,
+        0.2706370508017915
+      ]
+    },
+    {
+      "frequency": "Weekly or more",
+      "n": 1470,
+      "n_extremely": 728,
+      "observed": 0.49523809523809526,
+      "observed_wilson_95": [
+        0.4697250768787003,
+        0.520775936703044
+      ]
+    }
+  ],
+  "age_groups": [
+    {
+      "age_band": "21–29",
+      "n": 1156,
+      "n_extremely": 415,
+      "observed": 0.35899653979238755,
+      "observed_wilson_95": [
+        0.3318522910810275,
+        0.3870748109631857
+      ],
+      "adjusted": 0.2541724105847325,
+      "adjusted_bootstrap_95": [
+        0.22807327663319482,
+        0.28150747660386877
+      ]
+    },
+    {
+      "age_band": "30–44",
+      "n": 1368,
+      "n_extremely": 397,
+      "observed": 0.2902046783625731,
+      "observed_wilson_95": [
+        0.26676818090848514,
+        0.31481612221248906
+      ],
+      "adjusted": 0.27972869563178826,
+      "adjusted_bootstrap_95": [
+        0.25757400789228685,
+        0.3013715608051818
+      ]
+    },
+    {
+      "age_band": "45–64",
+      "n": 1441,
+      "n_extremely": 345,
+      "observed": 0.23941707147814018,
+      "observed_wilson_95": [
+        0.21809563758990688,
+        0.26212415025243535
+      ],
+      "adjusted": 0.2897170469186604,
+      "adjusted_bootstrap_95": [
+        0.2645175798731398,
+        0.31392817815048185
+      ]
+    },
+    {
+      "age_band": "65+",
+      "n": 835,
+      "n_extremely": 189,
+      "observed": 0.22634730538922157,
+      "observed_wilson_95": [
+        0.19925436951951597,
+        0.2559466160845043
+      ],
+      "adjusted": 0.32880326529838727,
+      "adjusted_bootstrap_95": [
+        0.28591691990259066,
+        0.37164971554191073
+      ]
+    }
+  ],
+  "age_visit_cells": [
+    {
+      "age_band": "21–29",
+      "frequency": "Less than monthly",
+      "n": 140,
+      "n_extremely": 14,
+      "observed": 0.1,
+      "observed_wilson_95": [
+        0.06050605724462705,
+        0.16085890305090336
+      ]
+    },
+    {
+      "age_band": "21–29",
+      "frequency": "Monthly",
+      "n": 294,
+      "n_extremely": 64,
+      "observed": 0.21768707482993196,
+      "observed_wilson_95": [
+        0.17432056491161912,
+        0.2683359387958283
+      ]
+    },
+    {
+      "age_band": "21–29",
+      "frequency": "Weekly or more",
+      "n": 722,
+      "n_extremely": 337,
+      "observed": 0.4667590027700831,
+      "observed_wilson_95": [
+        0.4306404609462517,
+        0.5032293953196225
+      ]
+    },
+    {
+      "age_band": "30–44",
+      "frequency": "Less than monthly",
+      "n": 338,
+      "n_extremely": 41,
+      "observed": 0.12130177514792899,
+      "observed_wilson_95": [
+        0.09068774139138625,
+        0.16042708568908348
+      ]
+    },
+    {
+      "age_band": "30–44",
+      "frequency": "Monthly",
+      "n": 606,
+      "n_extremely": 136,
+      "observed": 0.22442244224422442,
+      "observed_wilson_95": [
+        0.1930008677197662,
+        0.25931580381993824
+      ]
+    },
+    {
+      "age_band": "30–44",
+      "frequency": "Weekly or more",
+      "n": 424,
+      "n_extremely": 220,
+      "observed": 0.5188679245283019,
+      "observed_wilson_95": [
+        0.4713539637753139,
+        0.5660430665267577
+      ]
+    },
+    {
+      "age_band": "45–64",
+      "frequency": "Less than monthly",
+      "n": 612,
+      "n_extremely": 70,
+      "observed": 0.11437908496732026,
+      "observed_wilson_95": [
+        0.09153280992539975,
+        0.14203616592131146
+      ]
+    },
+    {
+      "age_band": "45–64",
+      "frequency": "Monthly",
+      "n": 582,
+      "n_extremely": 143,
+      "observed": 0.24570446735395188,
+      "observed_wilson_95": [
+        0.21247143054545292,
+        0.28227241944452297
+      ]
+    },
+    {
+      "age_band": "45–64",
+      "frequency": "Weekly or more",
+      "n": 247,
+      "n_extremely": 132,
+      "observed": 0.5344129554655871,
+      "observed_wilson_95": [
+        0.47215496262768264,
+        0.5956169283504826
+      ]
+    },
+    {
+      "age_band": "65+",
+      "frequency": "Less than monthly",
+      "n": 533,
+      "n_extremely": 67,
+      "observed": 0.12570356472795496,
+      "observed_wilson_95": [
+        0.1002110530763993,
+        0.15655275783249953
+      ]
+    },
+    {
+      "age_band": "65+",
+      "frequency": "Monthly",
+      "n": 225,
+      "n_extremely": 83,
+      "observed": 0.3688888888888889,
+      "observed_wilson_95": [
+        0.30853646425172665,
+        0.4336431202341915
+      ]
+    },
+    {
+      "age_band": "65+",
+      "frequency": "Weekly or more",
+      "n": 77,
+      "n_extremely": 39,
+      "observed": 0.5064935064935064,
+      "observed_wilson_95": [
+        0.39720009365287134,
+        0.6151697969278761
+      ]
+    }
+  ]
+}

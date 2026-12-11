@@ -1,0 +1,481 @@
+{
+  "codebook_version": "fictional-brewery-themes-v1",
+  "coding_status": "assistant-authored teaching fixture, not human validated",
+  "records": [
+    {
+      "comment_id": "FC001",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "menu",
+          "stance": "request",
+          "evidence": "one small seasonal pour without buying a pint"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC002",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "menu",
+          "stance": "praise",
+          "evidence": "The rotating taps are fun"
+        },
+        {
+          "theme": "menu",
+          "stance": "request",
+          "evidence": "put the regular lager back on every weekend"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC003",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "menu",
+          "stance": "request",
+          "evidence": "A tiny flight of two familiar beers plus one surprise"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC004",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "menu",
+          "stance": "praise",
+          "evidence": "I like knowing my usual will be there"
+        },
+        {
+          "theme": "menu",
+          "stance": "request",
+          "evidence": "Don't replace the whole board"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC005",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "menu",
+          "stance": "praise",
+          "evidence": "The rotating stout was excellent"
+        },
+        {
+          "theme": "service",
+          "stance": "request",
+          "evidence": "An updated menu at the door would save us from waiting in the wrong line"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC006",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "food",
+          "stance": "request",
+          "evidence": "a simple pretzel or nuts at the counter"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC007",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "food",
+          "stance": "concern",
+          "evidence": "I wouldn't pay extra for food"
+        },
+        {
+          "theme": "menu",
+          "stance": "praise",
+          "evidence": "The lager on tap was great"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC008",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "na",
+          "stance": "request",
+          "evidence": "put a nonalcoholic drink on the printed tap list"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC009",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "na",
+          "stance": "request",
+          "evidence": "A well-made hop seltzer"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC010",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "na",
+          "stance": "praise",
+          "evidence": "I had the alcohol-free pale ale and would bring my parents back"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC011",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "menu",
+          "stance": "request",
+          "evidence": "Mark the guest beers with a short tasting note"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC012",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "food",
+          "stance": "request",
+          "evidence": "Something salty would be nice"
+        },
+        {
+          "theme": "food",
+          "stance": "concern",
+          "evidence": "I don't need a kitchen or a big dinner menu"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC013",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "events",
+          "stance": "request",
+          "evidence": "Once a month, I'd go to a local acoustic set"
+        },
+        {
+          "theme": "events",
+          "stance": "concern",
+          "evidence": "Every Friday would be too much"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC014",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "events",
+          "stance": "praise",
+          "evidence": "the last one made a good Sunday outing"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC015",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "events",
+          "stance": "concern",
+          "evidence": "No more amplified bands"
+        },
+        {
+          "theme": "noise",
+          "stance": "concern",
+          "evidence": "couldn't talk once the speakers started"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC016",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "events",
+          "stance": "praise",
+          "evidence": "Trivia was lively"
+        },
+        {
+          "theme": "noise",
+          "stance": "request",
+          "evidence": "one quiet corner"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC017",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "events",
+          "stance": "request",
+          "evidence": "A one-off early jazz set sounds good"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC018",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "noise",
+          "stance": "concern",
+          "evidence": "a little echoey even when there isn't music"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC019",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "events",
+          "stance": "request",
+          "evidence": "show whether the music night is ticketed"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC020",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "service",
+          "stance": "praise",
+          "evidence": "Line moved fast on Sunday"
+        },
+        {
+          "theme": "service",
+          "stance": "request",
+          "evidence": "a clearer order-here sign"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC021",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "service",
+          "stance": "concern",
+          "evidence": "waited fifteen minutes just to learn which end of the counter to order from"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC022",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "service",
+          "stance": "praise",
+          "evidence": "Staff handled our questions kindly"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC023",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "access",
+          "stance": "request",
+          "evidence": "a bench near the entrance for people who can't stand in the queue"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC024",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "access",
+          "stance": "request",
+          "evidence": "A step-free route sign"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC025",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "access",
+          "stance": "praise",
+          "evidence": "With my wheelchair it was easier to sit with my group there"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC026",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "na",
+          "stance": "request",
+          "evidence": "one alcohol-free drink that isn't just soda"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC027",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "menu",
+          "stance": "request",
+          "evidence": "One seasonal cider beside the staples would be nice"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC028",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "menu",
+          "stance": "praise",
+          "evidence": "The small sample let me try the seasonal without risking a whole pint"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC029",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "food",
+          "stance": "request",
+          "evidence": "A snack pack we can share, with the ingredients on the label"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC030",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "service",
+          "stance": "praise",
+          "evidence": "Great service"
+        },
+        {
+          "theme": "events",
+          "stance": "concern",
+          "evidence": "music wasn't for me"
+        },
+        {
+          "theme": "menu",
+          "stance": "praise",
+          "evidence": "Guest rotation is already just the right amount"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC031",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "noise",
+          "stance": "request",
+          "evidence": "can't tell which nights will be loud"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC032",
+      "disposition": "unclear",
+      "labels": []
+    },
+    {
+      "comment_id": "FC033",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "access",
+          "stance": "concern",
+          "evidence": "too dim to read the menu"
+        },
+        {
+          "theme": "access",
+          "stance": "praise",
+          "evidence": "the large print version was helpful"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC034",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "food",
+          "stance": "praise",
+          "evidence": "The pizza truck was good"
+        },
+        {
+          "theme": "access",
+          "stance": "concern",
+          "evidence": "I wouldn't want its line blocking the ramp"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC035",
+      "disposition": "nonfeedback",
+      "labels": []
+    },
+    {
+      "comment_id": "FC036",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "service",
+          "stance": "praise",
+          "evidence": "the line was shorter"
+        },
+        {
+          "theme": "menu",
+          "stance": "praise",
+          "evidence": "the menu was easier to choose from"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC037",
+      "disposition": "coded",
+      "labels": [
+        {
+          "theme": "food",
+          "stance": "concern",
+          "evidence": "Don't spend the budget on a full restaurant"
+        },
+        {
+          "theme": "food",
+          "stance": "request",
+          "evidence": "a packet of crackers"
+        }
+      ]
+    },
+    {
+      "comment_id": "FC038",
+      "disposition": "nonfeedback",
+      "labels": []
+    }
+  ]
+}

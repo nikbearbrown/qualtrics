@@ -1,0 +1,359 @@
+{
+  "title": "Taproom experience ratings",
+  "intro": "Think of one imagined visit to Squidward’s Brewery. How much do you agree with each statement? All questions are optional. Please do not base your answers on a real business or include personal information.",
+  "blocks": [
+    {
+      "title": "Taproom experience ratings",
+      "items": [
+        {
+          "id": "welcome_1",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "The staff made me feel welcome.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "comfort_1",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "The seating was comfortable.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "choice_1",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "There were enough options to choose from.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "welcome_2",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "It was easy to get help from the staff.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "comfort_2",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "It was easy to hold a conversation at my table.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "choice_2",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "I could find something that suited my tastes.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "welcome_3",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "Staff explained unfamiliar options clearly.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "comfort_3",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "The room temperature was comfortable.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "choice_3",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "The menu made the options easy to compare.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "welcome_4",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "Staff responded promptly when I needed something.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "comfort_4",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "I found the layout easy to navigate.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        },
+        {
+          "id": "choice_4",
+          "type": "single",
+          "level": "ordinal",
+          "prompt": "The selection had a good balance of familiar and new choices.",
+          "analysis": "Optional 5-point agreement item in a fictional tutorial battery. The public factor analysis uses separate simulated responses.",
+          "choices": [
+            {
+              "code": 1,
+              "label": "Strongly disagree"
+            },
+            {
+              "code": 2,
+              "label": "Disagree"
+            },
+            {
+              "code": 3,
+              "label": "Neither agree nor disagree"
+            },
+            {
+              "code": 4,
+              "label": "Agree"
+            },
+            {
+              "code": 5,
+              "label": "Strongly agree"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

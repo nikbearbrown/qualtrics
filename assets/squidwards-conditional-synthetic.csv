@@ -1,0 +1,4801 @@
+age_band,visit_frequency,ai_interest
+65+,Monthly,4
+21–29,Weekly or more,3
+30–44,Less than monthly,1
+21–29,Less than monthly,3
+45–64,Monthly,2
+45–64,Less than monthly,5
+30–44,Less than monthly,1
+45–64,Monthly,3
+30–44,Monthly,2
+30–44,Monthly,2
+30–44,Monthly,2
+65+,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Monthly,3
+30–44,Monthly,4
+21–29,Weekly or more,3
+65+,Monthly,1
+21–29,Monthly,5
+30–44,Monthly,2
+65+,Less than monthly,5
+21–29,Less than monthly,1
+65+,Less than monthly,3
+65+,Less than monthly,2
+45–64,Monthly,3
+21–29,Weekly or more,2
+45–64,Less than monthly,2
+30–44,Monthly,4
+45–64,Less than monthly,1
+65+,Monthly,3
+30–44,Monthly,1
+30–44,Less than monthly,5
+65+,Monthly,1
+45–64,Weekly or more,5
+30–44,Weekly or more,5
+21–29,Weekly or more,3
+45–64,Monthly,5
+65+,Less than monthly,1
+21–29,Weekly or more,4
+65+,Less than monthly,2
+21–29,Monthly,1
+45–64,Less than monthly,2
+65+,Monthly,5
+30–44,Weekly or more,5
+45–64,Monthly,4
+65+,Less than monthly,1
+30–44,Monthly,5
+65+,Monthly,2
+45–64,Monthly,3
+30–44,Monthly,5
+30–44,Monthly,1
+30–44,Weekly or more,4
+65+,Less than monthly,1
+30–44,Less than monthly,3
+65+,Less than monthly,3
+30–44,Less than monthly,2
+45–64,Less than monthly,5
+21–29,Weekly or more,3
+30–44,Monthly,3
+45–64,Monthly,3
+65+,Monthly,1
+21–29,Weekly or more,4
+45–64,Less than monthly,2
+30–44,Monthly,4
+30–44,Less than monthly,2
+30–44,Less than monthly,3
+30–44,Weekly or more,1
+30–44,Monthly,5
+45–64,Monthly,2
+65+,Less than monthly,3
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+65+,Less than monthly,1
+30–44,Monthly,5
+45–64,Less than monthly,1
+45–64,Less than monthly,3
+65+,Monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+65+,Less than monthly,3
+21–29,Monthly,1
+30–44,Weekly or more,3
+65+,Monthly,3
+21–29,Weekly or more,4
+65+,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Monthly,4
+30–44,Weekly or more,4
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,4
+65+,Weekly or more,5
+45–64,Weekly or more,5
+30–44,Weekly or more,1
+45–64,Monthly,2
+65+,Less than monthly,4
+45–64,Less than monthly,1
+30–44,Monthly,4
+21–29,Weekly or more,4
+45–64,Monthly,2
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,1
+21–29,Less than monthly,3
+45–64,Less than monthly,1
+21–29,Monthly,1
+30–44,Weekly or more,5
+30–44,Monthly,5
+65+,Less than monthly,1
+21–29,Less than monthly,1
+65+,Monthly,4
+21–29,Monthly,4
+45–64,Less than monthly,1
+45–64,Less than monthly,3
+21–29,Weekly or more,4
+30–44,Monthly,2
+45–64,Monthly,1
+45–64,Less than monthly,4
+65+,Less than monthly,3
+45–64,Less than monthly,2
+45–64,Monthly,2
+21–29,Weekly or more,5
+45–64,Monthly,1
+21–29,Monthly,1
+65+,Less than monthly,3
+30–44,Monthly,2
+30–44,Less than monthly,1
+45–64,Monthly,1
+30–44,Monthly,5
+21–29,Weekly or more,2
+45–64,Less than monthly,1
+21–29,Less than monthly,4
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+65+,Less than monthly,1
+30–44,Less than monthly,1
+21–29,Weekly or more,4
+30–44,Monthly,1
+65+,Less than monthly,1
+30–44,Monthly,2
+30–44,Weekly or more,1
+21–29,Less than monthly,1
+30–44,Monthly,1
+65+,Less than monthly,1
+65+,Weekly or more,1
+45–64,Weekly or more,3
+45–64,Monthly,5
+30–44,Weekly or more,5
+21–29,Weekly or more,4
+65+,Less than monthly,1
+21–29,Weekly or more,3
+30–44,Less than monthly,3
+65+,Less than monthly,5
+45–64,Monthly,4
+45–64,Monthly,1
+30–44,Less than monthly,2
+45–64,Monthly,3
+30–44,Monthly,2
+21–29,Weekly or more,4
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Monthly,3
+65+,Monthly,3
+30–44,Weekly or more,5
+45–64,Less than monthly,2
+21–29,Monthly,3
+21–29,Weekly or more,4
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+65+,Less than monthly,2
+45–64,Monthly,3
+45–64,Less than monthly,2
+45–64,Monthly,2
+21–29,Less than monthly,1
+21–29,Monthly,4
+30–44,Monthly,3
+45–64,Monthly,5
+21–29,Monthly,2
+45–64,Monthly,3
+21–29,Weekly or more,3
+45–64,Weekly or more,4
+30–44,Less than monthly,5
+21–29,Less than monthly,4
+21–29,Weekly or more,5
+45–64,Weekly or more,5
+45–64,Monthly,1
+65+,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Monthly,5
+45–64,Monthly,4
+21–29,Weekly or more,5
+65+,Less than monthly,3
+65+,Monthly,2
+30–44,Less than monthly,5
+45–64,Monthly,1
+65+,Less than monthly,1
+45–64,Less than monthly,3
+45–64,Monthly,1
+21–29,Less than monthly,1
+45–64,Monthly,4
+30–44,Monthly,3
+45–64,Less than monthly,4
+65+,Monthly,5
+45–64,Monthly,5
+21–29,Weekly or more,1
+21–29,Weekly or more,2
+30–44,Monthly,3
+65+,Less than monthly,1
+21–29,Monthly,3
+21–29,Monthly,4
+65+,Less than monthly,1
+45–64,Less than monthly,3
+65+,Less than monthly,2
+30–44,Weekly or more,5
+30–44,Monthly,5
+45–64,Monthly,1
+30–44,Weekly or more,3
+45–64,Weekly or more,4
+30–44,Monthly,4
+45–64,Monthly,1
+45–64,Less than monthly,4
+45–64,Monthly,4
+21–29,Monthly,5
+21–29,Weekly or more,1
+21–29,Monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Monthly,4
+21–29,Weekly or more,4
+45–64,Monthly,5
+30–44,Monthly,5
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+65+,Less than monthly,3
+30–44,Monthly,3
+65+,Less than monthly,1
+21–29,Weekly or more,4
+21–29,Weekly or more,1
+65+,Less than monthly,1
+21–29,Weekly or more,1
+30–44,Weekly or more,1
+30–44,Less than monthly,1
+30–44,Monthly,2
+65+,Monthly,5
+30–44,Monthly,5
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Monthly,1
+30–44,Weekly or more,3
+45–64,Monthly,1
+21–29,Monthly,2
+65+,Less than monthly,3
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+30–44,Less than monthly,5
+45–64,Less than monthly,5
+65+,Less than monthly,2
+21–29,Weekly or more,1
+30–44,Weekly or more,5
+21–29,Weekly or more,4
+65+,Less than monthly,1
+21–29,Weekly or more,4
+21–29,Less than monthly,1
+45–64,Monthly,1
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Monthly,4
+21–29,Weekly or more,5
+45–64,Monthly,3
+45–64,Monthly,3
+21–29,Weekly or more,4
+30–44,Monthly,2
+21–29,Weekly or more,3
+21–29,Weekly or more,3
+30–44,Weekly or more,5
+45–64,Monthly,5
+30–44,Monthly,3
+21–29,Monthly,1
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,5
+30–44,Less than monthly,1
+30–44,Less than monthly,1
+45–64,Monthly,5
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Weekly or more,3
+30–44,Monthly,1
+45–64,Monthly,3
+21–29,Weekly or more,5
+65+,Less than monthly,1
+21–29,Weekly or more,2
+21–29,Monthly,3
+65+,Less than monthly,1
+30–44,Less than monthly,1
+21–29,Less than monthly,4
+30–44,Monthly,1
+45–64,Monthly,1
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Monthly,4
+45–64,Less than monthly,1
+65+,Monthly,2
+21–29,Weekly or more,1
+21–29,Weekly or more,4
+21–29,Less than monthly,3
+45–64,Less than monthly,3
+45–64,Monthly,3
+45–64,Less than monthly,4
+21–29,Weekly or more,4
+45–64,Monthly,5
+30–44,Weekly or more,5
+45–64,Monthly,1
+65+,Monthly,1
+21–29,Monthly,5
+30–44,Less than monthly,3
+30–44,Monthly,3
+21–29,Weekly or more,4
+21–29,Weekly or more,5
+21–29,Weekly or more,2
+65+,Less than monthly,3
+30–44,Monthly,1
+21–29,Weekly or more,3
+45–64,Less than monthly,3
+45–64,Less than monthly,1
+21–29,Weekly or more,1
+30–44,Monthly,5
+21–29,Monthly,5
+21–29,Less than monthly,5
+21–29,Monthly,2
+30–44,Weekly or more,1
+45–64,Less than monthly,1
+30–44,Monthly,1
+21–29,Weekly or more,2
+30–44,Monthly,5
+21–29,Weekly or more,2
+65+,Weekly or more,5
+65+,Less than monthly,2
+21–29,Less than monthly,3
+21–29,Weekly or more,4
+21–29,Monthly,3
+65+,Less than monthly,3
+30–44,Monthly,3
+21–29,Weekly or more,4
+21–29,Weekly or more,3
+30–44,Weekly or more,3
+30–44,Monthly,1
+30–44,Monthly,4
+65+,Less than monthly,3
+45–64,Monthly,5
+21–29,Weekly or more,4
+30–44,Monthly,2
+21–29,Monthly,1
+45–64,Weekly or more,5
+21–29,Monthly,1
+30–44,Monthly,5
+45–64,Weekly or more,3
+21–29,Monthly,3
+21–29,Monthly,2
+45–64,Weekly or more,3
+45–64,Monthly,4
+21–29,Weekly or more,5
+21–29,Monthly,1
+65+,Less than monthly,1
+30–44,Less than monthly,5
+45–64,Weekly or more,5
+45–64,Monthly,5
+30–44,Less than monthly,1
+45–64,Monthly,1
+45–64,Weekly or more,3
+30–44,Less than monthly,5
+45–64,Monthly,5
+45–64,Less than monthly,4
+65+,Less than monthly,5
+30–44,Weekly or more,4
+30–44,Weekly or more,5
+65+,Monthly,4
+21–29,Weekly or more,4
+30–44,Less than monthly,4
+30–44,Less than monthly,1
+21–29,Monthly,5
+65+,Less than monthly,3
+45–64,Monthly,5
+30–44,Monthly,3
+45–64,Monthly,1
+65+,Less than monthly,1
+45–64,Monthly,1
+65+,Less than monthly,2
+45–64,Less than monthly,2
+45–64,Weekly or more,5
+65+,Weekly or more,5
+45–64,Less than monthly,1
+65+,Monthly,3
+45–64,Monthly,3
+65+,Less than monthly,1
+45–64,Monthly,2
+65+,Monthly,5
+45–64,Monthly,1
+21–29,Monthly,5
+65+,Monthly,5
+30–44,Monthly,3
+30–44,Weekly or more,1
+65+,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Monthly,2
+65+,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Monthly,1
+65+,Less than monthly,1
+30–44,Less than monthly,1
+30–44,Less than monthly,1
+30–44,Weekly or more,2
+30–44,Weekly or more,2
+21–29,Weekly or more,5
+45–64,Less than monthly,2
+30–44,Less than monthly,1
+30–44,Monthly,2
+45–64,Less than monthly,4
+30–44,Weekly or more,4
+30–44,Weekly or more,5
+45–64,Monthly,4
+45–64,Monthly,4
+30–44,Monthly,1
+45–64,Monthly,3
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+65+,Monthly,4
+21–29,Weekly or more,1
+45–64,Less than monthly,5
+65+,Less than monthly,2
+21–29,Less than monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,3
+65+,Monthly,1
+45–64,Less than monthly,3
+45–64,Weekly or more,4
+30–44,Monthly,3
+45–64,Monthly,2
+21–29,Less than monthly,1
+45–64,Monthly,4
+30–44,Monthly,3
+45–64,Less than monthly,4
+65+,Less than monthly,5
+21–29,Weekly or more,5
+65+,Monthly,5
+45–64,Weekly or more,5
+30–44,Less than monthly,1
+30–44,Weekly or more,4
+65+,Monthly,2
+30–44,Less than monthly,4
+65+,Monthly,1
+45–64,Monthly,1
+45–64,Less than monthly,2
+45–64,Monthly,2
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+65+,Less than monthly,3
+65+,Less than monthly,5
+45–64,Less than monthly,1
+30–44,Weekly or more,4
+65+,Weekly or more,3
+45–64,Monthly,5
+30–44,Weekly or more,5
+30–44,Monthly,2
+45–64,Monthly,3
+30–44,Less than monthly,2
+45–64,Monthly,1
+65+,Less than monthly,5
+30–44,Monthly,1
+21–29,Weekly or more,1
+65+,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Weekly or more,4
+45–64,Weekly or more,5
+30–44,Less than monthly,1
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Weekly or more,4
+65+,Less than monthly,1
+45–64,Monthly,1
+30–44,Less than monthly,1
+21–29,Monthly,4
+30–44,Weekly or more,4
+45–64,Less than monthly,5
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Less than monthly,5
+45–64,Monthly,3
+21–29,Weekly or more,5
+21–29,Monthly,3
+30–44,Monthly,5
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+21–29,Weekly or more,3
+21–29,Weekly or more,4
+45–64,Less than monthly,1
+30–44,Less than monthly,2
+30–44,Monthly,2
+30–44,Weekly or more,2
+45–64,Monthly,3
+30–44,Weekly or more,5
+21–29,Weekly or more,3
+21–29,Monthly,5
+30–44,Weekly or more,2
+45–64,Less than monthly,2
+45–64,Less than monthly,2
+30–44,Weekly or more,5
+45–64,Less than monthly,4
+30–44,Monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+65+,Monthly,4
+30–44,Weekly or more,5
+30–44,Monthly,3
+21–29,Weekly or more,5
+45–64,Less than monthly,5
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Less than monthly,2
+30–44,Monthly,5
+45–64,Less than monthly,1
+65+,Monthly,5
+45–64,Monthly,5
+65+,Monthly,5
+65+,Less than monthly,1
+45–64,Monthly,4
+65+,Less than monthly,1
+65+,Less than monthly,3
+45–64,Monthly,5
+30–44,Monthly,4
+30–44,Less than monthly,5
+30–44,Monthly,4
+45–64,Monthly,3
+30–44,Monthly,1
+45–64,Less than monthly,1
+65+,Less than monthly,1
+21–29,Weekly or more,2
+65+,Less than monthly,1
+65+,Monthly,5
+45–64,Monthly,4
+65+,Less than monthly,4
+65+,Less than monthly,2
+21–29,Monthly,5
+45–64,Weekly or more,5
+21–29,Weekly or more,5
+65+,Less than monthly,2
+45–64,Less than monthly,4
+21–29,Less than monthly,1
+45–64,Weekly or more,5
+65+,Monthly,1
+30–44,Weekly or more,5
+30–44,Less than monthly,2
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Less than monthly,2
+21–29,Weekly or more,5
+21–29,Less than monthly,4
+45–64,Weekly or more,1
+65+,Less than monthly,4
+45–64,Monthly,5
+65+,Monthly,4
+45–64,Monthly,5
+65+,Less than monthly,1
+30–44,Less than monthly,3
+45–64,Less than monthly,4
+21–29,Weekly or more,2
+21–29,Less than monthly,2
+30–44,Less than monthly,1
+30–44,Less than monthly,2
+45–64,Monthly,3
+30–44,Monthly,2
+30–44,Monthly,3
+30–44,Less than monthly,1
+65+,Weekly or more,1
+30–44,Monthly,2
+30–44,Weekly or more,5
+30–44,Less than monthly,3
+45–64,Monthly,1
+30–44,Monthly,4
+21–29,Weekly or more,3
+21–29,Monthly,5
+45–64,Weekly or more,4
+65+,Less than monthly,1
+30–44,Monthly,1
+30–44,Weekly or more,5
+45–64,Monthly,5
+65+,Monthly,5
+45–64,Weekly or more,2
+21–29,Weekly or more,1
+45–64,Less than monthly,1
+30–44,Monthly,5
+65+,Less than monthly,4
+21–29,Less than monthly,1
+21–29,Weekly or more,3
+21–29,Weekly or more,1
+30–44,Monthly,4
+30–44,Less than monthly,1
+30–44,Monthly,2
+45–64,Weekly or more,5
+45–64,Monthly,1
+45–64,Monthly,4
+21–29,Monthly,4
+21–29,Weekly or more,5
+45–64,Monthly,2
+21–29,Less than monthly,3
+30–44,Monthly,2
+30–44,Weekly or more,5
+21–29,Monthly,2
+21–29,Weekly or more,2
+65+,Less than monthly,1
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Weekly or more,2
+65+,Monthly,4
+45–64,Weekly or more,5
+30–44,Less than monthly,4
+30–44,Weekly or more,5
+65+,Less than monthly,4
+45–64,Weekly or more,3
+45–64,Monthly,5
+21–29,Weekly or more,1
+30–44,Monthly,4
+21–29,Weekly or more,1
+65+,Less than monthly,1
+21–29,Monthly,5
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,1
+45–64,Less than monthly,3
+30–44,Weekly or more,5
+21–29,Less than monthly,1
+45–64,Weekly or more,4
+21–29,Weekly or more,5
+30–44,Less than monthly,3
+45–64,Less than monthly,3
+45–64,Less than monthly,1
+30–44,Monthly,4
+65+,Monthly,5
+21–29,Weekly or more,3
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+65+,Weekly or more,4
+21–29,Weekly or more,5
+45–64,Monthly,4
+21–29,Weekly or more,5
+45–64,Monthly,2
+45–64,Monthly,1
+30–44,Monthly,1
+45–64,Weekly or more,5
+30–44,Monthly,5
+45–64,Monthly,3
+45–64,Monthly,5
+21–29,Monthly,3
+65+,Monthly,4
+21–29,Less than monthly,1
+65+,Monthly,1
+30–44,Less than monthly,5
+21–29,Weekly or more,5
+45–64,Less than monthly,3
+21–29,Monthly,5
+21–29,Monthly,1
+45–64,Monthly,3
+30–44,Weekly or more,1
+21–29,Monthly,2
+65+,Less than monthly,4
+30–44,Less than monthly,5
+21–29,Weekly or more,5
+30–44,Less than monthly,3
+30–44,Monthly,3
+45–64,Less than monthly,1
+45–64,Monthly,4
+45–64,Weekly or more,3
+21–29,Weekly or more,5
+21–29,Weekly or more,3
+45–64,Monthly,3
+30–44,Monthly,3
+45–64,Monthly,3
+21–29,Less than monthly,1
+21–29,Less than monthly,1
+65+,Monthly,5
+21–29,Weekly or more,2
+30–44,Monthly,3
+30–44,Weekly or more,4
+45–64,Monthly,4
+65+,Weekly or more,1
+21–29,Less than monthly,1
+21–29,Less than monthly,1
+21–29,Weekly or more,3
+30–44,Monthly,3
+45–64,Less than monthly,2
+45–64,Less than monthly,1
+30–44,Monthly,2
+65+,Monthly,3
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+65+,Monthly,5
+21–29,Weekly or more,4
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Monthly,1
+21–29,Weekly or more,5
+21–29,Less than monthly,1
+65+,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Less than monthly,2
+45–64,Monthly,1
+30–44,Monthly,5
+30–44,Weekly or more,2
+45–64,Weekly or more,5
+45–64,Weekly or more,4
+65+,Less than monthly,1
+21–29,Less than monthly,4
+45–64,Less than monthly,5
+45–64,Less than monthly,2
+30–44,Less than monthly,5
+45–64,Monthly,1
+21–29,Less than monthly,1
+21–29,Monthly,3
+45–64,Monthly,4
+45–64,Weekly or more,5
+65+,Less than monthly,2
+65+,Less than monthly,1
+45–64,Weekly or more,2
+65+,Less than monthly,4
+45–64,Monthly,5
+45–64,Monthly,1
+45–64,Monthly,5
+45–64,Less than monthly,5
+30–44,Less than monthly,4
+45–64,Monthly,3
+45–64,Less than monthly,1
+30–44,Monthly,4
+21–29,Monthly,1
+21–29,Weekly or more,3
+45–64,Less than monthly,2
+30–44,Weekly or more,5
+45–64,Weekly or more,1
+65+,Less than monthly,1
+45–64,Monthly,4
+45–64,Monthly,1
+45–64,Less than monthly,2
+65+,Less than monthly,3
+45–64,Monthly,2
+45–64,Monthly,1
+65+,Less than monthly,4
+30–44,Monthly,2
+30–44,Monthly,5
+30–44,Less than monthly,2
+45–64,Less than monthly,3
+30–44,Less than monthly,1
+30–44,Weekly or more,1
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+45–64,Less than monthly,5
+21–29,Weekly or more,5
+65+,Less than monthly,1
+30–44,Monthly,2
+65+,Less than monthly,1
+45–64,Monthly,4
+30–44,Monthly,4
+45–64,Less than monthly,5
+30–44,Monthly,5
+45–64,Monthly,4
+30–44,Monthly,1
+45–64,Less than monthly,5
+45–64,Monthly,5
+65+,Monthly,4
+45–64,Less than monthly,2
+45–64,Less than monthly,2
+30–44,Monthly,2
+45–64,Monthly,1
+30–44,Less than monthly,2
+30–44,Weekly or more,4
+45–64,Monthly,4
+30–44,Monthly,2
+30–44,Monthly,2
+30–44,Less than monthly,4
+45–64,Monthly,4
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Monthly,4
+45–64,Monthly,1
+65+,Less than monthly,2
+65+,Less than monthly,1
+21–29,Weekly or more,3
+30–44,Weekly or more,5
+65+,Less than monthly,3
+30–44,Less than monthly,4
+30–44,Weekly or more,3
+21–29,Less than monthly,1
+30–44,Monthly,2
+30–44,Weekly or more,4
+45–64,Monthly,2
+45–64,Less than monthly,1
+21–29,Monthly,5
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+65+,Less than monthly,5
+21–29,Less than monthly,4
+21–29,Monthly,3
+21–29,Weekly or more,5
+45–64,Monthly,2
+21–29,Weekly or more,5
+65+,Less than monthly,2
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+65+,Monthly,5
+65+,Less than monthly,4
+45–64,Less than monthly,5
+21–29,Monthly,4
+21–29,Weekly or more,5
+45–64,Less than monthly,3
+65+,Less than monthly,1
+45–64,Less than monthly,5
+30–44,Less than monthly,1
+21–29,Monthly,3
+21–29,Weekly or more,5
+21–29,Less than monthly,2
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Monthly,2
+65+,Less than monthly,3
+30–44,Monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,2
+30–44,Weekly or more,5
+30–44,Monthly,5
+21–29,Less than monthly,1
+65+,Less than monthly,1
+30–44,Weekly or more,3
+30–44,Weekly or more,5
+30–44,Monthly,2
+30–44,Weekly or more,3
+30–44,Weekly or more,4
+45–64,Monthly,1
+30–44,Monthly,5
+65+,Less than monthly,1
+45–64,Monthly,5
+21–29,Weekly or more,4
+21–29,Weekly or more,5
+45–64,Monthly,4
+30–44,Monthly,4
+65+,Monthly,3
+65+,Less than monthly,1
+21–29,Weekly or more,5
+65+,Less than monthly,5
+30–44,Monthly,3
+45–64,Less than monthly,1
+21–29,Weekly or more,1
+21–29,Weekly or more,5
+45–64,Weekly or more,4
+65+,Less than monthly,1
+45–64,Less than monthly,3
+21–29,Monthly,2
+30–44,Monthly,1
+45–64,Monthly,5
+45–64,Monthly,2
+45–64,Monthly,3
+21–29,Weekly or more,5
+30–44,Monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,3
+30–44,Monthly,1
+65+,Monthly,5
+21–29,Monthly,4
+45–64,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+30–44,Weekly or more,2
+65+,Less than monthly,1
+45–64,Weekly or more,4
+65+,Less than monthly,2
+30–44,Weekly or more,5
+30–44,Monthly,1
+30–44,Monthly,2
+65+,Monthly,1
+30–44,Weekly or more,4
+21–29,Weekly or more,5
+30–44,Monthly,3
+45–64,Monthly,2
+65+,Weekly or more,4
+30–44,Monthly,1
+45–64,Monthly,2
+45–64,Monthly,2
+21–29,Weekly or more,3
+30–44,Weekly or more,5
+65+,Less than monthly,2
+30–44,Less than monthly,1
+30–44,Weekly or more,5
+21–29,Weekly or more,4
+21–29,Less than monthly,4
+45–64,Weekly or more,1
+45–64,Weekly or more,3
+45–64,Monthly,5
+65+,Monthly,2
+45–64,Monthly,3
+45–64,Monthly,5
+45–64,Weekly or more,5
+45–64,Less than monthly,3
+21–29,Weekly or more,4
+21–29,Weekly or more,5
+45–64,Weekly or more,4
+45–64,Monthly,3
+45–64,Monthly,1
+65+,Less than monthly,3
+65+,Less than monthly,3
+45–64,Less than monthly,4
+45–64,Less than monthly,1
+45–64,Monthly,5
+21–29,Weekly or more,5
+21–29,Monthly,1
+45–64,Monthly,4
+65+,Monthly,5
+30–44,Monthly,3
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,4
+30–44,Monthly,3
+21–29,Monthly,1
+45–64,Monthly,5
+30–44,Less than monthly,1
+45–64,Weekly or more,5
+21–29,Weekly or more,4
+45–64,Less than monthly,2
+65+,Less than monthly,2
+21–29,Weekly or more,4
+30–44,Less than monthly,1
+65+,Less than monthly,3
+65+,Monthly,2
+21–29,Weekly or more,2
+45–64,Less than monthly,2
+45–64,Less than monthly,4
+30–44,Monthly,5
+30–44,Less than monthly,2
+21–29,Weekly or more,4
+30–44,Weekly or more,4
+21–29,Weekly or more,3
+30–44,Less than monthly,4
+30–44,Monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,1
+65+,Weekly or more,3
+45–64,Less than monthly,5
+21–29,Less than monthly,3
+21–29,Monthly,5
+21–29,Weekly or more,3
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Weekly or more,3
+45–64,Weekly or more,5
+45–64,Less than monthly,3
+65+,Less than monthly,4
+45–64,Monthly,1
+45–64,Less than monthly,2
+45–64,Monthly,1
+65+,Monthly,3
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Less than monthly,5
+45–64,Less than monthly,1
+30–44,Monthly,5
+45–64,Monthly,2
+30–44,Weekly or more,1
+45–64,Monthly,1
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+45–64,Less than monthly,2
+45–64,Monthly,3
+21–29,Monthly,5
+21–29,Less than monthly,3
+65+,Monthly,1
+45–64,Weekly or more,5
+21–29,Weekly or more,4
+45–64,Less than monthly,2
+65+,Less than monthly,1
+30–44,Weekly or more,3
+21–29,Weekly or more,1
+65+,Monthly,3
+30–44,Less than monthly,2
+65+,Less than monthly,1
+21–29,Weekly or more,1
+45–64,Monthly,5
+65+,Monthly,5
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+30–44,Less than monthly,1
+30–44,Weekly or more,4
+30–44,Monthly,2
+30–44,Weekly or more,4
+21–29,Less than monthly,1
+30–44,Less than monthly,5
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+30–44,Weekly or more,1
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Less than monthly,5
+45–64,Less than monthly,1
+45–64,Less than monthly,4
+21–29,Less than monthly,1
+30–44,Monthly,3
+21–29,Weekly or more,1
+45–64,Monthly,1
+45–64,Monthly,3
+65+,Less than monthly,1
+65+,Less than monthly,2
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+65+,Monthly,5
+30–44,Weekly or more,3
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+65+,Less than monthly,5
+45–64,Monthly,1
+45–64,Monthly,4
+30–44,Monthly,4
+21–29,Less than monthly,2
+21–29,Less than monthly,5
+21–29,Weekly or more,3
+45–64,Less than monthly,2
+30–44,Weekly or more,5
+30–44,Weekly or more,1
+65+,Less than monthly,1
+65+,Less than monthly,1
+21–29,Weekly or more,2
+30–44,Weekly or more,5
+30–44,Monthly,2
+65+,Less than monthly,1
+30–44,Monthly,3
+45–64,Monthly,5
+45–64,Less than monthly,3
+45–64,Weekly or more,1
+45–64,Less than monthly,3
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+65+,Less than monthly,1
+45–64,Monthly,5
+65+,Less than monthly,2
+45–64,Less than monthly,2
+21–29,Weekly or more,5
+30–44,Weekly or more,4
+45–64,Weekly or more,1
+45–64,Less than monthly,3
+45–64,Less than monthly,2
+45–64,Less than monthly,3
+30–44,Weekly or more,4
+65+,Less than monthly,4
+30–44,Less than monthly,5
+30–44,Less than monthly,1
+65+,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+21–29,Less than monthly,1
+21–29,Weekly or more,5
+65+,Less than monthly,1
+45–64,Less than monthly,5
+21–29,Less than monthly,4
+30–44,Weekly or more,5
+45–64,Monthly,2
+21–29,Weekly or more,5
+21–29,Less than monthly,5
+65+,Less than monthly,1
+30–44,Less than monthly,2
+45–64,Monthly,5
+45–64,Less than monthly,4
+45–64,Less than monthly,1
+30–44,Weekly or more,3
+30–44,Monthly,2
+65+,Monthly,5
+21–29,Weekly or more,5
+21–29,Weekly or more,3
+21–29,Monthly,3
+65+,Less than monthly,5
+30–44,Weekly or more,5
+45–64,Monthly,5
+65+,Less than monthly,1
+65+,Less than monthly,4
+30–44,Less than monthly,1
+45–64,Monthly,3
+45–64,Less than monthly,4
+30–44,Monthly,3
+45–64,Less than monthly,1
+45–64,Monthly,2
+45–64,Less than monthly,1
+30–44,Monthly,5
+45–64,Less than monthly,1
+65+,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Weekly or more,3
+45–64,Weekly or more,5
+30–44,Less than monthly,4
+30–44,Monthly,2
+45–64,Less than monthly,2
+45–64,Monthly,5
+65+,Less than monthly,3
+45–64,Less than monthly,2
+30–44,Weekly or more,5
+65+,Less than monthly,1
+21–29,Monthly,1
+30–44,Monthly,1
+21–29,Monthly,1
+30–44,Weekly or more,5
+45–64,Monthly,4
+30–44,Less than monthly,3
+21–29,Monthly,3
+45–64,Monthly,4
+65+,Less than monthly,5
+45–64,Monthly,5
+21–29,Weekly or more,1
+45–64,Monthly,2
+30–44,Weekly or more,3
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+30–44,Weekly or more,5
+45–64,Weekly or more,3
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Weekly or more,5
+21–29,Weekly or more,2
+45–64,Less than monthly,4
+65+,Less than monthly,3
+45–64,Monthly,3
+21–29,Weekly or more,5
+45–64,Monthly,5
+30–44,Monthly,4
+21–29,Weekly or more,5
+65+,Less than monthly,1
+45–64,Less than monthly,2
+45–64,Less than monthly,2
+45–64,Less than monthly,1
+30–44,Monthly,1
+30–44,Weekly or more,4
+45–64,Monthly,4
+65+,Monthly,5
+45–64,Monthly,4
+30–44,Monthly,1
+65+,Less than monthly,2
+30–44,Weekly or more,3
+21–29,Weekly or more,5
+30–44,Less than monthly,2
+45–64,Less than monthly,5
+30–44,Monthly,2
+30–44,Monthly,1
+45–64,Weekly or more,1
+65+,Less than monthly,2
+30–44,Monthly,1
+30–44,Less than monthly,2
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+21–29,Less than monthly,1
+30–44,Monthly,1
+45–64,Weekly or more,5
+21–29,Monthly,1
+65+,Less than monthly,1
+45–64,Less than monthly,2
+30–44,Less than monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,2
+30–44,Monthly,5
+21–29,Monthly,3
+30–44,Monthly,5
+30–44,Weekly or more,4
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+65+,Less than monthly,1
+30–44,Weekly or more,4
+65+,Monthly,5
+45–64,Less than monthly,1
+21–29,Less than monthly,3
+45–64,Less than monthly,2
+65+,Monthly,1
+30–44,Less than monthly,1
+30–44,Weekly or more,2
+45–64,Less than monthly,5
+21–29,Weekly or more,4
+21–29,Monthly,5
+65+,Less than monthly,3
+45–64,Monthly,3
+30–44,Weekly or more,5
+21–29,Monthly,5
+21–29,Weekly or more,4
+45–64,Less than monthly,5
+30–44,Monthly,1
+30–44,Monthly,1
+21–29,Weekly or more,5
+65+,Monthly,4
+45–64,Monthly,4
+21–29,Monthly,5
+21–29,Weekly or more,5
+65+,Weekly or more,5
+21–29,Weekly or more,2
+65+,Less than monthly,2
+21–29,Weekly or more,2
+30–44,Less than monthly,2
+21–29,Less than monthly,2
+45–64,Less than monthly,4
+65+,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Weekly or more,5
+21–29,Less than monthly,2
+21–29,Weekly or more,2
+21–29,Monthly,2
+65+,Monthly,5
+21–29,Weekly or more,4
+30–44,Monthly,5
+45–64,Monthly,4
+21–29,Weekly or more,5
+45–64,Monthly,1
+21–29,Monthly,5
+45–64,Less than monthly,5
+65+,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Monthly,2
+45–64,Less than monthly,1
+21–29,Monthly,5
+30–44,Monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,2
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,5
+21–29,Weekly or more,4
+30–44,Monthly,1
+45–64,Less than monthly,5
+45–64,Less than monthly,1
+21–29,Weekly or more,2
+30–44,Less than monthly,1
+21–29,Weekly or more,1
+45–64,Monthly,4
+45–64,Weekly or more,4
+21–29,Weekly or more,4
+30–44,Less than monthly,3
+21–29,Monthly,1
+45–64,Monthly,5
+21–29,Weekly or more,5
+45–64,Monthly,1
+30–44,Monthly,2
+45–64,Monthly,1
+30–44,Monthly,5
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+65+,Less than monthly,4
+45–64,Less than monthly,4
+21–29,Monthly,1
+45–64,Monthly,5
+45–64,Less than monthly,1
+45–64,Monthly,3
+21–29,Less than monthly,4
+21–29,Weekly or more,5
+30–44,Monthly,2
+65+,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Less than monthly,1
+65+,Less than monthly,1
+21–29,Monthly,4
+45–64,Weekly or more,5
+45–64,Less than monthly,3
+30–44,Monthly,5
+30–44,Monthly,1
+65+,Less than monthly,1
+21–29,Monthly,4
+45–64,Less than monthly,4
+30–44,Weekly or more,1
+30–44,Less than monthly,1
+65+,Monthly,1
+45–64,Monthly,5
+65+,Less than monthly,5
+21–29,Less than monthly,3
+21–29,Weekly or more,4
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+45–64,Less than monthly,3
+45–64,Monthly,3
+45–64,Less than monthly,4
+65+,Less than monthly,1
+21–29,Less than monthly,1
+45–64,Monthly,5
+30–44,Weekly or more,5
+45–64,Less than monthly,5
+30–44,Weekly or more,1
+45–64,Less than monthly,1
+65+,Less than monthly,2
+45–64,Less than monthly,3
+30–44,Monthly,5
+21–29,Monthly,5
+45–64,Weekly or more,3
+45–64,Less than monthly,5
+30–44,Weekly or more,1
+45–64,Less than monthly,4
+30–44,Weekly or more,2
+65+,Monthly,5
+30–44,Less than monthly,5
+21–29,Monthly,5
+30–44,Monthly,4
+45–64,Less than monthly,3
+65+,Less than monthly,2
+45–64,Monthly,5
+30–44,Less than monthly,1
+65+,Less than monthly,5
+30–44,Less than monthly,1
+45–64,Monthly,2
+30–44,Weekly or more,2
+30–44,Weekly or more,5
+21–29,Less than monthly,1
+45–64,Monthly,1
+21–29,Weekly or more,4
+21–29,Monthly,3
+21–29,Weekly or more,1
+45–64,Monthly,3
+30–44,Monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Weekly or more,2
+65+,Less than monthly,1
+65+,Less than monthly,3
+21–29,Monthly,1
+30–44,Monthly,2
+30–44,Monthly,3
+65+,Less than monthly,5
+21–29,Weekly or more,4
+45–64,Monthly,5
+65+,Monthly,1
+65+,Less than monthly,3
+45–64,Weekly or more,1
+21–29,Weekly or more,2
+30–44,Weekly or more,5
+30–44,Weekly or more,4
+45–64,Less than monthly,5
+30–44,Less than monthly,1
+45–64,Less than monthly,4
+30–44,Monthly,3
+30–44,Less than monthly,4
+45–64,Weekly or more,5
+30–44,Monthly,2
+65+,Monthly,5
+21–29,Monthly,3
+21–29,Weekly or more,1
+45–64,Weekly or more,1
+65+,Monthly,5
+45–64,Less than monthly,3
+45–64,Less than monthly,2
+30–44,Monthly,1
+30–44,Weekly or more,1
+30–44,Monthly,5
+21–29,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Weekly or more,3
+45–64,Monthly,4
+65+,Monthly,4
+30–44,Weekly or more,5
+30–44,Monthly,3
+21–29,Monthly,2
+21–29,Weekly or more,3
+21–29,Weekly or more,3
+21–29,Weekly or more,2
+65+,Monthly,4
+65+,Less than monthly,4
+30–44,Weekly or more,4
+45–64,Less than monthly,5
+21–29,Weekly or more,5
+65+,Monthly,5
+65+,Less than monthly,4
+65+,Less than monthly,1
+45–64,Weekly or more,3
+21–29,Monthly,2
+30–44,Monthly,5
+65+,Less than monthly,3
+30–44,Monthly,5
+30–44,Monthly,5
+21–29,Monthly,5
+45–64,Monthly,5
+45–64,Less than monthly,2
+30–44,Monthly,3
+45–64,Weekly or more,5
+65+,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,3
+30–44,Monthly,5
+45–64,Monthly,5
+45–64,Less than monthly,3
+30–44,Monthly,4
+45–64,Monthly,2
+21–29,Monthly,1
+65+,Monthly,3
+30–44,Monthly,3
+30–44,Weekly or more,2
+21–29,Monthly,2
+30–44,Monthly,5
+45–64,Monthly,1
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,1
+30–44,Weekly or more,1
+21–29,Less than monthly,2
+21–29,Less than monthly,1
+45–64,Monthly,1
+65+,Less than monthly,3
+21–29,Weekly or more,4
+45–64,Monthly,2
+21–29,Weekly or more,5
+45–64,Monthly,4
+30–44,Monthly,1
+21–29,Monthly,2
+45–64,Less than monthly,1
+21–29,Less than monthly,1
+45–64,Less than monthly,4
+65+,Less than monthly,4
+30–44,Monthly,3
+30–44,Monthly,2
+65+,Less than monthly,1
+30–44,Monthly,5
+45–64,Monthly,5
+30–44,Monthly,5
+30–44,Monthly,1
+65+,Monthly,5
+45–64,Monthly,3
+21–29,Monthly,1
+45–64,Monthly,4
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+65+,Monthly,3
+45–64,Monthly,2
+21–29,Monthly,2
+30–44,Weekly or more,2
+45–64,Less than monthly,1
+65+,Less than monthly,2
+30–44,Monthly,4
+30–44,Monthly,4
+30–44,Monthly,4
+65+,Monthly,2
+45–64,Less than monthly,4
+45–64,Less than monthly,1
+45–64,Less than monthly,2
+21–29,Monthly,3
+45–64,Monthly,1
+21–29,Monthly,4
+21–29,Monthly,3
+65+,Monthly,5
+45–64,Less than monthly,4
+45–64,Monthly,3
+65+,Less than monthly,1
+21–29,Monthly,3
+45–64,Monthly,1
+21–29,Weekly or more,3
+65+,Monthly,4
+65+,Monthly,5
+30–44,Monthly,5
+45–64,Monthly,1
+30–44,Less than monthly,1
+21–29,Less than monthly,1
+30–44,Weekly or more,5
+30–44,Monthly,4
+30–44,Less than monthly,4
+65+,Less than monthly,1
+30–44,Monthly,5
+21–29,Weekly or more,3
+30–44,Monthly,3
+21–29,Weekly or more,3
+30–44,Monthly,2
+45–64,Less than monthly,2
+45–64,Less than monthly,2
+30–44,Monthly,3
+45–64,Weekly or more,1
+65+,Less than monthly,4
+21–29,Monthly,5
+65+,Monthly,5
+65+,Less than monthly,3
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,2
+45–64,Monthly,2
+45–64,Monthly,3
+45–64,Weekly or more,4
+45–64,Less than monthly,3
+65+,Monthly,3
+30–44,Monthly,4
+45–64,Weekly or more,4
+30–44,Monthly,5
+65+,Monthly,5
+30–44,Monthly,1
+30–44,Monthly,5
+30–44,Less than monthly,2
+30–44,Less than monthly,1
+21–29,Less than monthly,1
+65+,Less than monthly,3
+30–44,Less than monthly,1
+45–64,Less than monthly,2
+65+,Less than monthly,2
+30–44,Monthly,2
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+30–44,Monthly,1
+65+,Monthly,4
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+65+,Less than monthly,3
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+45–64,Monthly,5
+21–29,Weekly or more,5
+30–44,Weekly or more,4
+21–29,Weekly or more,3
+45–64,Monthly,1
+65+,Monthly,1
+21–29,Less than monthly,5
+45–64,Monthly,1
+45–64,Monthly,5
+30–44,Monthly,5
+45–64,Less than monthly,4
+45–64,Monthly,1
+21–29,Monthly,5
+21–29,Weekly or more,1
+21–29,Weekly or more,5
+45–64,Less than monthly,4
+65+,Monthly,3
+65+,Less than monthly,4
+30–44,Monthly,3
+21–29,Less than monthly,1
+45–64,Monthly,3
+45–64,Monthly,5
+45–64,Monthly,2
+30–44,Less than monthly,1
+65+,Less than monthly,3
+30–44,Less than monthly,2
+65+,Less than monthly,2
+21–29,Weekly or more,4
+30–44,Less than monthly,1
+65+,Less than monthly,1
+21–29,Monthly,5
+45–64,Weekly or more,5
+30–44,Less than monthly,5
+21–29,Weekly or more,5
+65+,Monthly,4
+45–64,Less than monthly,5
+21–29,Monthly,2
+21–29,Weekly or more,4
+30–44,Weekly or more,5
+45–64,Less than monthly,2
+45–64,Monthly,2
+21–29,Weekly or more,4
+65+,Less than monthly,1
+21–29,Weekly or more,4
+30–44,Monthly,5
+30–44,Monthly,5
+30–44,Monthly,5
+30–44,Weekly or more,5
+65+,Less than monthly,2
+30–44,Less than monthly,4
+45–64,Less than monthly,1
+21–29,Less than monthly,1
+45–64,Weekly or more,4
+45–64,Monthly,1
+30–44,Monthly,1
+65+,Monthly,4
+30–44,Monthly,5
+21–29,Weekly or more,2
+65+,Less than monthly,1
+45–64,Monthly,2
+65+,Weekly or more,2
+21–29,Monthly,1
+30–44,Monthly,1
+45–64,Monthly,5
+65+,Less than monthly,5
+30–44,Monthly,4
+21–29,Less than monthly,2
+45–64,Less than monthly,3
+30–44,Monthly,4
+45–64,Monthly,3
+21–29,Weekly or more,4
+45–64,Monthly,4
+65+,Less than monthly,1
+45–64,Weekly or more,2
+21–29,Monthly,3
+45–64,Less than monthly,5
+30–44,Less than monthly,1
+21–29,Weekly or more,3
+45–64,Monthly,4
+21–29,Less than monthly,4
+65+,Less than monthly,1
+30–44,Less than monthly,3
+45–64,Monthly,3
+21–29,Weekly or more,1
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,5
+30–44,Less than monthly,3
+21–29,Weekly or more,3
+45–64,Less than monthly,1
+45–64,Less than monthly,2
+30–44,Less than monthly,3
+45–64,Monthly,5
+65+,Less than monthly,3
+21–29,Weekly or more,4
+45–64,Less than monthly,1
+45–64,Weekly or more,2
+30–44,Monthly,3
+21–29,Weekly or more,4
+30–44,Monthly,1
+45–64,Weekly or more,5
+65+,Less than monthly,4
+65+,Less than monthly,1
+45–64,Less than monthly,5
+21–29,Weekly or more,4
+30–44,Monthly,4
+30–44,Weekly or more,5
+45–64,Monthly,1
+21–29,Monthly,3
+21–29,Weekly or more,4
+45–64,Monthly,4
+65+,Monthly,5
+30–44,Monthly,1
+30–44,Weekly or more,5
+30–44,Less than monthly,2
+45–64,Less than monthly,4
+21–29,Weekly or more,5
+21–29,Less than monthly,2
+45–64,Monthly,5
+21–29,Weekly or more,4
+65+,Less than monthly,1
+65+,Less than monthly,1
+45–64,Less than monthly,3
+30–44,Weekly or more,4
+65+,Monthly,5
+30–44,Weekly or more,1
+30–44,Weekly or more,5
+21–29,Monthly,4
+21–29,Monthly,5
+65+,Monthly,5
+65+,Less than monthly,2
+30–44,Monthly,5
+45–64,Less than monthly,1
+21–29,Less than monthly,1
+45–64,Monthly,2
+21–29,Weekly or more,5
+65+,Monthly,2
+21–29,Weekly or more,3
+45–64,Monthly,3
+30–44,Weekly or more,5
+45–64,Monthly,3
+30–44,Monthly,1
+45–64,Monthly,4
+65+,Less than monthly,1
+65+,Less than monthly,1
+45–64,Monthly,4
+30–44,Weekly or more,5
+65+,Monthly,5
+21–29,Weekly or more,2
+21–29,Monthly,4
+65+,Less than monthly,1
+65+,Less than monthly,5
+30–44,Weekly or more,5
+65+,Monthly,3
+65+,Less than monthly,1
+65+,Less than monthly,5
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Monthly,3
+30–44,Monthly,5
+30–44,Weekly or more,5
+30–44,Weekly or more,4
+45–64,Weekly or more,5
+21–29,Less than monthly,2
+65+,Monthly,5
+30–44,Less than monthly,1
+45–64,Monthly,1
+21–29,Weekly or more,5
+45–64,Weekly or more,5
+65+,Less than monthly,2
+45–64,Weekly or more,3
+21–29,Weekly or more,5
+65+,Monthly,2
+30–44,Monthly,3
+30–44,Weekly or more,4
+45–64,Less than monthly,1
+21–29,Less than monthly,2
+30–44,Less than monthly,1
+21–29,Monthly,3
+30–44,Less than monthly,2
+30–44,Weekly or more,3
+21–29,Weekly or more,1
+65+,Monthly,5
+21–29,Weekly or more,5
+30–44,Less than monthly,4
+65+,Monthly,5
+45–64,Less than monthly,4
+21–29,Weekly or more,1
+65+,Monthly,4
+30–44,Monthly,1
+45–64,Less than monthly,4
+30–44,Monthly,2
+65+,Less than monthly,2
+30–44,Weekly or more,5
+30–44,Less than monthly,1
+45–64,Less than monthly,2
+45–64,Weekly or more,5
+21–29,Monthly,1
+65+,Less than monthly,5
+30–44,Monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+30–44,Weekly or more,5
+21–29,Less than monthly,1
+21–29,Monthly,5
+30–44,Monthly,1
+45–64,Monthly,2
+45–64,Monthly,3
+45–64,Less than monthly,1
+65+,Less than monthly,3
+45–64,Weekly or more,5
+45–64,Monthly,4
+30–44,Less than monthly,2
+30–44,Less than monthly,1
+21–29,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Weekly or more,4
+65+,Less than monthly,3
+30–44,Less than monthly,1
+30–44,Less than monthly,4
+30–44,Monthly,1
+21–29,Weekly or more,3
+30–44,Monthly,1
+30–44,Monthly,3
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+65+,Less than monthly,1
+65+,Less than monthly,2
+21–29,Weekly or more,5
+21–29,Weekly or more,2
+30–44,Monthly,2
+45–64,Monthly,3
+30–44,Weekly or more,5
+30–44,Monthly,1
+45–64,Monthly,4
+45–64,Monthly,2
+21–29,Monthly,1
+30–44,Monthly,4
+21–29,Weekly or more,5
+21–29,Monthly,2
+45–64,Monthly,5
+21–29,Less than monthly,5
+30–44,Weekly or more,5
+65+,Less than monthly,1
+30–44,Less than monthly,2
+65+,Monthly,5
+30–44,Weekly or more,4
+30–44,Less than monthly,1
+65+,Less than monthly,3
+30–44,Monthly,2
+45–64,Less than monthly,3
+45–64,Monthly,3
+45–64,Monthly,5
+65+,Less than monthly,4
+21–29,Less than monthly,1
+65+,Monthly,5
+65+,Monthly,5
+45–64,Weekly or more,2
+65+,Monthly,3
+45–64,Monthly,1
+21–29,Weekly or more,1
+30–44,Monthly,3
+45–64,Less than monthly,2
+45–64,Less than monthly,4
+21–29,Monthly,4
+30–44,Weekly or more,3
+30–44,Weekly or more,5
+21–29,Less than monthly,5
+65+,Less than monthly,3
+30–44,Monthly,1
+30–44,Less than monthly,1
+30–44,Monthly,1
+30–44,Weekly or more,5
+30–44,Weekly or more,3
+30–44,Weekly or more,5
+30–44,Monthly,5
+45–64,Less than monthly,1
+30–44,Monthly,2
+30–44,Less than monthly,1
+45–64,Monthly,3
+65+,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,3
+30–44,Weekly or more,3
+30–44,Weekly or more,5
+65+,Less than monthly,3
+21–29,Monthly,4
+45–64,Less than monthly,2
+30–44,Monthly,2
+65+,Less than monthly,4
+30–44,Less than monthly,5
+65+,Less than monthly,1
+45–64,Monthly,2
+21–29,Weekly or more,4
+30–44,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Less than monthly,5
+45–64,Less than monthly,2
+30–44,Less than monthly,2
+45–64,Weekly or more,4
+21–29,Less than monthly,1
+65+,Monthly,1
+21–29,Weekly or more,2
+21–29,Weekly or more,3
+30–44,Monthly,5
+65+,Less than monthly,2
+30–44,Monthly,3
+30–44,Monthly,2
+30–44,Less than monthly,3
+45–64,Monthly,4
+45–64,Less than monthly,1
+45–64,Monthly,3
+45–64,Weekly or more,5
+45–64,Less than monthly,2
+45–64,Less than monthly,2
+21–29,Monthly,1
+30–44,Weekly or more,3
+30–44,Monthly,1
+21–29,Weekly or more,1
+65+,Less than monthly,5
+65+,Less than monthly,4
+21–29,Weekly or more,1
+21–29,Weekly or more,5
+30–44,Monthly,4
+45–64,Less than monthly,1
+65+,Less than monthly,4
+45–64,Monthly,5
+65+,Less than monthly,3
+21–29,Monthly,3
+65+,Less than monthly,3
+30–44,Less than monthly,5
+30–44,Monthly,4
+21–29,Weekly or more,5
+65+,Weekly or more,5
+65+,Less than monthly,3
+30–44,Monthly,2
+30–44,Weekly or more,5
+30–44,Monthly,3
+21–29,Monthly,1
+30–44,Monthly,5
+30–44,Weekly or more,3
+30–44,Weekly or more,5
+65+,Less than monthly,5
+30–44,Monthly,2
+30–44,Less than monthly,3
+30–44,Monthly,3
+21–29,Less than monthly,1
+30–44,Less than monthly,1
+30–44,Weekly or more,3
+30–44,Monthly,4
+65+,Less than monthly,1
+45–64,Monthly,3
+65+,Less than monthly,1
+45–64,Weekly or more,4
+45–64,Monthly,5
+21–29,Weekly or more,1
+21–29,Weekly or more,1
+65+,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Weekly or more,1
+45–64,Less than monthly,1
+30–44,Less than monthly,5
+30–44,Monthly,4
+45–64,Monthly,3
+45–64,Monthly,5
+30–44,Less than monthly,2
+21–29,Weekly or more,5
+30–44,Monthly,2
+45–64,Less than monthly,3
+45–64,Less than monthly,1
+21–29,Weekly or more,4
+45–64,Less than monthly,3
+65+,Less than monthly,4
+65+,Monthly,4
+45–64,Monthly,3
+21–29,Weekly or more,5
+45–64,Monthly,5
+30–44,Monthly,4
+30–44,Weekly or more,4
+21–29,Weekly or more,5
+30–44,Monthly,4
+30–44,Monthly,3
+30–44,Less than monthly,1
+30–44,Monthly,1
+21–29,Monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Monthly,5
+45–64,Weekly or more,5
+45–64,Less than monthly,5
+21–29,Weekly or more,2
+45–64,Less than monthly,3
+45–64,Monthly,1
+65+,Weekly or more,5
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,3
+45–64,Less than monthly,1
+30–44,Monthly,3
+45–64,Less than monthly,3
+65+,Less than monthly,1
+30–44,Weekly or more,1
+30–44,Monthly,4
+45–64,Monthly,3
+45–64,Less than monthly,2
+30–44,Weekly or more,2
+65+,Less than monthly,4
+65+,Weekly or more,3
+65+,Less than monthly,5
+30–44,Monthly,5
+21–29,Monthly,3
+45–64,Monthly,1
+21–29,Less than monthly,2
+45–64,Monthly,1
+21–29,Monthly,2
+30–44,Monthly,3
+30–44,Monthly,2
+45–64,Monthly,5
+21–29,Weekly or more,3
+45–64,Monthly,5
+30–44,Monthly,5
+30–44,Less than monthly,1
+21–29,Monthly,3
+30–44,Weekly or more,3
+45–64,Less than monthly,1
+21–29,Weekly or more,3
+21–29,Weekly or more,2
+45–64,Less than monthly,3
+30–44,Weekly or more,4
+30–44,Monthly,4
+21–29,Weekly or more,4
+21–29,Weekly or more,1
+45–64,Less than monthly,3
+45–64,Monthly,4
+21–29,Monthly,3
+65+,Less than monthly,4
+21–29,Monthly,1
+45–64,Less than monthly,3
+45–64,Monthly,4
+21–29,Less than monthly,3
+21–29,Weekly or more,5
+65+,Monthly,2
+30–44,Less than monthly,2
+45–64,Monthly,1
+45–64,Monthly,3
+21–29,Monthly,2
+65+,Monthly,2
+21–29,Monthly,2
+30–44,Less than monthly,5
+65+,Monthly,3
+30–44,Less than monthly,2
+30–44,Weekly or more,4
+45–64,Weekly or more,2
+30–44,Monthly,1
+30–44,Weekly or more,4
+65+,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,2
+30–44,Weekly or more,3
+45–64,Monthly,3
+21–29,Monthly,3
+21–29,Monthly,3
+21–29,Weekly or more,1
+21–29,Weekly or more,5
+45–64,Weekly or more,5
+65+,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Weekly or more,4
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+21–29,Monthly,3
+30–44,Monthly,5
+45–64,Less than monthly,2
+30–44,Weekly or more,5
+45–64,Monthly,3
+45–64,Less than monthly,1
+30–44,Monthly,4
+45–64,Less than monthly,1
+65+,Monthly,2
+30–44,Monthly,1
+65+,Less than monthly,2
+45–64,Less than monthly,3
+45–64,Less than monthly,3
+21–29,Weekly or more,4
+30–44,Monthly,3
+45–64,Less than monthly,1
+65+,Less than monthly,2
+45–64,Monthly,4
+30–44,Less than monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,2
+30–44,Weekly or more,5
+30–44,Monthly,5
+45–64,Less than monthly,4
+45–64,Monthly,1
+65+,Less than monthly,1
+45–64,Monthly,3
+21–29,Weekly or more,3
+65+,Monthly,2
+21–29,Monthly,3
+21–29,Monthly,1
+45–64,Weekly or more,5
+30–44,Weekly or more,3
+30–44,Monthly,1
+65+,Less than monthly,1
+45–64,Less than monthly,1
+65+,Less than monthly,1
+65+,Less than monthly,4
+45–64,Less than monthly,1
+30–44,Monthly,4
+21–29,Monthly,1
+21–29,Weekly or more,3
+45–64,Monthly,2
+30–44,Monthly,2
+30–44,Weekly or more,3
+21–29,Monthly,3
+30–44,Weekly or more,4
+65+,Less than monthly,2
+45–64,Weekly or more,5
+65+,Less than monthly,2
+21–29,Weekly or more,1
+30–44,Weekly or more,4
+30–44,Monthly,2
+45–64,Weekly or more,2
+45–64,Monthly,1
+65+,Less than monthly,1
+65+,Less than monthly,1
+45–64,Monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,4
+45–64,Monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,2
+21–29,Weekly or more,5
+21–29,Weekly or more,3
+21–29,Weekly or more,5
+21–29,Less than monthly,2
+65+,Less than monthly,1
+30–44,Monthly,5
+45–64,Less than monthly,1
+45–64,Weekly or more,5
+65+,Less than monthly,2
+45–64,Weekly or more,3
+30–44,Monthly,2
+30–44,Less than monthly,1
+65+,Monthly,5
+45–64,Less than monthly,5
+45–64,Less than monthly,3
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,4
+65+,Less than monthly,1
+45–64,Weekly or more,4
+65+,Less than monthly,4
+30–44,Monthly,2
+45–64,Less than monthly,3
+45–64,Monthly,5
+21–29,Weekly or more,3
+65+,Monthly,3
+30–44,Monthly,5
+65+,Weekly or more,1
+30–44,Weekly or more,1
+45–64,Weekly or more,3
+21–29,Weekly or more,5
+45–64,Less than monthly,5
+30–44,Less than monthly,3
+30–44,Weekly or more,5
+30–44,Weekly or more,4
+30–44,Less than monthly,4
+30–44,Less than monthly,5
+30–44,Less than monthly,1
+21–29,Weekly or more,4
+21–29,Monthly,1
+45–64,Monthly,5
+65+,Monthly,1
+45–64,Less than monthly,1
+21–29,Weekly or more,4
+45–64,Less than monthly,5
+21–29,Weekly or more,5
+21–29,Weekly or more,2
+65+,Monthly,3
+21–29,Weekly or more,5
+30–44,Monthly,3
+21–29,Less than monthly,1
+65+,Less than monthly,5
+45–64,Less than monthly,5
+45–64,Weekly or more,3
+45–64,Less than monthly,1
+45–64,Weekly or more,2
+21–29,Monthly,5
+21–29,Monthly,2
+45–64,Less than monthly,2
+65+,Monthly,4
+30–44,Monthly,3
+65+,Less than monthly,1
+21–29,Weekly or more,1
+21–29,Less than monthly,1
+21–29,Monthly,4
+21–29,Monthly,3
+30–44,Monthly,4
+45–64,Less than monthly,3
+30–44,Monthly,2
+30–44,Monthly,2
+30–44,Monthly,1
+45–64,Monthly,1
+30–44,Weekly or more,2
+30–44,Weekly or more,4
+30–44,Weekly or more,5
+45–64,Monthly,4
+45–64,Monthly,1
+21–29,Weekly or more,3
+30–44,Less than monthly,1
+45–64,Monthly,1
+30–44,Weekly or more,5
+30–44,Monthly,3
+21–29,Monthly,2
+45–64,Weekly or more,5
+21–29,Weekly or more,2
+30–44,Monthly,1
+21–29,Weekly or more,4
+21–29,Monthly,2
+65+,Less than monthly,2
+30–44,Monthly,5
+21–29,Less than monthly,5
+30–44,Weekly or more,3
+45–64,Less than monthly,3
+30–44,Monthly,3
+21–29,Weekly or more,5
+30–44,Monthly,1
+30–44,Weekly or more,3
+45–64,Monthly,1
+65+,Monthly,1
+65+,Less than monthly,2
+45–64,Weekly or more,1
+30–44,Monthly,4
+30–44,Weekly or more,2
+21–29,Weekly or more,5
+65+,Less than monthly,1
+30–44,Monthly,2
+65+,Less than monthly,2
+65+,Weekly or more,5
+65+,Less than monthly,2
+45–64,Weekly or more,3
+30–44,Monthly,1
+45–64,Monthly,5
+45–64,Less than monthly,1
+45–64,Monthly,4
+65+,Less than monthly,1
+30–44,Less than monthly,1
+21–29,Weekly or more,4
+21–29,Monthly,3
+30–44,Monthly,2
+21–29,Less than monthly,4
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Less than monthly,4
+30–44,Monthly,5
+45–64,Less than monthly,1
+65+,Monthly,5
+21–29,Less than monthly,2
+45–64,Less than monthly,4
+30–44,Weekly or more,5
+45–64,Weekly or more,3
+21–29,Less than monthly,4
+21–29,Weekly or more,5
+21–29,Monthly,5
+65+,Less than monthly,2
+45–64,Less than monthly,2
+30–44,Weekly or more,2
+30–44,Less than monthly,2
+21–29,Weekly or more,4
+21–29,Weekly or more,3
+21–29,Monthly,4
+45–64,Less than monthly,1
+45–64,Weekly or more,2
+45–64,Less than monthly,1
+30–44,Monthly,2
+45–64,Monthly,4
+30–44,Weekly or more,5
+65+,Less than monthly,4
+65+,Less than monthly,4
+30–44,Less than monthly,1
+21–29,Monthly,3
+30–44,Monthly,1
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Weekly or more,1
+45–64,Monthly,1
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+45–64,Monthly,3
+45–64,Less than monthly,2
+30–44,Monthly,5
+30–44,Less than monthly,5
+45–64,Monthly,1
+21–29,Weekly or more,5
+21–29,Monthly,1
+45–64,Monthly,4
+45–64,Monthly,1
+45–64,Less than monthly,1
+30–44,Less than monthly,2
+30–44,Weekly or more,1
+30–44,Weekly or more,5
+21–29,Monthly,2
+65+,Less than monthly,3
+30–44,Monthly,4
+65+,Less than monthly,1
+21–29,Less than monthly,1
+30–44,Less than monthly,4
+45–64,Less than monthly,1
+45–64,Monthly,5
+30–44,Monthly,5
+21–29,Weekly or more,1
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Weekly or more,3
+30–44,Weekly or more,5
+21–29,Weekly or more,3
+65+,Less than monthly,2
+30–44,Less than monthly,1
+45–64,Monthly,3
+30–44,Monthly,1
+45–64,Monthly,3
+65+,Less than monthly,2
+45–64,Weekly or more,3
+21–29,Less than monthly,1
+21–29,Weekly or more,4
+21–29,Monthly,5
+30–44,Monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,2
+21–29,Monthly,1
+45–64,Less than monthly,3
+65+,Less than monthly,4
+30–44,Monthly,1
+21–29,Weekly or more,5
+65+,Monthly,5
+45–64,Weekly or more,5
+45–64,Less than monthly,3
+45–64,Less than monthly,1
+45–64,Monthly,3
+65+,Monthly,3
+65+,Weekly or more,3
+30–44,Monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,5
+21–29,Less than monthly,1
+21–29,Weekly or more,3
+65+,Less than monthly,3
+45–64,Less than monthly,2
+65+,Less than monthly,5
+65+,Less than monthly,4
+30–44,Monthly,4
+30–44,Weekly or more,5
+30–44,Weekly or more,1
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Weekly or more,2
+45–64,Monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,2
+45–64,Weekly or more,5
+45–64,Weekly or more,5
+45–64,Monthly,5
+30–44,Less than monthly,3
+65+,Less than monthly,1
+45–64,Monthly,1
+21–29,Weekly or more,1
+65+,Monthly,4
+30–44,Less than monthly,2
+21–29,Weekly or more,3
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Less than monthly,4
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+65+,Less than monthly,3
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Monthly,3
+30–44,Monthly,4
+30–44,Monthly,2
+45–64,Monthly,4
+30–44,Monthly,5
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+45–64,Monthly,1
+65+,Monthly,4
+45–64,Weekly or more,2
+45–64,Less than monthly,2
+65+,Less than monthly,1
+30–44,Monthly,1
+65+,Less than monthly,2
+21–29,Weekly or more,4
+30–44,Weekly or more,5
+21–29,Weekly or more,4
+30–44,Weekly or more,3
+21–29,Weekly or more,3
+45–64,Weekly or more,5
+21–29,Weekly or more,1
+65+,Weekly or more,4
+45–64,Less than monthly,4
+30–44,Monthly,4
+45–64,Weekly or more,5
+30–44,Weekly or more,3
+30–44,Monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,5
+65+,Weekly or more,5
+21–29,Weekly or more,4
+30–44,Less than monthly,1
+30–44,Monthly,3
+65+,Weekly or more,5
+30–44,Monthly,3
+30–44,Weekly or more,5
+45–64,Less than monthly,5
+30–44,Weekly or more,4
+30–44,Monthly,2
+30–44,Weekly or more,5
+45–64,Weekly or more,5
+21–29,Monthly,5
+30–44,Monthly,5
+30–44,Monthly,2
+65+,Monthly,5
+30–44,Monthly,2
+45–64,Less than monthly,1
+30–44,Less than monthly,1
+65+,Less than monthly,4
+45–64,Monthly,1
+45–64,Weekly or more,5
+45–64,Weekly or more,1
+45–64,Less than monthly,2
+21–29,Weekly or more,5
+65+,Less than monthly,4
+45–64,Less than monthly,1
+45–64,Weekly or more,5
+65+,Less than monthly,5
+45–64,Monthly,5
+65+,Less than monthly,3
+65+,Monthly,1
+45–64,Monthly,5
+21–29,Monthly,5
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Monthly,2
+45–64,Less than monthly,2
+65+,Less than monthly,3
+30–44,Less than monthly,4
+21–29,Monthly,3
+45–64,Monthly,3
+45–64,Weekly or more,5
+21–29,Monthly,4
+65+,Less than monthly,5
+21–29,Weekly or more,4
+45–64,Less than monthly,5
+45–64,Weekly or more,5
+65+,Less than monthly,5
+45–64,Less than monthly,2
+21–29,Monthly,2
+45–64,Less than monthly,5
+30–44,Weekly or more,4
+45–64,Monthly,2
+21–29,Monthly,2
+65+,Less than monthly,1
+30–44,Monthly,1
+45–64,Weekly or more,5
+21–29,Weekly or more,4
+21–29,Monthly,3
+45–64,Monthly,1
+21–29,Less than monthly,2
+30–44,Monthly,5
+65+,Less than monthly,1
+45–64,Less than monthly,4
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+65+,Weekly or more,5
+45–64,Less than monthly,4
+45–64,Monthly,3
+21–29,Weekly or more,1
+21–29,Monthly,5
+45–64,Less than monthly,3
+30–44,Monthly,1
+21–29,Weekly or more,4
+30–44,Weekly or more,5
+65+,Less than monthly,1
+30–44,Less than monthly,1
+65+,Less than monthly,4
+21–29,Monthly,5
+21–29,Monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,5
+30–44,Less than monthly,1
+65+,Less than monthly,1
+21–29,Weekly or more,5
+65+,Weekly or more,4
+30–44,Less than monthly,1
+45–64,Weekly or more,5
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+65+,Monthly,1
+45–64,Less than monthly,3
+65+,Weekly or more,5
+45–64,Weekly or more,5
+30–44,Weekly or more,5
+65+,Weekly or more,5
+45–64,Less than monthly,4
+65+,Less than monthly,2
+30–44,Weekly or more,1
+30–44,Less than monthly,5
+30–44,Monthly,1
+65+,Monthly,1
+65+,Less than monthly,4
+65+,Weekly or more,5
+65+,Less than monthly,1
+45–64,Monthly,1
+45–64,Weekly or more,3
+45–64,Less than monthly,4
+30–44,Weekly or more,5
+45–64,Monthly,5
+65+,Less than monthly,2
+30–44,Monthly,5
+30–44,Weekly or more,5
+30–44,Monthly,2
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+30–44,Monthly,1
+45–64,Less than monthly,5
+21–29,Weekly or more,5
+45–64,Weekly or more,5
+21–29,Monthly,1
+65+,Less than monthly,1
+30–44,Less than monthly,5
+30–44,Monthly,4
+65+,Less than monthly,3
+45–64,Less than monthly,1
+45–64,Less than monthly,2
+30–44,Weekly or more,2
+21–29,Monthly,1
+45–64,Monthly,4
+65+,Weekly or more,3
+45–64,Weekly or more,5
+21–29,Monthly,3
+45–64,Less than monthly,3
+65+,Monthly,5
+21–29,Less than monthly,4
+45–64,Monthly,5
+45–64,Monthly,4
+65+,Monthly,3
+65+,Less than monthly,1
+45–64,Less than monthly,5
+30–44,Weekly or more,1
+45–64,Monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,2
+45–64,Less than monthly,1
+45–64,Less than monthly,3
+21–29,Monthly,2
+30–44,Less than monthly,1
+30–44,Monthly,1
+65+,Monthly,5
+45–64,Monthly,2
+30–44,Weekly or more,5
+30–44,Monthly,1
+45–64,Monthly,5
+45–64,Less than monthly,2
+30–44,Less than monthly,1
+65+,Less than monthly,5
+65+,Less than monthly,2
+45–64,Monthly,3
+21–29,Monthly,4
+45–64,Weekly or more,5
+30–44,Less than monthly,4
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Less than monthly,5
+21–29,Weekly or more,3
+65+,Less than monthly,2
+21–29,Weekly or more,5
+30–44,Monthly,5
+21–29,Monthly,1
+30–44,Monthly,5
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Less than monthly,3
+45–64,Monthly,2
+21–29,Monthly,3
+45–64,Weekly or more,1
+45–64,Less than monthly,2
+45–64,Monthly,2
+21–29,Weekly or more,5
+65+,Weekly or more,5
+65+,Less than monthly,4
+45–64,Monthly,2
+21–29,Less than monthly,3
+21–29,Weekly or more,5
+65+,Less than monthly,5
+45–64,Weekly or more,4
+21–29,Weekly or more,5
+30–44,Monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,3
+21–29,Weekly or more,2
+30–44,Less than monthly,1
+30–44,Weekly or more,5
+65+,Less than monthly,5
+45–64,Monthly,1
+21–29,Weekly or more,4
+45–64,Monthly,1
+21–29,Weekly or more,5
+65+,Less than monthly,4
+45–64,Weekly or more,3
+65+,Less than monthly,3
+45–64,Monthly,4
+30–44,Monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,2
+30–44,Monthly,1
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+30–44,Monthly,4
+21–29,Less than monthly,1
+30–44,Monthly,3
+45–64,Monthly,2
+45–64,Weekly or more,5
+45–64,Monthly,4
+21–29,Weekly or more,3
+21–29,Weekly or more,2
+65+,Less than monthly,1
+30–44,Weekly or more,4
+65+,Weekly or more,1
+21–29,Monthly,5
+21–29,Weekly or more,2
+65+,Weekly or more,5
+45–64,Monthly,4
+65+,Less than monthly,2
+21–29,Weekly or more,1
+65+,Less than monthly,1
+45–64,Less than monthly,2
+30–44,Weekly or more,5
+30–44,Weekly or more,3
+30–44,Less than monthly,5
+30–44,Weekly or more,1
+30–44,Monthly,3
+21–29,Monthly,1
+65+,Less than monthly,1
+30–44,Weekly or more,5
+21–29,Weekly or more,4
+30–44,Monthly,2
+45–64,Less than monthly,3
+30–44,Weekly or more,3
+45–64,Weekly or more,3
+65+,Less than monthly,1
+30–44,Weekly or more,1
+30–44,Less than monthly,4
+45–64,Less than monthly,2
+65+,Monthly,3
+21–29,Weekly or more,3
+21–29,Monthly,1
+45–64,Monthly,5
+30–44,Weekly or more,5
+45–64,Monthly,3
+65+,Weekly or more,2
+45–64,Monthly,3
+21–29,Weekly or more,3
+45–64,Less than monthly,4
+65+,Less than monthly,5
+45–64,Weekly or more,5
+30–44,Monthly,1
+45–64,Monthly,5
+30–44,Monthly,4
+21–29,Weekly or more,5
+21–29,Monthly,3
+45–64,Monthly,1
+65+,Less than monthly,1
+45–64,Monthly,1
+45–64,Weekly or more,3
+30–44,Monthly,3
+45–64,Monthly,2
+30–44,Monthly,2
+30–44,Weekly or more,1
+45–64,Less than monthly,1
+21–29,Weekly or more,4
+30–44,Monthly,3
+65+,Monthly,4
+30–44,Weekly or more,5
+65+,Less than monthly,1
+45–64,Less than monthly,3
+21–29,Monthly,3
+65+,Less than monthly,3
+30–44,Weekly or more,5
+65+,Weekly or more,1
+30–44,Less than monthly,1
+45–64,Less than monthly,2
+21–29,Monthly,2
+21–29,Monthly,2
+65+,Weekly or more,4
+45–64,Less than monthly,1
+65+,Monthly,3
+30–44,Weekly or more,4
+45–64,Less than monthly,4
+21–29,Monthly,5
+65+,Less than monthly,1
+45–64,Weekly or more,4
+45–64,Monthly,4
+21–29,Monthly,2
+21–29,Weekly or more,1
+30–44,Less than monthly,1
+45–64,Less than monthly,5
+45–64,Less than monthly,4
+45–64,Monthly,2
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+45–64,Less than monthly,1
+21–29,Monthly,4
+30–44,Weekly or more,5
+65+,Less than monthly,5
+30–44,Weekly or more,5
+30–44,Monthly,2
+21–29,Weekly or more,1
+21–29,Monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,2
+45–64,Less than monthly,2
+65+,Monthly,3
+21–29,Weekly or more,5
+21–29,Monthly,5
+45–64,Less than monthly,3
+45–64,Monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,3
+65+,Monthly,5
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,2
+30–44,Less than monthly,1
+65+,Less than monthly,1
+30–44,Monthly,2
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+65+,Weekly or more,5
+65+,Weekly or more,5
+65+,Less than monthly,1
+65+,Less than monthly,3
+45–64,Less than monthly,1
+21–29,Less than monthly,4
+21–29,Weekly or more,5
+45–64,Less than monthly,3
+30–44,Less than monthly,2
+65+,Monthly,1
+45–64,Monthly,2
+30–44,Less than monthly,1
+21–29,Less than monthly,1
+21–29,Monthly,2
+45–64,Monthly,5
+45–64,Monthly,2
+45–64,Less than monthly,5
+21–29,Weekly or more,5
+21–29,Monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,4
+21–29,Weekly or more,4
+30–44,Monthly,4
+45–64,Monthly,2
+65+,Weekly or more,5
+45–64,Weekly or more,1
+21–29,Monthly,3
+45–64,Less than monthly,1
+30–44,Monthly,3
+30–44,Monthly,4
+45–64,Less than monthly,1
+30–44,Monthly,1
+65+,Less than monthly,4
+21–29,Weekly or more,1
+30–44,Less than monthly,4
+30–44,Monthly,1
+30–44,Less than monthly,3
+65+,Weekly or more,5
+65+,Less than monthly,5
+45–64,Monthly,4
+21–29,Weekly or more,5
+21–29,Monthly,2
+21–29,Monthly,4
+45–64,Weekly or more,5
+45–64,Monthly,3
+30–44,Weekly or more,1
+30–44,Less than monthly,4
+30–44,Monthly,1
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+65+,Less than monthly,5
+45–64,Less than monthly,4
+21–29,Monthly,1
+30–44,Weekly or more,4
+45–64,Less than monthly,4
+65+,Less than monthly,1
+30–44,Weekly or more,2
+45–64,Weekly or more,1
+45–64,Less than monthly,2
+65+,Less than monthly,1
+65+,Monthly,5
+45–64,Less than monthly,3
+30–44,Less than monthly,3
+21–29,Weekly or more,1
+45–64,Monthly,5
+30–44,Less than monthly,1
+21–29,Monthly,5
+65+,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,4
+65+,Less than monthly,2
+30–44,Less than monthly,1
+30–44,Monthly,4
+30–44,Monthly,1
+65+,Less than monthly,1
+45–64,Weekly or more,4
+65+,Monthly,2
+21–29,Weekly or more,1
+65+,Less than monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,5
+21–29,Weekly or more,5
+45–64,Less than monthly,5
+45–64,Monthly,5
+30–44,Less than monthly,2
+30–44,Monthly,5
+45–64,Less than monthly,1
+30–44,Less than monthly,5
+45–64,Monthly,1
+21–29,Monthly,5
+45–64,Weekly or more,3
+45–64,Monthly,1
+45–64,Monthly,2
+21–29,Weekly or more,5
+30–44,Monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+21–29,Weekly or more,4
+45–64,Weekly or more,5
+45–64,Monthly,5
+65+,Less than monthly,1
+45–64,Less than monthly,5
+30–44,Weekly or more,4
+21–29,Weekly or more,3
+65+,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+65+,Monthly,5
+30–44,Monthly,5
+45–64,Weekly or more,5
+21–29,Weekly or more,3
+45–64,Less than monthly,2
+21–29,Less than monthly,1
+45–64,Monthly,5
+65+,Less than monthly,1
+30–44,Less than monthly,1
+45–64,Less than monthly,3
+45–64,Weekly or more,5
+65+,Monthly,5
+21–29,Monthly,1
+65+,Less than monthly,5
+45–64,Less than monthly,4
+21–29,Monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Less than monthly,1
+30–44,Monthly,2
+21–29,Monthly,5
+30–44,Weekly or more,5
+45–64,Weekly or more,5
+30–44,Monthly,4
+45–64,Weekly or more,5
+45–64,Weekly or more,5
+21–29,Weekly or more,4
+21–29,Monthly,5
+21–29,Weekly or more,4
+30–44,Less than monthly,5
+30–44,Less than monthly,1
+45–64,Weekly or more,4
+30–44,Monthly,1
+30–44,Less than monthly,1
+65+,Less than monthly,5
+65+,Monthly,4
+30–44,Monthly,5
+30–44,Weekly or more,5
+45–64,Monthly,4
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Less than monthly,2
+30–44,Less than monthly,5
+65+,Monthly,3
+45–64,Monthly,4
+21–29,Weekly or more,3
+45–64,Monthly,2
+45–64,Monthly,5
+45–64,Monthly,5
+45–64,Less than monthly,2
+65+,Monthly,5
+45–64,Less than monthly,4
+45–64,Less than monthly,1
+30–44,Monthly,5
+21–29,Weekly or more,4
+21–29,Monthly,3
+21–29,Monthly,5
+21–29,Weekly or more,5
+65+,Less than monthly,1
+45–64,Monthly,5
+45–64,Less than monthly,1
+45–64,Monthly,2
+45–64,Less than monthly,1
+30–44,Monthly,1
+30–44,Less than monthly,2
+30–44,Monthly,5
+45–64,Less than monthly,1
+30–44,Monthly,3
+21–29,Weekly or more,4
+45–64,Less than monthly,4
+65+,Less than monthly,4
+30–44,Monthly,1
+45–64,Weekly or more,5
+30–44,Monthly,5
+21–29,Weekly or more,5
+45–64,Monthly,4
+21–29,Less than monthly,4
+30–44,Less than monthly,4
+21–29,Monthly,5
+65+,Weekly or more,5
+30–44,Weekly or more,4
+30–44,Monthly,1
+21–29,Monthly,4
+45–64,Monthly,2
+45–64,Monthly,1
+65+,Less than monthly,2
+45–64,Less than monthly,2
+45–64,Monthly,3
+45–64,Monthly,3
+45–64,Weekly or more,5
+65+,Less than monthly,2
+45–64,Less than monthly,4
+45–64,Less than monthly,1
+45–64,Monthly,1
+65+,Less than monthly,4
+30–44,Monthly,2
+21–29,Weekly or more,5
+21–29,Monthly,3
+65+,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Less than monthly,3
+30–44,Weekly or more,1
+65+,Less than monthly,1
+45–64,Less than monthly,3
+21–29,Weekly or more,3
+21–29,Weekly or more,4
+45–64,Monthly,2
+30–44,Weekly or more,1
+30–44,Monthly,5
+45–64,Less than monthly,1
+45–64,Less than monthly,3
+45–64,Weekly or more,5
+45–64,Less than monthly,5
+65+,Monthly,2
+65+,Less than monthly,2
+65+,Less than monthly,2
+30–44,Less than monthly,1
+65+,Weekly or more,5
+45–64,Less than monthly,4
+45–64,Less than monthly,4
+45–64,Monthly,1
+21–29,Less than monthly,1
+21–29,Weekly or more,4
+21–29,Weekly or more,5
+30–44,Monthly,5
+21–29,Monthly,1
+45–64,Monthly,4
+65+,Less than monthly,3
+65+,Less than monthly,3
+30–44,Monthly,5
+21–29,Weekly or more,5
+45–64,Monthly,5
+21–29,Weekly or more,4
+45–64,Less than monthly,1
+65+,Less than monthly,1
+30–44,Weekly or more,5
+30–44,Less than monthly,1
+45–64,Less than monthly,3
+65+,Less than monthly,2
+30–44,Less than monthly,1
+30–44,Less than monthly,5
+30–44,Monthly,2
+45–64,Monthly,5
+30–44,Weekly or more,5
+65+,Less than monthly,3
+45–64,Less than monthly,1
+21–29,Weekly or more,2
+21–29,Weekly or more,5
+21–29,Weekly or more,3
+30–44,Monthly,4
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Weekly or more,3
+21–29,Less than monthly,1
+30–44,Less than monthly,1
+30–44,Monthly,4
+30–44,Monthly,4
+30–44,Weekly or more,5
+30–44,Less than monthly,3
+21–29,Weekly or more,5
+30–44,Monthly,1
+45–64,Less than monthly,5
+30–44,Less than monthly,2
+45–64,Weekly or more,4
+21–29,Weekly or more,2
+30–44,Less than monthly,2
+30–44,Less than monthly,2
+21–29,Monthly,1
+45–64,Weekly or more,5
+45–64,Weekly or more,5
+65+,Monthly,3
+45–64,Less than monthly,2
+30–44,Monthly,5
+45–64,Less than monthly,1
+65+,Less than monthly,4
+65+,Less than monthly,1
+65+,Monthly,3
+45–64,Monthly,3
+65+,Weekly or more,3
+21–29,Weekly or more,4
+21–29,Less than monthly,1
+21–29,Less than monthly,1
+30–44,Monthly,5
+65+,Less than monthly,3
+21–29,Weekly or more,4
+30–44,Less than monthly,2
+30–44,Monthly,4
+21–29,Weekly or more,5
+65+,Less than monthly,2
+30–44,Weekly or more,3
+65+,Less than monthly,1
+30–44,Monthly,5
+30–44,Weekly or more,3
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+45–64,Monthly,4
+65+,Less than monthly,3
+45–64,Monthly,2
+65+,Monthly,2
+30–44,Monthly,4
+30–44,Weekly or more,5
+21–29,Weekly or more,4
+45–64,Less than monthly,5
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Monthly,2
+45–64,Monthly,3
+65+,Less than monthly,5
+65+,Less than monthly,1
+21–29,Monthly,1
+45–64,Weekly or more,5
+21–29,Monthly,4
+30–44,Weekly or more,3
+30–44,Monthly,1
+45–64,Less than monthly,2
+30–44,Weekly or more,3
+21–29,Monthly,5
+30–44,Weekly or more,3
+45–64,Less than monthly,3
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,1
+45–64,Less than monthly,4
+30–44,Weekly or more,5
+30–44,Weekly or more,4
+45–64,Less than monthly,5
+45–64,Weekly or more,5
+30–44,Less than monthly,2
+45–64,Less than monthly,2
+65+,Less than monthly,1
+30–44,Less than monthly,5
+45–64,Monthly,4
+21–29,Weekly or more,1
+30–44,Monthly,5
+21–29,Monthly,3
+21–29,Monthly,5
+30–44,Less than monthly,3
+30–44,Monthly,5
+30–44,Weekly or more,5
+30–44,Monthly,2
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Weekly or more,4
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+30–44,Monthly,5
+45–64,Less than monthly,2
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+30–44,Weekly or more,4
+65+,Monthly,5
+65+,Less than monthly,2
+45–64,Monthly,5
+30–44,Weekly or more,4
+45–64,Monthly,2
+65+,Monthly,5
+21–29,Weekly or more,5
+30–44,Less than monthly,4
+45–64,Weekly or more,5
+30–44,Less than monthly,1
+30–44,Monthly,1
+30–44,Weekly or more,5
+45–64,Monthly,3
+45–64,Weekly or more,3
+45–64,Less than monthly,4
+30–44,Less than monthly,3
+45–64,Less than monthly,1
+45–64,Weekly or more,4
+45–64,Less than monthly,2
+65+,Monthly,5
+21–29,Monthly,3
+21–29,Weekly or more,4
+65+,Less than monthly,4
+65+,Less than monthly,1
+65+,Monthly,5
+30–44,Less than monthly,3
+21–29,Weekly or more,5
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Monthly,5
+30–44,Weekly or more,3
+45–64,Monthly,5
+45–64,Less than monthly,1
+65+,Less than monthly,2
+30–44,Monthly,1
+30–44,Monthly,5
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Less than monthly,5
+30–44,Less than monthly,2
+30–44,Less than monthly,2
+21–29,Weekly or more,3
+30–44,Less than monthly,2
+45–64,Weekly or more,5
+30–44,Less than monthly,3
+45–64,Monthly,4
+30–44,Monthly,2
+45–64,Monthly,5
+65+,Less than monthly,1
+45–64,Less than monthly,2
+30–44,Monthly,2
+65+,Less than monthly,2
+30–44,Weekly or more,3
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+45–64,Weekly or more,5
+30–44,Weekly or more,5
+21–29,Monthly,4
+65+,Less than monthly,1
+45–64,Monthly,1
+30–44,Monthly,2
+45–64,Less than monthly,1
+30–44,Monthly,3
+21–29,Weekly or more,2
+21–29,Monthly,2
+21–29,Weekly or more,5
+45–64,Monthly,1
+21–29,Less than monthly,1
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Weekly or more,5
+65+,Less than monthly,1
+65+,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Monthly,4
+30–44,Monthly,3
+65+,Weekly or more,5
+65+,Monthly,4
+45–64,Monthly,2
+21–29,Monthly,1
+45–64,Monthly,4
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+65+,Less than monthly,5
+21–29,Weekly or more,5
+30–44,Weekly or more,4
+65+,Less than monthly,2
+45–64,Monthly,3
+65+,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,2
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Monthly,3
+65+,Less than monthly,2
+45–64,Monthly,1
+30–44,Monthly,4
+21–29,Monthly,1
+45–64,Weekly or more,3
+45–64,Monthly,2
+21–29,Monthly,5
+30–44,Weekly or more,5
+30–44,Less than monthly,2
+45–64,Less than monthly,3
+30–44,Monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,1
+45–64,Monthly,2
+65+,Less than monthly,1
+45–64,Monthly,2
+21–29,Weekly or more,3
+21–29,Less than monthly,2
+65+,Less than monthly,2
+30–44,Less than monthly,3
+65+,Monthly,4
+65+,Less than monthly,3
+65+,Less than monthly,3
+45–64,Monthly,5
+30–44,Monthly,1
+30–44,Weekly or more,4
+21–29,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+21–29,Monthly,1
+65+,Weekly or more,3
+30–44,Monthly,1
+21–29,Weekly or more,4
+30–44,Monthly,2
+21–29,Weekly or more,3
+65+,Monthly,5
+45–64,Less than monthly,3
+45–64,Monthly,5
+30–44,Monthly,4
+30–44,Monthly,2
+45–64,Monthly,1
+45–64,Less than monthly,3
+30–44,Weekly or more,5
+45–64,Less than monthly,2
+65+,Less than monthly,5
+30–44,Monthly,5
+45–64,Less than monthly,1
+65+,Less than monthly,1
+21–29,Weekly or more,4
+65+,Less than monthly,3
+45–64,Less than monthly,1
+21–29,Weekly or more,4
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+45–64,Less than monthly,2
+65+,Less than monthly,5
+45–64,Less than monthly,2
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+21–29,Monthly,4
+65+,Less than monthly,5
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+30–44,Less than monthly,1
+30–44,Monthly,3
+30–44,Weekly or more,3
+45–64,Less than monthly,1
+65+,Less than monthly,5
+45–64,Monthly,5
+30–44,Weekly or more,3
+45–64,Less than monthly,2
+45–64,Less than monthly,1
+65+,Monthly,5
+45–64,Less than monthly,1
+45–64,Monthly,5
+45–64,Monthly,4
+30–44,Monthly,3
+21–29,Weekly or more,2
+21–29,Less than monthly,1
+45–64,Weekly or more,5
+45–64,Monthly,3
+65+,Weekly or more,2
+45–64,Weekly or more,5
+45–64,Weekly or more,4
+30–44,Monthly,3
+21–29,Weekly or more,2
+45–64,Weekly or more,5
+45–64,Monthly,3
+30–44,Less than monthly,1
+65+,Less than monthly,2
+45–64,Monthly,3
+65+,Less than monthly,4
+45–64,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+30–44,Monthly,5
+21–29,Weekly or more,5
+45–64,Less than monthly,3
+65+,Monthly,5
+21–29,Monthly,1
+45–64,Weekly or more,5
+30–44,Monthly,4
+21–29,Weekly or more,4
+30–44,Weekly or more,3
+65+,Less than monthly,5
+45–64,Less than monthly,3
+30–44,Weekly or more,3
+45–64,Monthly,2
+45–64,Less than monthly,5
+21–29,Weekly or more,2
+30–44,Monthly,3
+30–44,Weekly or more,4
+30–44,Monthly,5
+65+,Monthly,5
+45–64,Monthly,5
+30–44,Monthly,5
+45–64,Monthly,2
+21–29,Weekly or more,4
+45–64,Less than monthly,2
+65+,Monthly,3
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Monthly,1
+21–29,Monthly,4
+45–64,Monthly,3
+21–29,Weekly or more,5
+30–44,Monthly,3
+30–44,Monthly,5
+65+,Monthly,1
+45–64,Less than monthly,2
+45–64,Monthly,3
+21–29,Weekly or more,4
+45–64,Monthly,5
+45–64,Monthly,3
+21–29,Weekly or more,5
+45–64,Monthly,2
+45–64,Less than monthly,3
+30–44,Monthly,3
+45–64,Less than monthly,1
+21–29,Less than monthly,1
+45–64,Less than monthly,1
+65+,Less than monthly,3
+30–44,Monthly,5
+30–44,Monthly,5
+65+,Weekly or more,5
+21–29,Monthly,1
+21–29,Weekly or more,1
+45–64,Monthly,5
+21–29,Weekly or more,5
+45–64,Monthly,5
+45–64,Weekly or more,2
+21–29,Weekly or more,4
+21–29,Monthly,1
+30–44,Weekly or more,4
+65+,Less than monthly,4
+45–64,Weekly or more,5
+65+,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,5
+45–64,Monthly,5
+21–29,Weekly or more,1
+45–64,Monthly,2
+65+,Less than monthly,3
+45–64,Monthly,5
+30–44,Weekly or more,5
+45–64,Less than monthly,4
+21–29,Weekly or more,5
+45–64,Monthly,2
+30–44,Weekly or more,4
+65+,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Weekly or more,3
+45–64,Less than monthly,3
+45–64,Monthly,5
+45–64,Monthly,5
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,5
+45–64,Less than monthly,1
+65+,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+30–44,Less than monthly,3
+30–44,Less than monthly,3
+21–29,Weekly or more,5
+45–64,Monthly,4
+45–64,Weekly or more,2
+30–44,Monthly,4
+45–64,Monthly,3
+65+,Weekly or more,4
+45–64,Less than monthly,2
+65+,Less than monthly,3
+45–64,Weekly or more,5
+65+,Less than monthly,5
+21–29,Weekly or more,5
+65+,Weekly or more,5
+45–64,Monthly,4
+21–29,Weekly or more,3
+45–64,Monthly,5
+65+,Monthly,5
+21–29,Weekly or more,5
+45–64,Monthly,3
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+45–64,Weekly or more,2
+30–44,Weekly or more,5
+45–64,Less than monthly,4
+21–29,Weekly or more,5
+45–64,Monthly,1
+65+,Less than monthly,1
+65+,Less than monthly,2
+30–44,Monthly,3
+30–44,Monthly,4
+21–29,Weekly or more,2
+21–29,Weekly or more,3
+45–64,Weekly or more,1
+30–44,Monthly,4
+30–44,Monthly,4
+45–64,Less than monthly,1
+30–44,Monthly,4
+30–44,Monthly,5
+21–29,Weekly or more,5
+45–64,Less than monthly,3
+30–44,Less than monthly,3
+21–29,Weekly or more,4
+45–64,Less than monthly,4
+65+,Less than monthly,1
+45–64,Weekly or more,5
+65+,Less than monthly,1
+65+,Less than monthly,1
+65+,Monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,1
+45–64,Monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,5
+21–29,Monthly,2
+45–64,Monthly,5
+65+,Less than monthly,5
+45–64,Monthly,3
+45–64,Monthly,1
+45–64,Weekly or more,5
+21–29,Monthly,1
+21–29,Weekly or more,5
+21–29,Monthly,1
+45–64,Less than monthly,1
+65+,Monthly,5
+65+,Less than monthly,1
+65+,Less than monthly,5
+30–44,Weekly or more,5
+30–44,Monthly,2
+30–44,Monthly,2
+65+,Less than monthly,3
+65+,Weekly or more,1
+30–44,Monthly,4
+30–44,Weekly or more,5
+65+,Weekly or more,4
+45–64,Weekly or more,5
+21–29,Monthly,3
+21–29,Weekly or more,3
+65+,Less than monthly,2
+65+,Less than monthly,2
+65+,Less than monthly,4
+30–44,Less than monthly,2
+30–44,Weekly or more,4
+21–29,Weekly or more,2
+45–64,Less than monthly,1
+21–29,Weekly or more,2
+30–44,Less than monthly,1
+21–29,Monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,4
+30–44,Weekly or more,5
+45–64,Monthly,3
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+65+,Less than monthly,1
+30–44,Monthly,4
+30–44,Less than monthly,1
+21–29,Monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,2
+65+,Less than monthly,4
+45–64,Weekly or more,5
+45–64,Monthly,4
+65+,Less than monthly,4
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Monthly,2
+21–29,Weekly or more,4
+21–29,Less than monthly,2
+65+,Less than monthly,1
+45–64,Less than monthly,1
+30–44,Monthly,5
+30–44,Monthly,1
+30–44,Weekly or more,4
+30–44,Monthly,5
+21–29,Weekly or more,5
+65+,Less than monthly,1
+30–44,Monthly,1
+45–64,Monthly,5
+65+,Monthly,5
+30–44,Less than monthly,2
+30–44,Less than monthly,2
+65+,Monthly,1
+30–44,Weekly or more,5
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+65+,Monthly,5
+21–29,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Weekly or more,3
+30–44,Less than monthly,1
+21–29,Monthly,4
+21–29,Weekly or more,4
+65+,Less than monthly,2
+45–64,Weekly or more,5
+65+,Less than monthly,5
+21–29,Weekly or more,1
+45–64,Monthly,1
+65+,Less than monthly,4
+45–64,Monthly,5
+45–64,Less than monthly,1
+21–29,Weekly or more,3
+45–64,Less than monthly,5
+45–64,Less than monthly,2
+45–64,Monthly,3
+30–44,Less than monthly,1
+45–64,Weekly or more,5
+65+,Less than monthly,2
+65+,Monthly,2
+65+,Less than monthly,3
+65+,Less than monthly,5
+30–44,Monthly,5
+65+,Less than monthly,1
+21–29,Less than monthly,1
+30–44,Less than monthly,1
+65+,Less than monthly,4
+21–29,Monthly,4
+65+,Monthly,4
+65+,Monthly,5
+65+,Less than monthly,1
+65+,Weekly or more,5
+45–64,Less than monthly,3
+30–44,Weekly or more,5
+45–64,Weekly or more,5
+21–29,Weekly or more,4
+45–64,Weekly or more,5
+30–44,Weekly or more,4
+21–29,Monthly,3
+21–29,Monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,5
+30–44,Weekly or more,3
+65+,Monthly,1
+30–44,Weekly or more,1
+45–64,Monthly,4
+30–44,Monthly,2
+30–44,Weekly or more,1
+21–29,Monthly,5
+45–64,Monthly,5
+65+,Weekly or more,5
+45–64,Monthly,5
+30–44,Less than monthly,3
+45–64,Less than monthly,2
+30–44,Monthly,3
+65+,Monthly,5
+21–29,Weekly or more,4
+21–29,Less than monthly,1
+65+,Less than monthly,3
+30–44,Monthly,3
+30–44,Monthly,4
+65+,Less than monthly,1
+21–29,Weekly or more,4
+45–64,Weekly or more,1
+45–64,Less than monthly,3
+45–64,Monthly,1
+65+,Monthly,5
+30–44,Weekly or more,1
+30–44,Monthly,3
+21–29,Less than monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,2
+30–44,Monthly,5
+21–29,Weekly or more,3
+45–64,Monthly,4
+45–64,Less than monthly,1
+21–29,Monthly,5
+30–44,Monthly,2
+45–64,Less than monthly,2
+65+,Less than monthly,1
+30–44,Monthly,1
+30–44,Weekly or more,5
+21–29,Weekly or more,2
+30–44,Weekly or more,2
+30–44,Weekly or more,4
+21–29,Weekly or more,5
+30–44,Monthly,1
+45–64,Weekly or more,3
+65+,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Weekly or more,3
+45–64,Weekly or more,4
+45–64,Less than monthly,1
+30–44,Less than monthly,2
+45–64,Less than monthly,1
+30–44,Monthly,5
+65+,Less than monthly,3
+45–64,Less than monthly,1
+65+,Less than monthly,1
+30–44,Less than monthly,1
+30–44,Less than monthly,2
+45–64,Less than monthly,5
+30–44,Weekly or more,2
+21–29,Weekly or more,1
+30–44,Weekly or more,5
+21–29,Weekly or more,3
+30–44,Monthly,3
+30–44,Monthly,5
+65+,Monthly,4
+45–64,Weekly or more,1
+30–44,Monthly,3
+30–44,Weekly or more,4
+65+,Less than monthly,2
+65+,Less than monthly,1
+30–44,Monthly,1
+65+,Less than monthly,2
+65+,Monthly,2
+45–64,Monthly,3
+45–64,Monthly,1
+45–64,Monthly,4
+65+,Less than monthly,5
+21–29,Weekly or more,5
+21–29,Less than monthly,3
+45–64,Monthly,1
+21–29,Less than monthly,4
+45–64,Weekly or more,3
+65+,Monthly,5
+21–29,Monthly,2
+45–64,Monthly,3
+45–64,Less than monthly,5
+45–64,Monthly,4
+45–64,Less than monthly,5
+30–44,Monthly,3
+30–44,Weekly or more,2
+21–29,Monthly,5
+21–29,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,2
+65+,Weekly or more,4
+30–44,Weekly or more,1
+21–29,Less than monthly,1
+30–44,Weekly or more,2
+30–44,Monthly,1
+45–64,Monthly,2
+21–29,Monthly,2
+65+,Less than monthly,3
+30–44,Weekly or more,1
+30–44,Monthly,2
+45–64,Weekly or more,3
+45–64,Less than monthly,4
+21–29,Less than monthly,5
+45–64,Monthly,3
+30–44,Monthly,5
+65+,Monthly,3
+30–44,Weekly or more,5
+65+,Less than monthly,4
+65+,Less than monthly,1
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Monthly,5
+30–44,Weekly or more,1
+65+,Monthly,1
+45–64,Monthly,4
+65+,Monthly,2
+65+,Less than monthly,3
+30–44,Less than monthly,2
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+65+,Less than monthly,4
+30–44,Monthly,2
+45–64,Less than monthly,5
+30–44,Weekly or more,5
+45–64,Weekly or more,5
+30–44,Weekly or more,2
+45–64,Monthly,3
+21–29,Weekly or more,5
+45–64,Monthly,5
+45–64,Less than monthly,3
+30–44,Weekly or more,3
+65+,Less than monthly,5
+30–44,Weekly or more,2
+21–29,Weekly or more,3
+30–44,Monthly,1
+45–64,Less than monthly,3
+65+,Less than monthly,3
+45–64,Less than monthly,3
+65+,Less than monthly,2
+21–29,Weekly or more,3
+45–64,Monthly,4
+45–64,Weekly or more,5
+45–64,Monthly,1
+30–44,Monthly,2
+30–44,Weekly or more,5
+45–64,Monthly,1
+65+,Less than monthly,1
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+21–29,Monthly,3
+30–44,Less than monthly,5
+30–44,Monthly,5
+45–64,Less than monthly,1
+45–64,Weekly or more,5
+21–29,Monthly,1
+65+,Less than monthly,2
+45–64,Less than monthly,4
+45–64,Monthly,3
+45–64,Weekly or more,5
+45–64,Monthly,5
+45–64,Less than monthly,1
+21–29,Less than monthly,2
+65+,Less than monthly,4
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+65+,Monthly,1
+45–64,Weekly or more,1
+65+,Monthly,4
+45–64,Monthly,1
+30–44,Monthly,2
+21–29,Less than monthly,1
+45–64,Monthly,4
+21–29,Less than monthly,1
+21–29,Weekly or more,4
+45–64,Less than monthly,5
+30–44,Less than monthly,2
+45–64,Monthly,1
+45–64,Monthly,5
+45–64,Less than monthly,1
+45–64,Weekly or more,3
+30–44,Less than monthly,2
+30–44,Monthly,3
+30–44,Monthly,3
+45–64,Less than monthly,4
+21–29,Weekly or more,3
+30–44,Monthly,1
+30–44,Monthly,1
+21–29,Weekly or more,3
+45–64,Less than monthly,5
+21–29,Weekly or more,2
+45–64,Less than monthly,1
+30–44,Monthly,4
+45–64,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Weekly or more,2
+30–44,Monthly,2
+45–64,Less than monthly,1
+21–29,Less than monthly,1
+21–29,Weekly or more,4
+45–64,Less than monthly,1
+65+,Less than monthly,4
+30–44,Monthly,1
+30–44,Less than monthly,1
+65+,Monthly,4
+65+,Monthly,4
+30–44,Less than monthly,1
+45–64,Monthly,5
+45–64,Monthly,3
+45–64,Monthly,1
+65+,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Weekly or more,4
+21–29,Weekly or more,1
+21–29,Weekly or more,1
+21–29,Weekly or more,5
+30–44,Less than monthly,4
+21–29,Less than monthly,3
+30–44,Weekly or more,5
+30–44,Less than monthly,3
+21–29,Weekly or more,1
+65+,Less than monthly,1
+21–29,Weekly or more,5
+65+,Less than monthly,3
+21–29,Weekly or more,3
+21–29,Monthly,2
+21–29,Monthly,5
+21–29,Monthly,1
+45–64,Less than monthly,1
+45–64,Less than monthly,5
+45–64,Monthly,1
+21–29,Less than monthly,1
+65+,Less than monthly,5
+65+,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Monthly,1
+21–29,Weekly or more,1
+30–44,Monthly,1
+65+,Monthly,1
+65+,Less than monthly,5
+45–64,Monthly,3
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,4
+30–44,Monthly,2
+65+,Monthly,4
+21–29,Monthly,3
+65+,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,4
+45–64,Monthly,1
+65+,Monthly,5
+45–64,Weekly or more,5
+30–44,Less than monthly,1
+30–44,Monthly,2
+65+,Monthly,5
+21–29,Weekly or more,4
+30–44,Weekly or more,3
+21–29,Weekly or more,5
+45–64,Weekly or more,5
+45–64,Monthly,5
+45–64,Monthly,3
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+21–29,Weekly or more,1
+21–29,Weekly or more,4
+21–29,Weekly or more,3
+21–29,Monthly,1
+30–44,Monthly,4
+45–64,Less than monthly,2
+30–44,Weekly or more,3
+21–29,Weekly or more,2
+65+,Less than monthly,1
+45–64,Less than monthly,4
+30–44,Less than monthly,1
+21–29,Monthly,5
+45–64,Monthly,3
+45–64,Weekly or more,5
+65+,Monthly,2
+30–44,Less than monthly,3
+30–44,Less than monthly,2
+21–29,Monthly,2
+21–29,Monthly,2
+30–44,Weekly or more,5
+45–64,Monthly,4
+30–44,Less than monthly,1
+45–64,Monthly,5
+30–44,Weekly or more,3
+45–64,Less than monthly,2
+45–64,Monthly,1
+30–44,Less than monthly,4
+21–29,Weekly or more,2
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Weekly or more,3
+21–29,Weekly or more,5
+45–64,Monthly,4
+65+,Weekly or more,4
+65+,Less than monthly,3
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+45–64,Less than monthly,1
+21–29,Less than monthly,3
+30–44,Monthly,3
+45–64,Monthly,5
+30–44,Less than monthly,5
+30–44,Less than monthly,1
+30–44,Monthly,3
+21–29,Monthly,4
+45–64,Monthly,4
+30–44,Monthly,2
+21–29,Weekly or more,1
+65+,Less than monthly,4
+30–44,Weekly or more,2
+30–44,Weekly or more,5
+30–44,Monthly,1
+21–29,Weekly or more,2
+30–44,Monthly,4
+45–64,Less than monthly,1
+21–29,Weekly or more,4
+65+,Less than monthly,4
+65+,Less than monthly,2
+45–64,Less than monthly,2
+45–64,Less than monthly,4
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+65+,Monthly,4
+65+,Monthly,5
+65+,Less than monthly,1
+45–64,Less than monthly,1
+30–44,Weekly or more,4
+65+,Monthly,3
+21–29,Weekly or more,1
+45–64,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Less than monthly,1
+21–29,Monthly,1
+30–44,Monthly,1
+45–64,Monthly,1
+30–44,Weekly or more,3
+21–29,Weekly or more,4
+30–44,Monthly,5
+65+,Less than monthly,1
+30–44,Weekly or more,5
+21–29,Monthly,1
+65+,Weekly or more,4
+45–64,Less than monthly,3
+45–64,Monthly,5
+30–44,Weekly or more,5
+21–29,Weekly or more,3
+30–44,Less than monthly,2
+30–44,Weekly or more,5
+30–44,Weekly or more,4
+21–29,Monthly,2
+45–64,Weekly or more,4
+45–64,Monthly,2
+45–64,Less than monthly,1
+45–64,Monthly,1
+30–44,Weekly or more,3
+65+,Less than monthly,3
+30–44,Less than monthly,4
+65+,Less than monthly,3
+45–64,Weekly or more,1
+65+,Monthly,5
+65+,Less than monthly,5
+30–44,Monthly,1
+45–64,Monthly,3
+45–64,Less than monthly,5
+65+,Less than monthly,5
+30–44,Weekly or more,2
+45–64,Weekly or more,4
+30–44,Less than monthly,3
+45–64,Less than monthly,4
+21–29,Weekly or more,2
+45–64,Monthly,2
+45–64,Monthly,3
+30–44,Less than monthly,1
+30–44,Monthly,3
+65+,Weekly or more,5
+45–64,Less than monthly,2
+21–29,Monthly,5
+45–64,Monthly,4
+65+,Less than monthly,1
+21–29,Less than monthly,3
+21–29,Weekly or more,5
+65+,Less than monthly,2
+21–29,Monthly,2
+30–44,Monthly,1
+30–44,Monthly,1
+21–29,Weekly or more,5
+65+,Monthly,4
+65+,Weekly or more,5
+30–44,Less than monthly,4
+65+,Less than monthly,3
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,4
+65+,Less than monthly,4
+21–29,Weekly or more,3
+21–29,Weekly or more,5
+65+,Monthly,5
+45–64,Monthly,5
+30–44,Weekly or more,2
+21–29,Weekly or more,4
+21–29,Monthly,1
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Less than monthly,2
+65+,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Monthly,3
+21–29,Weekly or more,4
+65+,Less than monthly,2
+65+,Weekly or more,2
+30–44,Monthly,2
+45–64,Less than monthly,2
+45–64,Monthly,1
+30–44,Monthly,5
+21–29,Monthly,2
+65+,Monthly,2
+30–44,Weekly or more,5
+65+,Less than monthly,1
+30–44,Monthly,2
+30–44,Weekly or more,4
+30–44,Monthly,2
+45–64,Weekly or more,3
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+45–64,Monthly,2
+30–44,Monthly,2
+30–44,Less than monthly,1
+30–44,Less than monthly,1
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Monthly,2
+21–29,Weekly or more,3
+30–44,Less than monthly,2
+21–29,Weekly or more,5
+30–44,Monthly,3
+30–44,Less than monthly,2
+30–44,Monthly,1
+45–64,Less than monthly,1
+30–44,Less than monthly,1
+45–64,Less than monthly,3
+45–64,Monthly,2
+30–44,Monthly,5
+45–64,Less than monthly,1
+65+,Less than monthly,1
+65+,Less than monthly,3
+65+,Less than monthly,2
+21–29,Weekly or more,5
+45–64,Monthly,1
+30–44,Monthly,3
+45–64,Monthly,1
+30–44,Less than monthly,3
+21–29,Weekly or more,2
+21–29,Less than monthly,2
+21–29,Weekly or more,1
+21–29,Monthly,4
+30–44,Monthly,1
+30–44,Less than monthly,4
+45–64,Monthly,5
+30–44,Less than monthly,1
+21–29,Weekly or more,3
+65+,Less than monthly,2
+30–44,Weekly or more,5
+45–64,Monthly,5
+21–29,Weekly or more,3
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+30–44,Less than monthly,2
+45–64,Monthly,2
+21–29,Monthly,2
+45–64,Less than monthly,3
+21–29,Monthly,1
+21–29,Monthly,4
+30–44,Monthly,1
+45–64,Less than monthly,2
+30–44,Monthly,4
+45–64,Less than monthly,1
+21–29,Weekly or more,3
+65+,Monthly,1
+65+,Less than monthly,1
+45–64,Monthly,1
+21–29,Weekly or more,4
+30–44,Weekly or more,4
+65+,Less than monthly,3
+45–64,Less than monthly,2
+65+,Monthly,5
+30–44,Monthly,5
+65+,Monthly,5
+21–29,Monthly,3
+45–64,Less than monthly,1
+30–44,Monthly,5
+21–29,Monthly,1
+21–29,Weekly or more,4
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+65+,Less than monthly,1
+30–44,Monthly,1
+45–64,Monthly,2
+21–29,Weekly or more,5
+30–44,Monthly,2
+45–64,Less than monthly,1
+21–29,Weekly or more,4
+45–64,Weekly or more,5
+30–44,Less than monthly,1
+30–44,Monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,1
+21–29,Monthly,5
+21–29,Weekly or more,1
+21–29,Monthly,3
+45–64,Weekly or more,5
+30–44,Monthly,5
+30–44,Less than monthly,1
+45–64,Weekly or more,1
+45–64,Less than monthly,1
+21–29,Weekly or more,4
+30–44,Monthly,1
+21–29,Weekly or more,1
+21–29,Weekly or more,3
+45–64,Monthly,3
+45–64,Less than monthly,2
+30–44,Monthly,5
+65+,Less than monthly,1
+30–44,Monthly,3
+45–64,Less than monthly,5
+21–29,Less than monthly,5
+30–44,Weekly or more,2
+30–44,Less than monthly,5
+65+,Monthly,5
+45–64,Monthly,1
+45–64,Less than monthly,5
+21–29,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,3
+45–64,Weekly or more,5
+45–64,Monthly,3
+65+,Weekly or more,3
+21–29,Weekly or more,4
+45–64,Monthly,4
+21–29,Weekly or more,5
+30–44,Monthly,5
+65+,Less than monthly,3
+21–29,Weekly or more,4
+65+,Monthly,2
+45–64,Less than monthly,1
+30–44,Monthly,1
+21–29,Less than monthly,2
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+65+,Monthly,1
+21–29,Monthly,5
+30–44,Weekly or more,1
+45–64,Monthly,2
+21–29,Monthly,4
+21–29,Monthly,4
+30–44,Less than monthly,4
+21–29,Weekly or more,1
+65+,Less than monthly,1
+45–64,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Monthly,1
+30–44,Monthly,5
+45–64,Monthly,5
+30–44,Monthly,5
+45–64,Less than monthly,5
+30–44,Weekly or more,5
+65+,Less than monthly,2
+30–44,Monthly,4
+30–44,Monthly,2
+21–29,Monthly,1
+45–64,Less than monthly,1
+65+,Less than monthly,3
+30–44,Monthly,1
+30–44,Less than monthly,4
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,3
+65+,Weekly or more,3
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+21–29,Weekly or more,2
+45–64,Monthly,4
+45–64,Monthly,2
+45–64,Monthly,3
+45–64,Monthly,4
+45–64,Monthly,4
+45–64,Monthly,5
+45–64,Weekly or more,5
+65+,Less than monthly,2
+65+,Less than monthly,1
+30–44,Monthly,4
+45–64,Less than monthly,1
+21–29,Monthly,1
+45–64,Monthly,4
+30–44,Monthly,2
+30–44,Monthly,1
+21–29,Monthly,2
+45–64,Less than monthly,4
+30–44,Monthly,3
+21–29,Monthly,5
+21–29,Monthly,3
+45–64,Weekly or more,5
+45–64,Less than monthly,3
+45–64,Weekly or more,5
+45–64,Monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Less than monthly,4
+45–64,Less than monthly,5
+65+,Weekly or more,3
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+21–29,Monthly,2
+30–44,Monthly,1
+30–44,Monthly,3
+30–44,Less than monthly,2
+30–44,Monthly,1
+65+,Monthly,3
+45–64,Weekly or more,1
+65+,Monthly,4
+30–44,Less than monthly,5
+30–44,Monthly,5
+45–64,Monthly,1
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,3
+30–44,Monthly,4
+65+,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+21–29,Monthly,2
+30–44,Weekly or more,1
+30–44,Weekly or more,5
+21–29,Monthly,2
+30–44,Monthly,1
+30–44,Less than monthly,4
+65+,Less than monthly,3
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Less than monthly,1
+21–29,Weekly or more,4
+30–44,Monthly,3
+45–64,Less than monthly,3
+45–64,Less than monthly,4
+30–44,Less than monthly,2
+30–44,Weekly or more,2
+30–44,Monthly,1
+45–64,Monthly,2
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+65+,Monthly,4
+21–29,Monthly,1
+45–64,Monthly,5
+45–64,Monthly,4
+65+,Less than monthly,2
+21–29,Weekly or more,5
+30–44,Less than monthly,2
+65+,Monthly,3
+45–64,Weekly or more,3
+21–29,Weekly or more,3
+45–64,Monthly,5
+21–29,Weekly or more,3
+65+,Monthly,3
+30–44,Weekly or more,1
+21–29,Weekly or more,5
+65+,Less than monthly,3
+30–44,Weekly or more,2
+30–44,Monthly,4
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+45–64,Less than monthly,2
+30–44,Less than monthly,2
+65+,Less than monthly,1
+30–44,Less than monthly,5
+65+,Monthly,1
+65+,Less than monthly,1
+45–64,Monthly,4
+21–29,Weekly or more,5
+45–64,Monthly,4
+30–44,Less than monthly,1
+30–44,Weekly or more,4
+21–29,Less than monthly,1
+65+,Less than monthly,2
+30–44,Monthly,3
+30–44,Less than monthly,1
+30–44,Weekly or more,2
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Less than monthly,1
+65+,Less than monthly,1
+45–64,Monthly,5
+21–29,Monthly,4
+45–64,Less than monthly,1
+45–64,Less than monthly,4
+45–64,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Monthly,3
+21–29,Less than monthly,3
+30–44,Less than monthly,2
+45–64,Weekly or more,5
+65+,Monthly,1
+65+,Less than monthly,2
+65+,Monthly,3
+21–29,Weekly or more,5
+45–64,Weekly or more,4
+30–44,Monthly,3
+45–64,Weekly or more,4
+45–64,Monthly,3
+45–64,Monthly,2
+21–29,Weekly or more,5
+65+,Less than monthly,1
+21–29,Monthly,1
+21–29,Weekly or more,2
+45–64,Less than monthly,1
+30–44,Monthly,5
+30–44,Less than monthly,2
+65+,Monthly,5
+45–64,Weekly or more,5
+65+,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Weekly or more,1
+21–29,Monthly,1
+30–44,Monthly,4
+30–44,Less than monthly,1
+21–29,Monthly,5
+21–29,Weekly or more,5
+30–44,Monthly,4
+30–44,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Monthly,2
+21–29,Weekly or more,3
+21–29,Weekly or more,3
+45–64,Weekly or more,1
+21–29,Weekly or more,4
+65+,Monthly,5
+30–44,Less than monthly,1
+65+,Less than monthly,4
+21–29,Weekly or more,2
+30–44,Weekly or more,5
+65+,Less than monthly,4
+45–64,Monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,3
+21–29,Less than monthly,5
+45–64,Less than monthly,5
+30–44,Monthly,1
+30–44,Monthly,5
+45–64,Monthly,2
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Weekly or more,4
+65+,Less than monthly,1
+65+,Weekly or more,1
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+45–64,Weekly or more,2
+45–64,Less than monthly,3
+45–64,Less than monthly,4
+21–29,Monthly,2
+45–64,Monthly,5
+30–44,Monthly,4
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+45–64,Monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,5
+21–29,Weekly or more,2
+45–64,Weekly or more,4
+45–64,Weekly or more,1
+65+,Less than monthly,4
+65+,Less than monthly,5
+21–29,Weekly or more,4
+45–64,Monthly,5
+45–64,Less than monthly,4
+45–64,Less than monthly,2
+45–64,Monthly,1
+21–29,Monthly,4
+21–29,Weekly or more,2
+45–64,Monthly,2
+45–64,Weekly or more,5
+65+,Weekly or more,4
+45–64,Monthly,2
+65+,Monthly,3
+30–44,Weekly or more,5
+45–64,Monthly,4
+21–29,Less than monthly,5
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+65+,Less than monthly,4
+21–29,Weekly or more,5
+30–44,Monthly,1
+21–29,Weekly or more,4
+65+,Less than monthly,1
+65+,Less than monthly,1
+45–64,Monthly,2
+45–64,Monthly,2
+21–29,Weekly or more,5
+21–29,Monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+45–64,Less than monthly,2
+65+,Monthly,3
+21–29,Monthly,2
+65+,Less than monthly,3
+45–64,Monthly,5
+30–44,Weekly or more,2
+45–64,Weekly or more,1
+30–44,Weekly or more,3
+45–64,Monthly,2
+21–29,Weekly or more,3
+65+,Less than monthly,5
+21–29,Monthly,1
+21–29,Weekly or more,2
+21–29,Weekly or more,4
+30–44,Weekly or more,5
+30–44,Monthly,2
+45–64,Less than monthly,5
+21–29,Weekly or more,4
+21–29,Weekly or more,1
+30–44,Monthly,5
+65+,Less than monthly,1
+65+,Less than monthly,4
+65+,Monthly,4
+30–44,Weekly or more,2
+30–44,Weekly or more,2
+65+,Less than monthly,1
+30–44,Monthly,4
+30–44,Monthly,4
+21–29,Weekly or more,4
+21–29,Weekly or more,5
+45–64,Less than monthly,1
+45–64,Less than monthly,3
+65+,Less than monthly,3
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+21–29,Less than monthly,4
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+21–29,Monthly,1
+45–64,Less than monthly,1
+30–44,Less than monthly,4
+45–64,Less than monthly,2
+21–29,Weekly or more,5
+65+,Monthly,1
+65+,Less than monthly,1
+30–44,Monthly,3
+45–64,Monthly,4
+21–29,Monthly,5
+30–44,Less than monthly,4
+21–29,Weekly or more,1
+30–44,Less than monthly,3
+65+,Less than monthly,3
+30–44,Monthly,2
+21–29,Weekly or more,4
+30–44,Weekly or more,1
+65+,Less than monthly,2
+45–64,Monthly,3
+45–64,Less than monthly,2
+45–64,Less than monthly,1
+30–44,Less than monthly,2
+45–64,Monthly,5
+30–44,Monthly,2
+30–44,Monthly,5
+30–44,Weekly or more,4
+65+,Monthly,4
+65+,Monthly,2
+21–29,Weekly or more,2
+30–44,Weekly or more,5
+30–44,Monthly,4
+30–44,Less than monthly,3
+21–29,Weekly or more,5
+65+,Less than monthly,1
+65+,Less than monthly,2
+30–44,Monthly,1
+45–64,Less than monthly,1
+21–29,Less than monthly,2
+21–29,Less than monthly,2
+65+,Less than monthly,1
+65+,Monthly,5
+45–64,Less than monthly,1
+21–29,Monthly,5
+65+,Less than monthly,4
+45–64,Less than monthly,1
+45–64,Monthly,5
+30–44,Less than monthly,2
+21–29,Monthly,5
+30–44,Monthly,1
+65+,Monthly,1
+30–44,Monthly,4
+21–29,Weekly or more,4
+21–29,Weekly or more,2
+30–44,Monthly,3
+45–64,Monthly,2
+45–64,Less than monthly,1
+21–29,Less than monthly,5
+45–64,Monthly,3
+30–44,Weekly or more,5
+30–44,Monthly,1
+30–44,Monthly,2
+45–64,Weekly or more,5
+30–44,Weekly or more,5
+30–44,Monthly,5
+45–64,Less than monthly,5
+30–44,Weekly or more,2
+21–29,Weekly or more,4
+65+,Less than monthly,1
+21–29,Weekly or more,1
+21–29,Monthly,1
+21–29,Weekly or more,4
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Less than monthly,1
+30–44,Monthly,4
+45–64,Less than monthly,4
+65+,Less than monthly,5
+21–29,Weekly or more,4
+45–64,Less than monthly,2
+45–64,Monthly,5
+65+,Weekly or more,4
+45–64,Less than monthly,2
+30–44,Less than monthly,1
+45–64,Less than monthly,3
+45–64,Monthly,4
+30–44,Monthly,2
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Monthly,5
+65+,Less than monthly,5
+65+,Less than monthly,5
+30–44,Monthly,2
+65+,Less than monthly,3
+45–64,Monthly,4
+45–64,Monthly,2
+30–44,Weekly or more,3
+21–29,Weekly or more,5
+45–64,Monthly,5
+21–29,Weekly or more,1
+45–64,Less than monthly,1
+65+,Less than monthly,4
+45–64,Monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,5
+30–44,Less than monthly,3
+45–64,Less than monthly,1
+30–44,Weekly or more,1
+65+,Less than monthly,2
+65+,Monthly,3
+21–29,Weekly or more,3
+65+,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+30–44,Less than monthly,5
+45–64,Weekly or more,4
+45–64,Weekly or more,5
+45–64,Monthly,5
+30–44,Weekly or more,1
+21–29,Weekly or more,5
+30–44,Monthly,1
+65+,Monthly,1
+45–64,Less than monthly,4
+30–44,Monthly,4
+30–44,Weekly or more,2
+45–64,Less than monthly,1
+45–64,Weekly or more,4
+21–29,Weekly or more,5
+30–44,Less than monthly,5
+45–64,Monthly,5
+30–44,Monthly,4
+45–64,Monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,3
+30–44,Monthly,5
+45–64,Less than monthly,1
+21–29,Weekly or more,2
+30–44,Monthly,5
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Weekly or more,4
+45–64,Less than monthly,3
+30–44,Monthly,1
+45–64,Weekly or more,1
+45–64,Monthly,1
+45–64,Monthly,1
+30–44,Monthly,1
+45–64,Monthly,2
+30–44,Less than monthly,1
+65+,Less than monthly,1
+21–29,Monthly,4
+45–64,Less than monthly,3
+30–44,Monthly,3
+65+,Less than monthly,1
+30–44,Weekly or more,4
+21–29,Monthly,2
+45–64,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Monthly,3
+65+,Less than monthly,5
+21–29,Monthly,5
+30–44,Weekly or more,5
+30–44,Monthly,1
+30–44,Monthly,3
+30–44,Monthly,2
+45–64,Less than monthly,1
+45–64,Monthly,4
+21–29,Monthly,2
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Less than monthly,1
+21–29,Monthly,1
+45–64,Monthly,1
+45–64,Monthly,2
+45–64,Less than monthly,4
+21–29,Weekly or more,5
+45–64,Weekly or more,4
+30–44,Monthly,5
+30–44,Monthly,1
+65+,Monthly,5
+65+,Less than monthly,3
+45–64,Monthly,3
+21–29,Weekly or more,4
+65+,Less than monthly,4
+30–44,Monthly,1
+65+,Less than monthly,5
+30–44,Less than monthly,3
+45–64,Less than monthly,2
+65+,Less than monthly,3
+21–29,Weekly or more,2
+65+,Weekly or more,5
+45–64,Monthly,2
+21–29,Weekly or more,2
+21–29,Weekly or more,5
+45–64,Monthly,2
+21–29,Weekly or more,5
+45–64,Monthly,1
+30–44,Less than monthly,1
+45–64,Weekly or more,5
+30–44,Monthly,5
+45–64,Less than monthly,1
+65+,Less than monthly,3
+30–44,Weekly or more,5
+65+,Less than monthly,2
+30–44,Monthly,2
+30–44,Monthly,3
+30–44,Weekly or more,5
+65+,Less than monthly,3
+45–64,Weekly or more,4
+65+,Monthly,4
+21–29,Weekly or more,4
+21–29,Weekly or more,4
+30–44,Less than monthly,1
+30–44,Weekly or more,2
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,1
+65+,Less than monthly,2
+65+,Weekly or more,5
+30–44,Monthly,1
+30–44,Weekly or more,5
+65+,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Monthly,3
+45–64,Weekly or more,2
+30–44,Monthly,1
+45–64,Monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,1
+30–44,Monthly,2
+30–44,Weekly or more,5
+30–44,Weekly or more,4
+65+,Less than monthly,5
+30–44,Weekly or more,3
+65+,Less than monthly,3
+65+,Monthly,4
+30–44,Less than monthly,4
+45–64,Weekly or more,5
+21–29,Weekly or more,2
+21–29,Weekly or more,5
+65+,Monthly,1
+30–44,Less than monthly,1
+45–64,Less than monthly,1
+30–44,Weekly or more,1
+30–44,Weekly or more,5
+45–64,Monthly,1
+45–64,Less than monthly,2
+30–44,Weekly or more,3
+30–44,Monthly,5
+30–44,Monthly,4
+21–29,Weekly or more,1
+65+,Less than monthly,1
+30–44,Less than monthly,2
+65+,Weekly or more,5
+45–64,Less than monthly,1
+30–44,Monthly,1
+30–44,Less than monthly,1
+30–44,Monthly,1
+45–64,Weekly or more,5
+21–29,Weekly or more,2
+30–44,Monthly,5
+30–44,Monthly,4
+45–64,Monthly,3
+65+,Less than monthly,5
+65+,Less than monthly,1
+30–44,Less than monthly,1
+45–64,Weekly or more,3
+45–64,Weekly or more,5
+21–29,Weekly or more,3
+45–64,Less than monthly,1
+21–29,Weekly or more,3
+65+,Less than monthly,4
+30–44,Monthly,5
+45–64,Monthly,4
+45–64,Less than monthly,1
+21–29,Weekly or more,5
+45–64,Monthly,1
+21–29,Weekly or more,5
+65+,Less than monthly,5
+30–44,Monthly,3
+30–44,Monthly,5
+30–44,Less than monthly,5
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+45–64,Less than monthly,3
+45–64,Less than monthly,2
+30–44,Weekly or more,4
+21–29,Monthly,3
+30–44,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Less than monthly,3
+65+,Less than monthly,3
+21–29,Weekly or more,4
+21–29,Monthly,1
+65+,Less than monthly,1
+30–44,Less than monthly,4
+45–64,Monthly,4
+21–29,Weekly or more,5
+21–29,Weekly or more,5
+30–44,Monthly,4
+30–44,Weekly or more,5
+45–64,Less than monthly,2
+65+,Less than monthly,3
+21–29,Weekly or more,5
+65+,Less than monthly,4
+30–44,Less than monthly,4
+65+,Less than monthly,1
+30–44,Monthly,5
+30–44,Weekly or more,5
+65+,Less than monthly,5
+21–29,Monthly,1
+45–64,Weekly or more,1
+65+,Less than monthly,4
+30–44,Less than monthly,1
+45–64,Monthly,3
+45–64,Less than monthly,3
+65+,Monthly,3
+21–29,Weekly or more,5
+65+,Less than monthly,3
+21–29,Weekly or more,5
+30–44,Less than monthly,3
+21–29,Monthly,5
+21–29,Weekly or more,4
+30–44,Weekly or more,5
+30–44,Weekly or more,5
+21–29,Less than monthly,1
+30–44,Weekly or more,5
+65+,Less than monthly,2
+65+,Less than monthly,1
+45–64,Less than monthly,2
+21–29,Weekly or more,4
+45–64,Less than monthly,2
+30–44,Weekly or more,5
+30–44,Less than monthly,5
+21–29,Weekly or more,4
+65+,Less than monthly,2
+45–64,Monthly,1
+21–29,Weekly or more,5
+21–29,Weekly or more,4
+30–44,Monthly,5
+21–29,Less than monthly,1
+30–44,Monthly,1
+21–29,Weekly or more,4
+45–64,Weekly or more,5
+45–64,Monthly,3
+45–64,Monthly,4
+21–29,Weekly or more,3
+30–44,Less than monthly,5
+21–29,Monthly,2
+45–64,Monthly,5
+45–64,Weekly or more,3
+65+,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Weekly or more,5
+45–64,Monthly,2
+45–64,Weekly or more,5
+45–64,Less than monthly,3
+45–64,Monthly,1
+30–44,Less than monthly,1
+21–29,Weekly or more,3
+65+,Monthly,4
+30–44,Monthly,1
+21–29,Weekly or more,4
+30–44,Monthly,1
+45–64,Monthly,5
+21–29,Weekly or more,5
+30–44,Weekly or more,4
+30–44,Monthly,5
+21–29,Less than monthly,1
+30–44,Weekly or more,3
+45–64,Less than monthly,1
+65+,Less than monthly,1
+30–44,Less than monthly,4
+30–44,Monthly,1
+45–64,Monthly,4
+21–29,Monthly,2
+21–29,Weekly or more,5
+65+,Less than monthly,3
+30–44,Weekly or more,2
+45–64,Less than monthly,2
+21–29,Weekly or more,3
+45–64,Monthly,2
+21–29,Monthly,1
+65+,Less than monthly,1
+45–64,Less than monthly,1
+45–64,Weekly or more,5
+65+,Less than monthly,1
+45–64,Monthly,1
+65+,Monthly,5
+30–44,Weekly or more,5
+65+,Monthly,4
+65+,Less than monthly,5
+45–64,Less than monthly,1
+30–44,Weekly or more,5
+30–44,Monthly,4
+21–29,Monthly,5
+65+,Less than monthly,3
+30–44,Monthly,3
+30–44,Weekly or more,5
+21–29,Weekly or more,1
+21–29,Monthly,5
+30–44,Weekly or more,1
+30–44,Weekly or more,3
+45–64,Less than monthly,2
+30–44,Less than monthly,2
+30–44,Monthly,5
+30–44,Monthly,2
+30–44,Less than monthly,1
+45–64,Monthly,5
+30–44,Monthly,2
+65+,Weekly or more,4
+45–64,Monthly,3
+21–29,Weekly or more,3
+65+,Less than monthly,1
+30–44,Weekly or more,5
+45–64,Less than monthly,5
+21–29,Weekly or more,3
+65+,Monthly,1
+30–44,Weekly or more,3
+30–44,Monthly,2
+21–29,Weekly or more,5
+30–44,Less than monthly,2
+21–29,Less than monthly,1
+65+,Weekly or more,5
+21–29,Weekly or more,4
+65+,Monthly,5
+45–64,Monthly,4
+65+,Monthly,2
+30–44,Less than monthly,1
+45–64,Weekly or more,4
+45–64,Less than monthly,5
+65+,Monthly,2
+45–64,Less than monthly,1
+45–64,Less than monthly,3
+30–44,Monthly,4
+65+,Less than monthly,1
+21–29,Weekly or more,5
+30–44,Weekly or more,5
+21–29,Monthly,2
+30–44,Monthly,1
+21–29,Weekly or more,5
+45–64,Less than monthly,2
+30–44,Monthly,2
+65+,Less than monthly,5
+21–29,Weekly or more,5
+65+,Less than monthly,1
+45–64,Monthly,5
+21–29,Monthly,2
+30–44,Monthly,1
+21–29,Weekly or more,5
